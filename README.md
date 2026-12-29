@@ -92,6 +92,12 @@ pip install -e ".[test]"
 pytest
 ```
 
+These tests replace OpenAI and BERTScore with fakes, so they are fast, free, and always give the same result. Two more tests use the real ModernBERT model and the real OpenAI API. They need `pip install -e ".[all,test]"`, `src/.env`, and the dataset, and the API test is billed to your OpenAI account:
+
+```
+pytest -m integration
+```
+
 Build the documentation locally:
 
 ```

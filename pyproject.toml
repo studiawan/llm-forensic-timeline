@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "llm-forensic-timeline"
-version = "0.0.2"
+version = "0.0.3"
 description = "Standardized methodology and dataset for evaluating LLM-based digital forensic timeline analysis"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -76,3 +76,7 @@ include = ["llm_forensic_timeline*"]
 [tool.pytest.ini_options]
 pythonpath = ["src", "tests"]
 testpaths = ["tests"]
+addopts = "-m 'not integration'"
+markers = [
+    "integration: uses the real ModernBERT model or OpenAI API (slow, the API costs money)",
+]

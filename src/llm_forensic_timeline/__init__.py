@@ -24,7 +24,7 @@ from .metrics import (
     select_device,
 )
 
-__version__ = "0.0.2"
+__version__ = "0.0.3"
 
 __all__ = [
     "BertScoreMetric",
