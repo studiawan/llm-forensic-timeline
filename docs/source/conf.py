@@ -29,6 +29,7 @@ autodoc_mock_imports = [
     "evaluate",
     "modern_bert_score",
     "openai",
+    "rouge_score",
     "torch",
 ]
 
