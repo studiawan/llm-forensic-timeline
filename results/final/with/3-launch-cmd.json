@@ -1,0 +1,1927 @@
+{
+    "0": {
+        "id": 285,
+        "date_time_min": "2023-12-26 00:36:43.667232+00:00",
+        "date_time_max": "2023-12-26 00:36:43.667232+00:00",
+        "evidence_source": "NTFS:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.18.2822.0_x64__8wekyb3d8bbwe\\WindowsTerminal.exe Type: file",
+        "type": "Program opened",
+        "description": "A Windows program WindowsTerminal.exe was opened",
+        "category": "System",
+        "plugin": "FILE-File stat-filestat",
+        "files": "NTFS:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.18.2822.0_x64__8wekyb3d8bbwe\\WindowsTerminal.exe",
+        "keys": {
+            "Program name": "WindowsTerminal.exe"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 280,
+                    "date_time_min": "2023-12-26 00:36:43.636858+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "AC File reference: 192772-4 Parent file reference: 192765-3 Update source:  Update reason: USN_REASON_SECURITY_CHANGE",
+                    "provenance": {
+                        "line_number": 280,
+                        "raw_entry": [
+                            "2023-12-26 00:36:43.636858+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "AC File reference: 192772-4 Parent file reference: 192765-3 Update source:  Update reason: USN_REASON_SECURITY_CHANGE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 281,
+                    "date_time_min": "2023-12-26 00:36:43.636858+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "AC File reference: 192772-4 Parent file reference: 192765-3 Update source:  Update reason: USN_REASON_SECURITY_CHANGE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 281,
+                        "raw_entry": [
+                            "2023-12-26 00:36:43.636858+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "AC File reference: 192772-4 Parent file reference: 192765-3 Update source:  Update reason: USN_REASON_SECURITY_CHANGE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 282,
+                    "date_time_min": "2023-12-26 00:36:43.636858+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.WindowsAlarms_8wekyb3d8bbwe",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.WindowsAlarms_8wekyb3d8bbwe Type: directory",
+                    "provenance": {
+                        "line_number": 282,
+                        "raw_entry": [
+                            "2023-12-26 00:36:43.636858+00:00",
+                            "Content Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.WindowsAlarms_8wekyb3d8bbwe Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.WindowsAlarms_8wekyb3d8bbwe",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 283,
+                    "date_time_min": "2023-12-26 00:36:43.636858+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.WindowsAlarms_8wekyb3d8bbwe",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.WindowsAlarms_8wekyb3d8bbwe Type: directory",
+                    "provenance": {
+                        "line_number": 283,
+                        "raw_entry": [
+                            "2023-12-26 00:36:43.636858+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.WindowsAlarms_8wekyb3d8bbwe Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.WindowsAlarms_8wekyb3d8bbwe",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 284,
+                    "date_time_min": "2023-12-26 00:36:43.636858+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.WindowsAlarms_8wekyb3d8bbwe\\AC",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.WindowsAlarms_8wekyb3d8bbwe\\AC Type: directory",
+                    "provenance": {
+                        "line_number": 284,
+                        "raw_entry": [
+                            "2023-12-26 00:36:43.636858+00:00",
+                            "Creation Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.WindowsAlarms_8wekyb3d8bbwe\\AC Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.WindowsAlarms_8wekyb3d8bbwe\\AC",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 286,
+                    "date_time_min": "2023-12-26 00:36:43.668782+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppModel-Runtime%4Admin.evtx",
+                    "evidence": "[211 / 0x00d3] Provider identifier: {f1ef270a-0d32-4352-ba52-dbab41e1d859} Source Name: Microsoft-Windows-AppModel-Runtime Strings: ['7112'  'Microsoft.WindowsTerminal_1.18.2822.0_x64__8wekyb3d8bbwe'  '19c6aa6f-a386-11ee-a622-000c29b138d5'] Computer Name: WinDev2311Eval Record Number: 335 Event Level: 4",
+                    "provenance": {
+                        "line_number": 286,
+                        "raw_entry": [
+                            "2023-12-26 00:36:43.668782+00:00",
+                            "Content Modification Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[211 / 0x00d3] Provider identifier: {f1ef270a-0d32-4352-ba52-dbab41e1d859} Source Name: Microsoft-Windows-AppModel-Runtime Strings: ['7112'  'Microsoft.WindowsTerminal_1.18.2822.0_x64__8wekyb3d8bbwe'  '19c6aa6f-a386-11ee-a622-000c29b138d5'] Computer Name: WinDev2311Eval Record Number: 335 Event Level: 4",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppModel-Runtime%4Admin.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 287,
+                    "date_time_min": "2023-12-26 00:36:43.668782+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppModel-Runtime%4Admin.evtx",
+                    "evidence": "[211 / 0x00d3] Provider identifier: {f1ef270a-0d32-4352-ba52-dbab41e1d859} Source Name: Microsoft-Windows-AppModel-Runtime Strings: ['7112'  'Microsoft.WindowsTerminal_1.18.2822.0_x64__8wekyb3d8bbwe'  '19c6aa6f-a386-11ee-a622-000c29b138d5'] Computer Name: WinDev2311Eval Record Number: 335 Event Level: 4",
+                    "provenance": {
+                        "line_number": 287,
+                        "raw_entry": [
+                            "2023-12-26 00:36:43.668782+00:00",
+                            "Creation Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[211 / 0x00d3] Provider identifier: {f1ef270a-0d32-4352-ba52-dbab41e1d859} Source Name: Microsoft-Windows-AppModel-Runtime Strings: ['7112'  'Microsoft.WindowsTerminal_1.18.2822.0_x64__8wekyb3d8bbwe'  '19c6aa6f-a386-11ee-a622-000c29b138d5'] Computer Name: WinDev2311Eval Record Number: 335 Event Level: 4",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppModel-Runtime%4Admin.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 288,
+                    "date_time_min": "2023-12-26 00:36:43.669905+00:00",
+                    "date_time_max": null,
+                    "type": "Last Time Executed-LOG",
+                    "path": "NTFS:\\Windows\\Prefetch\\WINDOWSTERMINAL.EXE-908D375D.pf",
+                    "evidence": "Prefetch [WINDOWSTERMINAL.EXE] was executed - run count 2 path hints: \\PROGRAM FILES\\WINDOWSAPPS\\MICROSOFT.WINDOWSTERMINAL_1.18.2822.0_X64__8WEKYB3D8BBWE\\WINDOWSTERMINAL.EXE hash: 0x908D375D volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+                    "provenance": {
+                        "line_number": 288,
+                        "raw_entry": [
+                            "2023-12-26 00:36:43.669905+00:00",
+                            "Last Time Executed",
+                            "LOG",
+                            "WinPrefetch",
+                            "Prefetch [WINDOWSTERMINAL.EXE] was executed - run count 2 path hints: \\PROGRAM FILES\\WINDOWSAPPS\\MICROSOFT.WINDOWSTERMINAL_1.18.2822.0_X64__8WEKYB3D8BBWE\\WINDOWSTERMINAL.EXE hash: 0x908D375D volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+                            "prefetch",
+                            "NTFS:\\Windows\\Prefetch\\WINDOWSTERMINAL.EXE-908D375D.pf",
+                            "-"
+                        ]
+                    },
+                    "plugin": "LOG-WinPrefetch-prefetch",
+                    "keys": null
+                },
+                {
+                    "id": 289,
+                    "date_time_min": "2023-12-26 00:36:43.699768+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.18.2822.0_x64__8wekyb3d8bbwe\\TerminalThemeHelpers.dll",
+                    "evidence": "NTFS:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.18.2822.0_x64__8wekyb3d8bbwe\\TerminalThemeHelpers.dll Type: file",
+                    "provenance": {
+                        "line_number": 289,
+                        "raw_entry": [
+                            "2023-12-26 00:36:43.699768+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.18.2822.0_x64__8wekyb3d8bbwe\\TerminalThemeHelpers.dll Type: file",
+                            "filestat",
+                            "NTFS:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.18.2822.0_x64__8wekyb3d8bbwe\\TerminalThemeHelpers.dll",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 290,
+                    "date_time_min": "2023-12-26 00:36:43.738097+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                    "evidence": "https://mediago.io/ (__mguid_) Flags: [HTTP only] = False [Persistent] = True",
+                    "provenance": {
+                        "line_number": 290,
+                        "raw_entry": [
+                            "2023-12-26 00:36:43.738097+00:00",
+                            "Creation Time",
+                            "WEBHIST",
+                            "Chrome Cookies",
+                            "https://mediago.io/ (__mguid_) Flags: [HTTP only] = False [Persistent] = True",
+                            "sqlite/chrome_66_cookies",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Chrome Cookies-sqlite/chrome_66_cookies",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 285,
+            "description": "Program WindowsTerminal.exe was opened from NTFS:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.18.2822.0_x64__8wekyb3d8bbwe\\WindowsTerminal.exe",
+            "test_event": [
+                {
+                    "type": "Last Access Time-FILE",
+                    "evidence": "NTFS:\\\\.*\\.exe.*Type:\\s*file"
+                }
+            ],
+            "provenance": {
+                "line_number": 285,
+                "raw_entry": [
+                    "2023-12-26 00:36:43.667232+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.18.2822.0_x64__8wekyb3d8bbwe\\WindowsTerminal.exe Type: file",
+                    "filestat",
+                    "NTFS:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.18.2822.0_x64__8wekyb3d8bbwe\\WindowsTerminal.exe",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "1": {
+        "id": 292,
+        "date_time_min": "2023-12-26 00:36:43.836536+00:00",
+        "date_time_max": "2023-12-26 00:36:43.836536+00:00",
+        "evidence_source": "NTFS:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe Type: file",
+        "type": "Program opened",
+        "description": "A Windows program MicrosoftEdgeUpdate.exe was opened",
+        "category": "System",
+        "plugin": "FILE-File stat-filestat",
+        "files": "NTFS:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe",
+        "keys": {
+            "Program name": "MicrosoftEdgeUpdate.exe"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 287,
+                    "date_time_min": "2023-12-26 00:36:43.668782+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppModel-Runtime%4Admin.evtx",
+                    "evidence": "[211 / 0x00d3] Provider identifier: {f1ef270a-0d32-4352-ba52-dbab41e1d859} Source Name: Microsoft-Windows-AppModel-Runtime Strings: ['7112'  'Microsoft.WindowsTerminal_1.18.2822.0_x64__8wekyb3d8bbwe'  '19c6aa6f-a386-11ee-a622-000c29b138d5'] Computer Name: WinDev2311Eval Record Number: 335 Event Level: 4",
+                    "provenance": {
+                        "line_number": 287,
+                        "raw_entry": [
+                            "2023-12-26 00:36:43.668782+00:00",
+                            "Creation Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[211 / 0x00d3] Provider identifier: {f1ef270a-0d32-4352-ba52-dbab41e1d859} Source Name: Microsoft-Windows-AppModel-Runtime Strings: ['7112'  'Microsoft.WindowsTerminal_1.18.2822.0_x64__8wekyb3d8bbwe'  '19c6aa6f-a386-11ee-a622-000c29b138d5'] Computer Name: WinDev2311Eval Record Number: 335 Event Level: 4",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppModel-Runtime%4Admin.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 288,
+                    "date_time_min": "2023-12-26 00:36:43.669905+00:00",
+                    "date_time_max": null,
+                    "type": "Last Time Executed-LOG",
+                    "path": "NTFS:\\Windows\\Prefetch\\WINDOWSTERMINAL.EXE-908D375D.pf",
+                    "evidence": "Prefetch [WINDOWSTERMINAL.EXE] was executed - run count 2 path hints: \\PROGRAM FILES\\WINDOWSAPPS\\MICROSOFT.WINDOWSTERMINAL_1.18.2822.0_X64__8WEKYB3D8BBWE\\WINDOWSTERMINAL.EXE hash: 0x908D375D volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+                    "provenance": {
+                        "line_number": 288,
+                        "raw_entry": [
+                            "2023-12-26 00:36:43.669905+00:00",
+                            "Last Time Executed",
+                            "LOG",
+                            "WinPrefetch",
+                            "Prefetch [WINDOWSTERMINAL.EXE] was executed - run count 2 path hints: \\PROGRAM FILES\\WINDOWSAPPS\\MICROSOFT.WINDOWSTERMINAL_1.18.2822.0_X64__8WEKYB3D8BBWE\\WINDOWSTERMINAL.EXE hash: 0x908D375D volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+                            "prefetch",
+                            "NTFS:\\Windows\\Prefetch\\WINDOWSTERMINAL.EXE-908D375D.pf",
+                            "-"
+                        ]
+                    },
+                    "plugin": "LOG-WinPrefetch-prefetch",
+                    "keys": null
+                },
+                {
+                    "id": 289,
+                    "date_time_min": "2023-12-26 00:36:43.699768+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.18.2822.0_x64__8wekyb3d8bbwe\\TerminalThemeHelpers.dll",
+                    "evidence": "NTFS:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.18.2822.0_x64__8wekyb3d8bbwe\\TerminalThemeHelpers.dll Type: file",
+                    "provenance": {
+                        "line_number": 289,
+                        "raw_entry": [
+                            "2023-12-26 00:36:43.699768+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.18.2822.0_x64__8wekyb3d8bbwe\\TerminalThemeHelpers.dll Type: file",
+                            "filestat",
+                            "NTFS:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.18.2822.0_x64__8wekyb3d8bbwe\\TerminalThemeHelpers.dll",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 290,
+                    "date_time_min": "2023-12-26 00:36:43.738097+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                    "evidence": "https://mediago.io/ (__mguid_) Flags: [HTTP only] = False [Persistent] = True",
+                    "provenance": {
+                        "line_number": 290,
+                        "raw_entry": [
+                            "2023-12-26 00:36:43.738097+00:00",
+                            "Creation Time",
+                            "WEBHIST",
+                            "Chrome Cookies",
+                            "https://mediago.io/ (__mguid_) Flags: [HTTP only] = False [Persistent] = True",
+                            "sqlite/chrome_66_cookies",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Chrome Cookies-sqlite/chrome_66_cookies",
+                    "keys": null
+                },
+                {
+                    "id": 291,
+                    "date_time_min": "2023-12-26 00:36:43.738097+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                    "evidence": "https://mediago.io/ (__mguid_) Flags: [HTTP only] = False [Persistent] = True",
+                    "provenance": {
+                        "line_number": 291,
+                        "raw_entry": [
+                            "2023-12-26 00:36:43.738097+00:00",
+                            "Last Access Time",
+                            "WEBHIST",
+                            "Chrome Cookies",
+                            "https://mediago.io/ (__mguid_) Flags: [HTTP only] = False [Persistent] = True",
+                            "sqlite/chrome_66_cookies",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Chrome Cookies-sqlite/chrome_66_cookies",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 293,
+                    "date_time_min": "2023-12-26 00:36:43.836536+00:00",
+                    "date_time_max": null,
+                    "type": "Last Time Executed-LOG",
+                    "path": "NTFS:\\Windows\\Prefetch\\MICROSOFTEDGEUPDATE.EXE-30812F03.pf",
+                    "evidence": "Prefetch [MICROSOFTEDGEUPDATE.EXE] was executed - run count 6 path hints: \\PROGRAM FILES (X86)\\MICROSOFT\\EDGEUPDATE\\MICROSOFTEDGEUPDATE.EXE hash: 0x30812F03 volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+                    "provenance": {
+                        "line_number": 293,
+                        "raw_entry": [
+                            "2023-12-26 00:36:43.836536+00:00",
+                            "Last Time Executed",
+                            "LOG",
+                            "WinPrefetch",
+                            "Prefetch [MICROSOFTEDGEUPDATE.EXE] was executed - run count 6 path hints: \\PROGRAM FILES (X86)\\MICROSOFT\\EDGEUPDATE\\MICROSOFTEDGEUPDATE.EXE hash: 0x30812F03 volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+                            "prefetch",
+                            "NTFS:\\Windows\\Prefetch\\MICROSOFTEDGEUPDATE.EXE-30812F03.pf",
+                            "-"
+                        ]
+                    },
+                    "plugin": "LOG-WinPrefetch-prefetch",
+                    "keys": null
+                },
+                {
+                    "id": 294,
+                    "date_time_min": "2023-12-26 00:36:43.851726+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "MicrosoftEdgeUpdate.log File reference: 130163-1 Parent file reference: 130162-1 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 294,
+                        "raw_entry": [
+                            "2023-12-26 00:36:43.851726+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "MicrosoftEdgeUpdate.log File reference: 130163-1 Parent file reference: 130162-1 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 295,
+                    "date_time_min": "2023-12-26 00:36:43.851726+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "Temp File reference: 192778-3 Parent file reference: 192772-4 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 295,
+                        "raw_entry": [
+                            "2023-12-26 00:36:43.851726+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "Temp File reference: 192778-3 Parent file reference: 192772-4 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 296,
+                    "date_time_min": "2023-12-26 00:36:43.851726+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.WindowsAlarms_8wekyb3d8bbwe\\AC\\Temp",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.WindowsAlarms_8wekyb3d8bbwe\\AC\\Temp Type: directory",
+                    "provenance": {
+                        "line_number": 296,
+                        "raw_entry": [
+                            "2023-12-26 00:36:43.851726+00:00",
+                            "Content Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.WindowsAlarms_8wekyb3d8bbwe\\AC\\Temp Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.WindowsAlarms_8wekyb3d8bbwe\\AC\\Temp",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 297,
+                    "date_time_min": "2023-12-26 00:36:43.851726+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.WindowsAlarms_8wekyb3d8bbwe\\AC\\Temp",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.WindowsAlarms_8wekyb3d8bbwe\\AC\\Temp Type: directory",
+                    "provenance": {
+                        "line_number": 297,
+                        "raw_entry": [
+                            "2023-12-26 00:36:43.851726+00:00",
+                            "Creation Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.WindowsAlarms_8wekyb3d8bbwe\\AC\\Temp Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.WindowsAlarms_8wekyb3d8bbwe\\AC\\Temp",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 292,
+            "description": "Program MicrosoftEdgeUpdate.exe was opened from NTFS:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe",
+            "test_event": [
+                {
+                    "type": "Last Access Time-FILE",
+                    "evidence": "NTFS:\\\\.*\\.exe.*Type:\\s*file"
+                }
+            ],
+            "provenance": {
+                "line_number": 292,
+                "raw_entry": [
+                    "2023-12-26 00:36:43.836536+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe Type: file",
+                    "filestat",
+                    "NTFS:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "2": {
+        "id": 1001,
+        "date_time_min": "2023-12-26 00:36:59.234628+00:00",
+        "date_time_max": "2023-12-26 00:36:59.234628+00:00",
+        "evidence_source": "NTFS:\\Windows\\System32\\cmd.exe Type: file",
+        "type": "Program opened",
+        "description": "A Windows program cmd.exe was opened",
+        "category": "System",
+        "plugin": "FILE-File stat-filestat",
+        "files": "NTFS:\\Windows\\System32\\cmd.exe",
+        "keys": {
+            "Program name": "cmd.exe"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 996,
+                    "date_time_min": "2023-12-26 00:36:58.838966+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\f_000047",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\f_000047 Type: file",
+                    "provenance": {
+                        "line_number": 996,
+                        "raw_entry": [
+                            "2023-12-26 00:36:58.838966+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\f_000047 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\f_000047",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 997,
+                    "date_time_min": "2023-12-26 00:36:58.928042+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-StateRepository%4Operational.evtx",
+                    "evidence": "[271 / 0x010f] Provider identifier: {89592015-d996-4636-8f61-066b5d4dd739} Source Name: Microsoft-Windows-StateRepository Strings: ['0x00000000'] Computer Name: WinDev2311Eval Record Number: 1770 Event Level: 5",
+                    "provenance": {
+                        "line_number": 997,
+                        "raw_entry": [
+                            "2023-12-26 00:36:58.928042+00:00",
+                            "Content Modification Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[271 / 0x010f] Provider identifier: {89592015-d996-4636-8f61-066b5d4dd739} Source Name: Microsoft-Windows-StateRepository Strings: ['0x00000000'] Computer Name: WinDev2311Eval Record Number: 1770 Event Level: 5",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-StateRepository%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 998,
+                    "date_time_min": "2023-12-26 00:36:58.928042+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-StateRepository%4Operational.evtx",
+                    "evidence": "[271 / 0x010f] Provider identifier: {89592015-d996-4636-8f61-066b5d4dd739} Source Name: Microsoft-Windows-StateRepository Strings: ['0x00000000'] Computer Name: WinDev2311Eval Record Number: 1770 Event Level: 5",
+                    "provenance": {
+                        "line_number": 998,
+                        "raw_entry": [
+                            "2023-12-26 00:36:58.928042+00:00",
+                            "Creation Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[271 / 0x010f] Provider identifier: {89592015-d996-4636-8f61-066b5d4dd739} Source Name: Microsoft-Windows-StateRepository Strings: ['0x00000000'] Computer Name: WinDev2311Eval Record Number: 1770 Event Level: 5",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-StateRepository%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 999,
+                    "date_time_min": "2023-12-26 00:36:58.935801+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                    "evidence": "[617 / 0x0269] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.WindowsAlarms_1.0.75.0_x64__8wekyb3d8bbwe'  '0x00000c00'  '0x00000000'  '0'] Computer Name: WinDev2311Eval Record Number: 8530 Event Level: 5",
+                    "provenance": {
+                        "line_number": 999,
+                        "raw_entry": [
+                            "2023-12-26 00:36:58.935801+00:00",
+                            "Content Modification Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[617 / 0x0269] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.WindowsAlarms_1.0.75.0_x64__8wekyb3d8bbwe'  '0x00000c00'  '0x00000000'  '0'] Computer Name: WinDev2311Eval Record Number: 8530 Event Level: 5",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1000,
+                    "date_time_min": "2023-12-26 00:36:58.935801+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                    "evidence": "[617 / 0x0269] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.WindowsAlarms_1.0.75.0_x64__8wekyb3d8bbwe'  '0x00000c00'  '0x00000000'  '0'] Computer Name: WinDev2311Eval Record Number: 8530 Event Level: 5",
+                    "provenance": {
+                        "line_number": 1000,
+                        "raw_entry": [
+                            "2023-12-26 00:36:58.935801+00:00",
+                            "Creation Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[617 / 0x0269] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.WindowsAlarms_1.0.75.0_x64__8wekyb3d8bbwe'  '0x00000c00'  '0x00000000'  '0'] Computer Name: WinDev2311Eval Record Number: 8530 Event Level: 5",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 1002,
+                    "date_time_min": "2023-12-26 00:36:59.234628+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-commandprompt_31bf3856ad364e35_10.0.22621.2506_none_6ae72c5495fc1170\\cmd.exe",
+                    "evidence": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-commandprompt_31bf3856ad364e35_10.0.22621.2506_none_6ae72c5495fc1170\\cmd.exe Type: file",
+                    "provenance": {
+                        "line_number": 1002,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.234628+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-commandprompt_31bf3856ad364e35_10.0.22621.2506_none_6ae72c5495fc1170\\cmd.exe Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-commandprompt_31bf3856ad364e35_10.0.22621.2506_none_6ae72c5495fc1170\\cmd.exe",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1003,
+                    "date_time_min": "2023-12-26 00:36:59.411690+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\System32\\en-US\\cmd.exe.mui",
+                    "evidence": "NTFS:\\Windows\\System32\\en-US\\cmd.exe.mui Type: file",
+                    "provenance": {
+                        "line_number": 1003,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.411690+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\System32\\en-US\\cmd.exe.mui Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\System32\\en-US\\cmd.exe.mui",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1004,
+                    "date_time_min": "2023-12-26 00:36:59.411690+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-c..andprompt.resources_31bf3856ad364e35_10.0.22621.1_en-us_e117a9ec85a8634b\\cmd.exe.mui",
+                    "evidence": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-c..andprompt.resources_31bf3856ad364e35_10.0.22621.1_en-us_e117a9ec85a8634b\\cmd.exe.mui Type: file",
+                    "provenance": {
+                        "line_number": 1004,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.411690+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-c..andprompt.resources_31bf3856ad364e35_10.0.22621.1_en-us_e117a9ec85a8634b\\cmd.exe.mui Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-c..andprompt.resources_31bf3856ad364e35_10.0.22621.1_en-us_e117a9ec85a8634b\\cmd.exe.mui",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1005,
+                    "date_time_min": "2023-12-26 00:36:59.955881+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "state.json.tmp File reference: 192790-5 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 1005,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.955881+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "state.json.tmp File reference: 192790-5 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1006,
+                    "date_time_min": "2023-12-26 00:36:59.971855+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "state.json File reference: 192788-3 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1006,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.971855+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "state.json File reference: 192788-3 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 1001,
+            "description": "Program cmd.exe was opened from NTFS:\\Windows\\System32\\cmd.exe",
+            "test_event": [
+                {
+                    "type": "Last Access Time-FILE",
+                    "evidence": "NTFS:\\\\.*\\.exe.*Type:\\s*file"
+                }
+            ],
+            "provenance": {
+                "line_number": 1001,
+                "raw_entry": [
+                    "2023-12-26 00:36:59.234628+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Windows\\System32\\cmd.exe Type: file",
+                    "filestat",
+                    "NTFS:\\Windows\\System32\\cmd.exe",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "3": {
+        "id": 1002,
+        "date_time_min": "2023-12-26 00:36:59.234628+00:00",
+        "date_time_max": "2023-12-26 00:36:59.234628+00:00",
+        "evidence_source": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-commandprompt_31bf3856ad364e35_10.0.22621.2506_none_6ae72c5495fc1170\\cmd.exe Type: file",
+        "type": "Program opened",
+        "description": "A Windows program cmd.exe was opened",
+        "category": "System",
+        "plugin": "FILE-File stat-filestat",
+        "files": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-commandprompt_31bf3856ad364e35_10.0.22621.2506_none_6ae72c5495fc1170\\cmd.exe",
+        "keys": {
+            "Program name": "cmd.exe"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 997,
+                    "date_time_min": "2023-12-26 00:36:58.928042+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-StateRepository%4Operational.evtx",
+                    "evidence": "[271 / 0x010f] Provider identifier: {89592015-d996-4636-8f61-066b5d4dd739} Source Name: Microsoft-Windows-StateRepository Strings: ['0x00000000'] Computer Name: WinDev2311Eval Record Number: 1770 Event Level: 5",
+                    "provenance": {
+                        "line_number": 997,
+                        "raw_entry": [
+                            "2023-12-26 00:36:58.928042+00:00",
+                            "Content Modification Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[271 / 0x010f] Provider identifier: {89592015-d996-4636-8f61-066b5d4dd739} Source Name: Microsoft-Windows-StateRepository Strings: ['0x00000000'] Computer Name: WinDev2311Eval Record Number: 1770 Event Level: 5",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-StateRepository%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 998,
+                    "date_time_min": "2023-12-26 00:36:58.928042+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-StateRepository%4Operational.evtx",
+                    "evidence": "[271 / 0x010f] Provider identifier: {89592015-d996-4636-8f61-066b5d4dd739} Source Name: Microsoft-Windows-StateRepository Strings: ['0x00000000'] Computer Name: WinDev2311Eval Record Number: 1770 Event Level: 5",
+                    "provenance": {
+                        "line_number": 998,
+                        "raw_entry": [
+                            "2023-12-26 00:36:58.928042+00:00",
+                            "Creation Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[271 / 0x010f] Provider identifier: {89592015-d996-4636-8f61-066b5d4dd739} Source Name: Microsoft-Windows-StateRepository Strings: ['0x00000000'] Computer Name: WinDev2311Eval Record Number: 1770 Event Level: 5",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-StateRepository%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 999,
+                    "date_time_min": "2023-12-26 00:36:58.935801+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                    "evidence": "[617 / 0x0269] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.WindowsAlarms_1.0.75.0_x64__8wekyb3d8bbwe'  '0x00000c00'  '0x00000000'  '0'] Computer Name: WinDev2311Eval Record Number: 8530 Event Level: 5",
+                    "provenance": {
+                        "line_number": 999,
+                        "raw_entry": [
+                            "2023-12-26 00:36:58.935801+00:00",
+                            "Content Modification Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[617 / 0x0269] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.WindowsAlarms_1.0.75.0_x64__8wekyb3d8bbwe'  '0x00000c00'  '0x00000000'  '0'] Computer Name: WinDev2311Eval Record Number: 8530 Event Level: 5",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1000,
+                    "date_time_min": "2023-12-26 00:36:58.935801+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                    "evidence": "[617 / 0x0269] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.WindowsAlarms_1.0.75.0_x64__8wekyb3d8bbwe'  '0x00000c00'  '0x00000000'  '0'] Computer Name: WinDev2311Eval Record Number: 8530 Event Level: 5",
+                    "provenance": {
+                        "line_number": 1000,
+                        "raw_entry": [
+                            "2023-12-26 00:36:58.935801+00:00",
+                            "Creation Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[617 / 0x0269] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.WindowsAlarms_1.0.75.0_x64__8wekyb3d8bbwe'  '0x00000c00'  '0x00000000'  '0'] Computer Name: WinDev2311Eval Record Number: 8530 Event Level: 5",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1001,
+                    "date_time_min": "2023-12-26 00:36:59.234628+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\System32\\cmd.exe",
+                    "evidence": "NTFS:\\Windows\\System32\\cmd.exe Type: file",
+                    "provenance": {
+                        "line_number": 1001,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.234628+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\System32\\cmd.exe Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\System32\\cmd.exe",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 1003,
+                    "date_time_min": "2023-12-26 00:36:59.411690+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\System32\\en-US\\cmd.exe.mui",
+                    "evidence": "NTFS:\\Windows\\System32\\en-US\\cmd.exe.mui Type: file",
+                    "provenance": {
+                        "line_number": 1003,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.411690+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\System32\\en-US\\cmd.exe.mui Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\System32\\en-US\\cmd.exe.mui",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1004,
+                    "date_time_min": "2023-12-26 00:36:59.411690+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-c..andprompt.resources_31bf3856ad364e35_10.0.22621.1_en-us_e117a9ec85a8634b\\cmd.exe.mui",
+                    "evidence": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-c..andprompt.resources_31bf3856ad364e35_10.0.22621.1_en-us_e117a9ec85a8634b\\cmd.exe.mui Type: file",
+                    "provenance": {
+                        "line_number": 1004,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.411690+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-c..andprompt.resources_31bf3856ad364e35_10.0.22621.1_en-us_e117a9ec85a8634b\\cmd.exe.mui Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-c..andprompt.resources_31bf3856ad364e35_10.0.22621.1_en-us_e117a9ec85a8634b\\cmd.exe.mui",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1005,
+                    "date_time_min": "2023-12-26 00:36:59.955881+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "state.json.tmp File reference: 192790-5 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 1005,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.955881+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "state.json.tmp File reference: 192790-5 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1006,
+                    "date_time_min": "2023-12-26 00:36:59.971855+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "state.json File reference: 192788-3 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1006,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.971855+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "state.json File reference: 192788-3 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1007,
+                    "date_time_min": "2023-12-26 00:36:59.971855+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "state.json File reference: 192790-5 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME",
+                    "provenance": {
+                        "line_number": 1007,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.971855+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "state.json File reference: 192790-5 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 1002,
+            "description": "Program cmd.exe was opened from NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-commandprompt_31bf3856ad364e35_10.0.22621.2506_none_6ae72c5495fc1170\\cmd.exe",
+            "test_event": [
+                {
+                    "type": "Last Access Time-FILE",
+                    "evidence": "NTFS:\\\\.*\\.exe.*Type:\\s*file"
+                }
+            ],
+            "provenance": {
+                "line_number": 1002,
+                "raw_entry": [
+                    "2023-12-26 00:36:59.234628+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-commandprompt_31bf3856ad364e35_10.0.22621.2506_none_6ae72c5495fc1170\\cmd.exe Type: file",
+                    "filestat",
+                    "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-commandprompt_31bf3856ad364e35_10.0.22621.2506_none_6ae72c5495fc1170\\cmd.exe",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "4": {
+        "id": 1003,
+        "date_time_min": "2023-12-26 00:36:59.411690+00:00",
+        "date_time_max": "2023-12-26 00:36:59.411690+00:00",
+        "evidence_source": "NTFS:\\Windows\\System32\\en-US\\cmd.exe.mui Type: file",
+        "type": "Program opened",
+        "description": "A Windows program cmd.exe was opened",
+        "category": "System",
+        "plugin": "FILE-File stat-filestat",
+        "files": "NTFS:\\Windows\\System32\\en-US\\cmd.exe.mui",
+        "keys": {
+            "Program name": "cmd.exe"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 998,
+                    "date_time_min": "2023-12-26 00:36:58.928042+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-StateRepository%4Operational.evtx",
+                    "evidence": "[271 / 0x010f] Provider identifier: {89592015-d996-4636-8f61-066b5d4dd739} Source Name: Microsoft-Windows-StateRepository Strings: ['0x00000000'] Computer Name: WinDev2311Eval Record Number: 1770 Event Level: 5",
+                    "provenance": {
+                        "line_number": 998,
+                        "raw_entry": [
+                            "2023-12-26 00:36:58.928042+00:00",
+                            "Creation Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[271 / 0x010f] Provider identifier: {89592015-d996-4636-8f61-066b5d4dd739} Source Name: Microsoft-Windows-StateRepository Strings: ['0x00000000'] Computer Name: WinDev2311Eval Record Number: 1770 Event Level: 5",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-StateRepository%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 999,
+                    "date_time_min": "2023-12-26 00:36:58.935801+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                    "evidence": "[617 / 0x0269] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.WindowsAlarms_1.0.75.0_x64__8wekyb3d8bbwe'  '0x00000c00'  '0x00000000'  '0'] Computer Name: WinDev2311Eval Record Number: 8530 Event Level: 5",
+                    "provenance": {
+                        "line_number": 999,
+                        "raw_entry": [
+                            "2023-12-26 00:36:58.935801+00:00",
+                            "Content Modification Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[617 / 0x0269] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.WindowsAlarms_1.0.75.0_x64__8wekyb3d8bbwe'  '0x00000c00'  '0x00000000'  '0'] Computer Name: WinDev2311Eval Record Number: 8530 Event Level: 5",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1000,
+                    "date_time_min": "2023-12-26 00:36:58.935801+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                    "evidence": "[617 / 0x0269] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.WindowsAlarms_1.0.75.0_x64__8wekyb3d8bbwe'  '0x00000c00'  '0x00000000'  '0'] Computer Name: WinDev2311Eval Record Number: 8530 Event Level: 5",
+                    "provenance": {
+                        "line_number": 1000,
+                        "raw_entry": [
+                            "2023-12-26 00:36:58.935801+00:00",
+                            "Creation Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[617 / 0x0269] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.WindowsAlarms_1.0.75.0_x64__8wekyb3d8bbwe'  '0x00000c00'  '0x00000000'  '0'] Computer Name: WinDev2311Eval Record Number: 8530 Event Level: 5",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1001,
+                    "date_time_min": "2023-12-26 00:36:59.234628+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\System32\\cmd.exe",
+                    "evidence": "NTFS:\\Windows\\System32\\cmd.exe Type: file",
+                    "provenance": {
+                        "line_number": 1001,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.234628+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\System32\\cmd.exe Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\System32\\cmd.exe",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1002,
+                    "date_time_min": "2023-12-26 00:36:59.234628+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-commandprompt_31bf3856ad364e35_10.0.22621.2506_none_6ae72c5495fc1170\\cmd.exe",
+                    "evidence": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-commandprompt_31bf3856ad364e35_10.0.22621.2506_none_6ae72c5495fc1170\\cmd.exe Type: file",
+                    "provenance": {
+                        "line_number": 1002,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.234628+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-commandprompt_31bf3856ad364e35_10.0.22621.2506_none_6ae72c5495fc1170\\cmd.exe Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-commandprompt_31bf3856ad364e35_10.0.22621.2506_none_6ae72c5495fc1170\\cmd.exe",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 1004,
+                    "date_time_min": "2023-12-26 00:36:59.411690+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-c..andprompt.resources_31bf3856ad364e35_10.0.22621.1_en-us_e117a9ec85a8634b\\cmd.exe.mui",
+                    "evidence": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-c..andprompt.resources_31bf3856ad364e35_10.0.22621.1_en-us_e117a9ec85a8634b\\cmd.exe.mui Type: file",
+                    "provenance": {
+                        "line_number": 1004,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.411690+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-c..andprompt.resources_31bf3856ad364e35_10.0.22621.1_en-us_e117a9ec85a8634b\\cmd.exe.mui Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-c..andprompt.resources_31bf3856ad364e35_10.0.22621.1_en-us_e117a9ec85a8634b\\cmd.exe.mui",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1005,
+                    "date_time_min": "2023-12-26 00:36:59.955881+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "state.json.tmp File reference: 192790-5 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 1005,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.955881+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "state.json.tmp File reference: 192790-5 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1006,
+                    "date_time_min": "2023-12-26 00:36:59.971855+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "state.json File reference: 192788-3 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1006,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.971855+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "state.json File reference: 192788-3 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1007,
+                    "date_time_min": "2023-12-26 00:36:59.971855+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "state.json File reference: 192790-5 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME",
+                    "provenance": {
+                        "line_number": 1007,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.971855+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "state.json File reference: 192790-5 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1008,
+                    "date_time_min": "2023-12-26 00:36:59.971855+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "state.json File reference: 192790-5 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1008,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.971855+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "state.json File reference: 192790-5 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 1003,
+            "description": "Program cmd.exe was opened from NTFS:\\Windows\\System32\\en-US\\cmd.exe.mui",
+            "test_event": [
+                {
+                    "type": "Last Access Time-FILE",
+                    "evidence": "NTFS:\\\\.*\\.exe.*Type:\\s*file"
+                }
+            ],
+            "provenance": {
+                "line_number": 1003,
+                "raw_entry": [
+                    "2023-12-26 00:36:59.411690+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Windows\\System32\\en-US\\cmd.exe.mui Type: file",
+                    "filestat",
+                    "NTFS:\\Windows\\System32\\en-US\\cmd.exe.mui",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "5": {
+        "id": 1004,
+        "date_time_min": "2023-12-26 00:36:59.411690+00:00",
+        "date_time_max": "2023-12-26 00:36:59.411690+00:00",
+        "evidence_source": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-c..andprompt.resources_31bf3856ad364e35_10.0.22621.1_en-us_e117a9ec85a8634b\\cmd.exe.mui Type: file",
+        "type": "Program opened",
+        "description": "A Windows program cmd.exe was opened",
+        "category": "System",
+        "plugin": "FILE-File stat-filestat",
+        "files": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-c..andprompt.resources_31bf3856ad364e35_10.0.22621.1_en-us_e117a9ec85a8634b\\cmd.exe.mui",
+        "keys": {
+            "Program name": "cmd.exe"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 999,
+                    "date_time_min": "2023-12-26 00:36:58.935801+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                    "evidence": "[617 / 0x0269] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.WindowsAlarms_1.0.75.0_x64__8wekyb3d8bbwe'  '0x00000c00'  '0x00000000'  '0'] Computer Name: WinDev2311Eval Record Number: 8530 Event Level: 5",
+                    "provenance": {
+                        "line_number": 999,
+                        "raw_entry": [
+                            "2023-12-26 00:36:58.935801+00:00",
+                            "Content Modification Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[617 / 0x0269] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.WindowsAlarms_1.0.75.0_x64__8wekyb3d8bbwe'  '0x00000c00'  '0x00000000'  '0'] Computer Name: WinDev2311Eval Record Number: 8530 Event Level: 5",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1000,
+                    "date_time_min": "2023-12-26 00:36:58.935801+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                    "evidence": "[617 / 0x0269] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.WindowsAlarms_1.0.75.0_x64__8wekyb3d8bbwe'  '0x00000c00'  '0x00000000'  '0'] Computer Name: WinDev2311Eval Record Number: 8530 Event Level: 5",
+                    "provenance": {
+                        "line_number": 1000,
+                        "raw_entry": [
+                            "2023-12-26 00:36:58.935801+00:00",
+                            "Creation Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[617 / 0x0269] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.WindowsAlarms_1.0.75.0_x64__8wekyb3d8bbwe'  '0x00000c00'  '0x00000000'  '0'] Computer Name: WinDev2311Eval Record Number: 8530 Event Level: 5",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1001,
+                    "date_time_min": "2023-12-26 00:36:59.234628+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\System32\\cmd.exe",
+                    "evidence": "NTFS:\\Windows\\System32\\cmd.exe Type: file",
+                    "provenance": {
+                        "line_number": 1001,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.234628+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\System32\\cmd.exe Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\System32\\cmd.exe",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1002,
+                    "date_time_min": "2023-12-26 00:36:59.234628+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-commandprompt_31bf3856ad364e35_10.0.22621.2506_none_6ae72c5495fc1170\\cmd.exe",
+                    "evidence": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-commandprompt_31bf3856ad364e35_10.0.22621.2506_none_6ae72c5495fc1170\\cmd.exe Type: file",
+                    "provenance": {
+                        "line_number": 1002,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.234628+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-commandprompt_31bf3856ad364e35_10.0.22621.2506_none_6ae72c5495fc1170\\cmd.exe Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-commandprompt_31bf3856ad364e35_10.0.22621.2506_none_6ae72c5495fc1170\\cmd.exe",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1003,
+                    "date_time_min": "2023-12-26 00:36:59.411690+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\System32\\en-US\\cmd.exe.mui",
+                    "evidence": "NTFS:\\Windows\\System32\\en-US\\cmd.exe.mui Type: file",
+                    "provenance": {
+                        "line_number": 1003,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.411690+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\System32\\en-US\\cmd.exe.mui Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\System32\\en-US\\cmd.exe.mui",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 1005,
+                    "date_time_min": "2023-12-26 00:36:59.955881+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "state.json.tmp File reference: 192790-5 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 1005,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.955881+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "state.json.tmp File reference: 192790-5 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1006,
+                    "date_time_min": "2023-12-26 00:36:59.971855+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "state.json File reference: 192788-3 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1006,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.971855+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "state.json File reference: 192788-3 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1007,
+                    "date_time_min": "2023-12-26 00:36:59.971855+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "state.json File reference: 192790-5 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME",
+                    "provenance": {
+                        "line_number": 1007,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.971855+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "state.json File reference: 192790-5 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1008,
+                    "date_time_min": "2023-12-26 00:36:59.971855+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "state.json File reference: 192790-5 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1008,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.971855+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "state.json File reference: 192790-5 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1009,
+                    "date_time_min": "2023-12-26 00:36:59.971855+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "state.json.tmp File reference: 192790-5 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 1009,
+                        "raw_entry": [
+                            "2023-12-26 00:36:59.971855+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "state.json.tmp File reference: 192790-5 Parent file reference: 132222-3 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 1004,
+            "description": "Program cmd.exe was opened from NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-c..andprompt.resources_31bf3856ad364e35_10.0.22621.1_en-us_e117a9ec85a8634b\\cmd.exe.mui",
+            "test_event": [
+                {
+                    "type": "Last Access Time-FILE",
+                    "evidence": "NTFS:\\\\.*\\.exe.*Type:\\s*file"
+                }
+            ],
+            "provenance": {
+                "line_number": 1004,
+                "raw_entry": [
+                    "2023-12-26 00:36:59.411690+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-c..andprompt.resources_31bf3856ad364e35_10.0.22621.1_en-us_e117a9ec85a8634b\\cmd.exe.mui Type: file",
+                    "filestat",
+                    "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-c..andprompt.resources_31bf3856ad364e35_10.0.22621.1_en-us_e117a9ec85a8634b\\cmd.exe.mui",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "6": {
+        "id": 1528,
+        "date_time_min": "2023-12-26 00:37:08.357055+00:00",
+        "date_time_max": "2023-12-26 00:37:08.357055+00:00",
+        "evidence_source": "NTFS:\\Program Files\\Microsoft Update Health Tools\\uhssvc.exe Type: file",
+        "type": "Program opened",
+        "description": "A Windows program uhssvc.exe was opened",
+        "category": "System",
+        "plugin": "FILE-File stat-filestat",
+        "files": "NTFS:\\Program Files\\Microsoft Update Health Tools\\uhssvc.exe",
+        "keys": {
+            "Program name": "uhssvc.exe"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 1523,
+                    "date_time_min": "2023-12-26 00:37:08.300982+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "Preferences~RF5522e.TMP File reference: 193673-3 Parent file reference: 132071-3 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME",
+                    "provenance": {
+                        "line_number": 1523,
+                        "raw_entry": [
+                            "2023-12-26 00:37:08.300982+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "Preferences~RF5522e.TMP File reference: 193673-3 Parent file reference: 132071-3 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1524,
+                    "date_time_min": "2023-12-26 00:37:08.300982+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "Preferences~RF5522e.TMP File reference: 193673-3 Parent file reference: 132071-3 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1524,
+                        "raw_entry": [
+                            "2023-12-26 00:37:08.300982+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "Preferences~RF5522e.TMP File reference: 193673-3 Parent file reference: 132071-3 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1525,
+                    "date_time_min": "2023-12-26 00:37:08.300982+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "Preferences~RF5522e.TMP File reference: 193773-3 Parent file reference: 132071-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 1525,
+                        "raw_entry": [
+                            "2023-12-26 00:37:08.300982+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "Preferences~RF5522e.TMP File reference: 193773-3 Parent file reference: 132071-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1526,
+                    "date_time_min": "2023-12-26 00:37:08.300982+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "Preferences~RF5522e.TMP File reference: 193773-3 Parent file reference: 132071-3 Update source:  Update reason: USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1526,
+                        "raw_entry": [
+                            "2023-12-26 00:37:08.300982+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "Preferences~RF5522e.TMP File reference: 193773-3 Parent file reference: 132071-3 Update source:  Update reason: USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1527,
+                    "date_time_min": "2023-12-26 00:37:08.300982+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "Preferences~RF5522e.TMP File reference: 193773-3 Parent file reference: 132071-3 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1527,
+                        "raw_entry": [
+                            "2023-12-26 00:37:08.300982+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "Preferences~RF5522e.TMP File reference: 193773-3 Parent file reference: 132071-3 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 1529,
+                    "date_time_min": "2023-12-26 00:37:08.504594+00:00",
+                    "date_time_max": null,
+                    "type": "Last Time Executed-LOG",
+                    "path": "NTFS:\\Windows\\Prefetch\\UHSSVC.EXE-5C42B91C.pf",
+                    "evidence": "Prefetch [UHSSVC.EXE] was executed - run count 1 path hints: \\PROGRAM FILES\\MICROSOFT UPDATE HEALTH TOOLS\\UHSSVC.EXE hash: 0x5C42B91C volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+                    "provenance": {
+                        "line_number": 1529,
+                        "raw_entry": [
+                            "2023-12-26 00:37:08.504594+00:00",
+                            "Last Time Executed",
+                            "LOG",
+                            "WinPrefetch",
+                            "Prefetch [UHSSVC.EXE] was executed - run count 1 path hints: \\PROGRAM FILES\\MICROSOFT UPDATE HEALTH TOOLS\\UHSSVC.EXE hash: 0x5C42B91C volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+                            "prefetch",
+                            "NTFS:\\Windows\\Prefetch\\UHSSVC.EXE-5C42B91C.pf",
+                            "-"
+                        ]
+                    },
+                    "plugin": "LOG-WinPrefetch-prefetch",
+                    "keys": null
+                },
+                {
+                    "id": 1530,
+                    "date_time_min": "2023-12-26 00:37:08.794301+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "UpdateHealthTools.005.etl File reference: 134686-8 Parent file reference: 134693-2 Update source:  Update reason: USN_REASON_RENAME_OLD_NAME",
+                    "provenance": {
+                        "line_number": 1530,
+                        "raw_entry": [
+                            "2023-12-26 00:37:08.794301+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "UpdateHealthTools.005.etl File reference: 134686-8 Parent file reference: 134693-2 Update source:  Update reason: USN_REASON_RENAME_OLD_NAME",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1531,
+                    "date_time_min": "2023-12-26 00:37:08.794301+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "UpdateHealthTools.006.etl File reference: 134686-8 Parent file reference: 134693-2 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME",
+                    "provenance": {
+                        "line_number": 1531,
+                        "raw_entry": [
+                            "2023-12-26 00:37:08.794301+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "UpdateHealthTools.006.etl File reference: 134686-8 Parent file reference: 134693-2 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1532,
+                    "date_time_min": "2023-12-26 00:37:08.794301+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "UpdateHealthTools.006.etl File reference: 134686-8 Parent file reference: 134693-2 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1532,
+                        "raw_entry": [
+                            "2023-12-26 00:37:08.794301+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "UpdateHealthTools.006.etl File reference: 134686-8 Parent file reference: 134693-2 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1533,
+                    "date_time_min": "2023-12-26 00:37:08.794301+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\Program Files\\Microsoft Update Health Tools\\Logs\\UpdateHealthTools.006.etl",
+                    "evidence": "NTFS:\\Program Files\\Microsoft Update Health Tools\\Logs\\UpdateHealthTools.006.etl Type: file",
+                    "provenance": {
+                        "line_number": 1533,
+                        "raw_entry": [
+                            "2023-12-26 00:37:08.794301+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Program Files\\Microsoft Update Health Tools\\Logs\\UpdateHealthTools.006.etl Type: file",
+                            "filestat",
+                            "NTFS:\\Program Files\\Microsoft Update Health Tools\\Logs\\UpdateHealthTools.006.etl",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 1528,
+            "description": "Program uhssvc.exe was opened from NTFS:\\Program Files\\Microsoft Update Health Tools\\uhssvc.exe",
+            "test_event": [
+                {
+                    "type": "Last Access Time-FILE",
+                    "evidence": "NTFS:\\\\.*\\.exe.*Type:\\s*file"
+                }
+            ],
+            "provenance": {
+                "line_number": 1528,
+                "raw_entry": [
+                    "2023-12-26 00:37:08.357055+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Program Files\\Microsoft Update Health Tools\\uhssvc.exe Type: file",
+                    "filestat",
+                    "NTFS:\\Program Files\\Microsoft Update Health Tools\\uhssvc.exe",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    }
+}

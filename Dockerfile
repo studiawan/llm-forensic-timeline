@@ -18,6 +18,7 @@ RUN pip install --no-cache-dir --upgrade pip && \
 # Copy prompt and dataset templates
 COPY dataset/ ./dataset/
 COPY prompt/ ./prompt/
+COPY prompt-with-knowledge/ ./prompt-with-knowledge/
 
 ENTRYPOINT ["llm-forensic-timeline"]
 CMD ["--help"]

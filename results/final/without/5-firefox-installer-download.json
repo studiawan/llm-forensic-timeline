@@ -1,0 +1,1598 @@
+{
+    "116": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:45.208631+00:00",
+        "date_time_max": "2023-12-26 00:36:45.208631+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "https://www.bing.com/ck/a?!&&p=dff5510bb42e6e3cJmltdHM9MTcwMzQ2MjQwMCZpZ3VpZD0xMDcyNjZlNS02YWU5LTY0NzYtMDAyMy03NTE2NmJiZjY1Y2YmaW5zaWQ9NTQ5Ng&ptn=3&ver=2&hsh=3&fclid=107266e5-6ae9-6476-0023-75166bbf65cf&psq=mozilla+firefox+download&u=a1aHR0cHM6Ly93d3cubW96aWxsYS5vcmcvZW4tVVMvZmlyZWZveC9uZXcv&ntb=1 () [count: 0] Visit from:  Visit count: 1 Type: [LINK - User clicked a link] (URL not typed directly)",
+        "category": "Application Installation",
+        "plugin": "sqlite/chrome_27_history",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "116",
+                "raw_entry": [
+                    "2023-12-26 00:36:45.208631+00:00",
+                    "Last Visited Time",
+                    "WEBHIST",
+                    "Chrome History",
+                    "https://www.bing.com/ck/a?!&&p=dff5510bb42e6e3cJmltdHM9MTcwMzQ2MjQwMCZpZ3VpZD0xMDcyNjZlNS02YWU5LTY0NzYtMDAyMy03NTE2NmJiZjY1Y2YmaW5zaWQ9NTQ5Ng&ptn=3&ver=2&hsh=3&fclid=107266e5-6ae9-6476-0023-75166bbf65cf&psq=mozilla+firefox+download&u=a1aHR0cHM6Ly93d3cubW96aWxsYS5vcmcvZW4tVVMvZmlyZWZveC9uZXcv&ntb=1 () [count: 0] Visit from:  Visit count: 1 Type: [LINK - User clicked a link] (URL not typed directly)",
+                    "sqlite/chrome_27_history",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "142": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:45.545369+00:00",
+        "date_time_max": "2023-12-26 00:36:45.545369+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "https://www.bing.com/search?form=&q=mozilla+firefox+download&form=QBLH&sp=-1&lq=0&pq=mozilla+firefox+download&sc=10-24&qs=n&sk=&cvid=4310A5E6B26643B68C7A27F33D766947&ghsh=0&ghacc=0&ghpl= (mozilla firefox download - Search) [count: 0] Visit from:  Visit count: 2 Type: [LINK - User clicked a link] (URL not typed directly)",
+        "category": "Application Installation",
+        "plugin": "sqlite/chrome_27_history",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "142",
+                "raw_entry": [
+                    "2023-12-26 00:36:45.545369+00:00",
+                    "Last Visited Time",
+                    "WEBHIST",
+                    "Chrome History",
+                    "https://www.bing.com/search?form=&q=mozilla+firefox+download&form=QBLH&sp=-1&lq=0&pq=mozilla+firefox+download&sc=10-24&qs=n&sk=&cvid=4310A5E6B26643B68C7A27F33D766947&ghsh=0&ghacc=0&ghpl= (mozilla firefox download - Search) [count: 0] Visit from:  Visit count: 2 Type: [LINK - User clicked a link] (URL not typed directly)",
+                    "sqlite/chrome_27_history",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "143": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:45.708978+00:00",
+        "date_time_max": "2023-12-26 00:36:45.708978+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/en-US/firefox/new/",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "143",
+                "raw_entry": [
+                    "2023-12-26 00:36:45.708978+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/en-US/firefox/new/",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "157": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.430239+00:00",
+        "date_time_max": "2023-12-26 00:36:46.430239+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/css/protocol-firefox.03b44773f9ba.css",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "157",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.430239+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/css/protocol-firefox.03b44773f9ba.css",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "160": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.430508+00:00",
+        "date_time_max": "2023-12-26 00:36:46.430508+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/css/firefox_desktop_download.21f80248506d.css",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "160",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.430508+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/css/firefox_desktop_download.21f80248506d.css",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "166": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.499242+00:00",
+        "date_time_max": "2023-12-26 00:36:46.499242+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "https://www.mozilla.org/en-US/firefox/new/ (Get Firefox for desktop \u2014 Mozilla (US)) [count: 0] Visit from: https://www.bing.com/search?form=&q=mozilla+firefox+download&form=QBLH&sp=-1&lq=0&pq=mozilla+firefox+download&sc=10-24&qs=n&sk=&cvid=4310A5E6B26643B68C7A27F33D766947&ghsh=0&ghacc=0&ghpl= (mozilla firefox download - Search) Visit count: 1 Type: [LINK - User clicked a link] (URL not typed directly)",
+        "category": "Application Installation",
+        "plugin": "sqlite/chrome_27_history",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "166",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.499242+00:00",
+                    "Last Visited Time",
+                    "WEBHIST",
+                    "Chrome History",
+                    "https://www.mozilla.org/en-US/firefox/new/ (Get Firefox for desktop \u2014 Mozilla (US)) [count: 0] Visit from: https://www.bing.com/search?form=&q=mozilla+firefox+download&form=QBLH&sp=-1&lq=0&pq=mozilla+firefox+download&sc=10-24&qs=n&sk=&cvid=4310A5E6B26643B68C7A27F33D766947&ghsh=0&ghacc=0&ghpl= (mozilla firefox download - Search) Visit count: 1 Type: [LINK - User clicked a link] (URL not typed directly)",
+                    "sqlite/chrome_27_history",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "198": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.848028+00:00",
+        "date_time_max": "2023-12-26 00:36:46.848028+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/js/firefox_desktop_download.bb43a8702653.js",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "198",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.848028+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/js/firefox_desktop_download.bb43a8702653.js",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "199": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.848462+00:00",
+        "date_time_max": "2023-12-26 00:36:46.848462+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/js/firefox_new_desktop_join_modal.4eac3318aa72.js",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "199",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.848462+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/js/firefox_new_desktop_join_modal.4eac3318aa72.js",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "201": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.848628+00:00",
+        "date_time_max": "2023-12-26 00:36:46.848628+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/protocol/img/logos/firefox/browser/logo.eb1324e44442.svg",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "201",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.848628+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/protocol/img/logos/firefox/browser/logo.eb1324e44442.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "202": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.848817+00:00",
+        "date_time_max": "2023-12-26 00:36:46.848817+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/img/l10n/en-US/firefox/android/btn-google-play.77bdbc935c58.png",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "202",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.848817+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/l10n/en-US/firefox/android/btn-google-play.77bdbc935c58.png",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "203": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.848893+00:00",
+        "date_time_max": "2023-12-26 00:36:46.848893+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/img/l10n/en-US/firefox/ios/btn-app-store.1cfd5dba4a92.svg",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "203",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.848893+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/l10n/en-US/firefox/ios/btn-app-store.1cfd5dba4a92.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "207": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:47.222591+00:00",
+        "date_time_max": "2023-12-26 00:36:47.222591+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/protocol/img/logos/firefox/browser/logo-word-hor.7ff44b5b4194.svg",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "207",
+                "raw_entry": [
+                    "2023-12-26 00:36:47.222591+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/protocol/img/logos/firefox/browser/logo-word-hor.7ff44b5b4194.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "209": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:47.291652+00:00",
+        "date_time_max": "2023-12-26 00:36:47.291652+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/hero-mr1.c078ff206641.png",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "209",
+                "raw_entry": [
+                    "2023-12-26 00:36:47.291652+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/hero-mr1.c078ff206641.png",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "210": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:47.301925+00:00",
+        "date_time_max": "2023-12-26 00:36:47.301925+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/release-noodles.9d2052dac440.svg",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "210",
+                "raw_entry": [
+                    "2023-12-26 00:36:47.301925+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/release-noodles.9d2052dac440.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "213": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:47.373828+00:00",
+        "date_time_max": "2023-12-26 00:36:47.373828+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/comparison-noodles-mr1.c18c975efae6.svg",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "213",
+                "raw_entry": [
+                    "2023-12-26 00:36:47.373828+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/comparison-noodles-mr1.c18c975efae6.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "229": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:48.378371+00:00",
+        "date_time_max": "2023-12-26 00:36:48.378371+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/feature-fxview.5cbce5a8ee41.svg",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "229",
+                "raw_entry": [
+                    "2023-12-26 00:36:48.378371+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/feature-fxview.5cbce5a8ee41.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "230": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:48.382074+00:00",
+        "date_time_max": "2023-12-26 00:36:48.382074+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/feature-pdf-edit.1caefd8b6df8.svg",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "230",
+                "raw_entry": [
+                    "2023-12-26 00:36:48.382074+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/feature-pdf-edit.1caefd8b6df8.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "231": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:48.382801+00:00",
+        "date_time_max": "2023-12-26 00:36:48.382801+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/feature-tracking-protection-shield.5966cde25a83.svg",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "231",
+                "raw_entry": [
+                    "2023-12-26 00:36:48.382801+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/feature-tracking-protection-shield.5966cde25a83.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "233": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:48.402473+00:00",
+        "date_time_max": "2023-12-26 00:36:48.402473+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/icon-check.a288e927664c.svg",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "233",
+                "raw_entry": [
+                    "2023-12-26 00:36:48.402473+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/icon-check.a288e927664c.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "235": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:48.512285+00:00",
+        "date_time_max": "2023-12-26 00:36:48.512285+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/icon-dash.17b7c28a843b.svg",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "235",
+                "raw_entry": [
+                    "2023-12-26 00:36:48.512285+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/icon-dash.17b7c28a843b.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "510": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:55.788884+00:00",
+        "date_time_max": "2023-12-26 00:36:55.788884+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/en-US/firefox/stub_attribution_code/?referrer=https%3A%2F%2Fwww.bing.com%2F&ua=edge&clie",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "510",
+                "raw_entry": [
+                    "2023-12-26 00:36:55.788884+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/en-US/firefox/stub_attribution_code/?referrer=https%3A%2F%2Fwww.bing.com%2F&ua=edge&clie",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "522": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:56.175934+00:00",
+        "date_time_max": "2023-12-26 00:36:56.175934+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/one.a00c0790c101.svg",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "522",
+                "raw_entry": [
+                    "2023-12-26 00:36:56.175934+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/one.a00c0790c101.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "523": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:56.176548+00:00",
+        "date_time_max": "2023-12-26 00:36:56.176548+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/two.bfc347fab404.svg",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "523",
+                "raw_entry": [
+                    "2023-12-26 00:36:56.176548+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/two.bfc347fab404.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "524": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:56.178162+00:00",
+        "date_time_max": "2023-12-26 00:36:56.178162+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/oval-one.e4113dd8c0e7.svg",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "524",
+                "raw_entry": [
+                    "2023-12-26 00:36:56.178162+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/oval-one.e4113dd8c0e7.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "525": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:56.188596+00:00",
+        "date_time_max": "2023-12-26 00:36:56.188596+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/oval-two.b7a43f0b20fa.svg",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "525",
+                "raw_entry": [
+                    "2023-12-26 00:36:56.188596+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/oval-two.b7a43f0b20fa.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "526": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:56.188733+00:00",
+        "date_time_max": "2023-12-26 00:36:56.188733+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/rect-one.63fc8d035cbb.svg",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "526",
+                "raw_entry": [
+                    "2023-12-26 00:36:56.188733+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/rect-one.63fc8d035cbb.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "527": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:56.188803+00:00",
+        "date_time_max": "2023-12-26 00:36:56.188803+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/rect-two.87563558f61e.svg",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "527",
+                "raw_entry": [
+                    "2023-12-26 00:36:56.188803+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/rect-two.87563558f61e.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "528": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:56.196853+00:00",
+        "date_time_max": "2023-12-26 00:36:56.196853+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/img/favicons/firefox/browser/favicon.f093404c0135.ico",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "528",
+                "raw_entry": [
+                    "2023-12-26 00:36:56.196853+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/favicons/firefox/browser/favicon.f093404c0135.ico",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "652": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:37:00.106850+00:00",
+        "date_time_max": "2023-12-26 00:37:00.106850+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/en-US/firefox/download/thanks/",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "652",
+                "raw_entry": [
+                    "2023-12-26 00:37:00.106850+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/en-US/firefox/download/thanks/",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "657": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:37:00.841137+00:00",
+        "date_time_max": "2023-12-26 00:37:00.841137+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "https://www.mozilla.org/en-US/firefox/download/thanks/ (Get Firefox for desktop \u2014 Mozilla (US)) [count: 0] Visit from: https://www.mozilla.org/en-US/firefox/new/ (Get Firefox for desktop \u2014 Mozilla (US)) Visit count: 1 Type: [LINK - User clicked a link] (URL not typed directly)",
+        "category": "Application Installation",
+        "plugin": "sqlite/chrome_27_history",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "657",
+                "raw_entry": [
+                    "2023-12-26 00:37:00.841137+00:00",
+                    "Last Visited Time",
+                    "WEBHIST",
+                    "Chrome History",
+                    "https://www.mozilla.org/en-US/firefox/download/thanks/ (Get Firefox for desktop \u2014 Mozilla (US)) [count: 0] Visit from: https://www.mozilla.org/en-US/firefox/new/ (Get Firefox for desktop \u2014 Mozilla (US)) Visit count: 1 Type: [LINK - User clicked a link] (URL not typed directly)",
+                    "sqlite/chrome_27_history",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "661": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:37:01.421620+00:00",
+        "date_time_max": "2023-12-26 00:37:01.421620+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/css/firefox_desktop_download_thanks.296aca0a8dad.css",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "661",
+                "raw_entry": [
+                    "2023-12-26 00:37:01.421620+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/css/firefox_desktop_download_thanks.296aca0a8dad.css",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "666": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:37:01.124719+00:00",
+        "date_time_max": "2023-12-26 00:37:01.124719+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://www.mozilla.org/media/js/firefox_new_thanks.d8e63bc283f0.js",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "666",
+                "raw_entry": [
+                    "2023-12-26 00:37:01.124719+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/js/firefox_new_thanks.d8e63bc283f0.js",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "917": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:37:04.976727+00:00",
+        "date_time_max": "2023-12-26 00:37:04.976727+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://download.mozilla.org/?product=firefox-stub&os=win&lang=en-US&attribution_code=c291cmNlPXd3dy5iaW5nLmNvbS",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "917",
+                "raw_entry": [
+                    "2023-12-26 00:37:04.976727+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://download.mozilla.org/?product=firefox-stub&os=win&lang=en-US&attribution_code=c291cmNlPXd3dy5iaW5nLmNvbS",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "966": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:37:06.493291+00:00",
+        "date_time_max": "2023-12-26 00:37:06.493291+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "Original URL: https://cdn.stubdownloader.services.mozilla.com/builds/firefox-stub/en-US/win/ef5a2910edab879b9d22df3dbd331af666",
+        "category": "Application Installation",
+        "plugin": "chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "966",
+                "raw_entry": [
+                    "2023-12-26 00:37:06.493291+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://cdn.stubdownloader.services.mozilla.com/builds/firefox-stub/en-US/win/ef5a2910edab879b9d22df3dbd331af666",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "995": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:37:07.505660+00:00",
+        "date_time_max": "2023-12-26 00:37:07.505660+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "https://cdn.stubdownloader.services.mozilla.com/builds/firefox-stub/en-US/win/ef5a2910edab879b9d22df3dbd331af666fa69b040641e1e053b2ea6ca113d26/Firefox%20Installer.exe (C:\\Users\\User\\Downloads\\Firefox Installer.exe). State: Complete. Received 349976 of 349976 bytes. Interrupt Reason: No Interrupt - Success. Danger Type: Content May Be Malicious - (eg: extension is exe but Safe Browsing has not finished checking the content).",
+        "category": "Application Installation",
+        "plugin": "sqlite/chrome_27_history",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "995",
+                "raw_entry": [
+                    "2023-12-26 00:37:07.505660+00:00",
+                    "Start Time",
+                    "WEBHIST",
+                    "Chrome History",
+                    "https://cdn.stubdownloader.services.mozilla.com/builds/firefox-stub/en-US/win/ef5a2910edab879b9d22df3dbd331af666fa69b040641e1e053b2ea6ca113d26/Firefox%20Installer.exe (C:\\Users\\User\\Downloads\\Firefox Installer.exe). State: Complete. Received 349976 of 349976 bytes. Interrupt Reason: No Interrupt - Success. Danger Type: Content May Be Malicious - (eg: extension is exe but Safe Browsing has not finished checking the content).",
+                    "sqlite/chrome_27_history",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "996": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:37:07.505660+00:00",
+        "date_time_max": "2023-12-26 00:37:07.505660+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "https://download.mozilla.org/?product=firefox-stub&os=win&lang=en-US&attribution_code=c291cmNlPXd3dy5iaW5nLmNvbSZtZWRpdW09cmVmZXJyYWwmY2FtcGFpZ249KG5vdCBzZXQpJmNvbnRlbnQ9KG5vdCBzZXQpJmV4cGVyaW1lbnQ9KG5vdCBzZXQpJnZhcmlhdGlvbj0obm90IHNldCkmdWE9ZWRnZSZjbGllbnRfaWQ9NDU5NjUxODgxLjE3MDM1NTEwMTUmc2Vzc2lvbl9pZD0xMzM3MTk2NDI1JmRsc291cmNlPW1vem9yZw..&attribution_sig=be00c2e70b20b58ffd96452017476a48234b85f552e64d8a4747f88ddd83fbdd (C:\\Users\\User\\Downloads\\Firefox Installer.exe). State: Complete. Received 349976 of 349976 bytes. Interrupt Reason: No Interrupt - Success. Danger Type: Content May Be Malicious - (eg: extension is exe but Safe Browsing has not finished checking the content).",
+        "category": "Application Installation",
+        "plugin": "sqlite/chrome_27_history",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "996",
+                "raw_entry": [
+                    "2023-12-26 00:37:07.505660+00:00",
+                    "Start Time",
+                    "WEBHIST",
+                    "Chrome History",
+                    "https://download.mozilla.org/?product=firefox-stub&os=win&lang=en-US&attribution_code=c291cmNlPXd3dy5iaW5nLmNvbSZtZWRpdW09cmVmZXJyYWwmY2FtcGFpZ249KG5vdCBzZXQpJmNvbnRlbnQ9KG5vdCBzZXQpJmV4cGVyaW1lbnQ9KG5vdCBzZXQpJnZhcmlhdGlvbj0obm90IHNldCkmdWE9ZWRnZSZjbGllbnRfaWQ9NDU5NjUxODgxLjE3MDM1NTEwMTUmc2Vzc2lvbl9pZD0xMzM3MTk2NDI1JmRsc291cmNlPW1vem9yZw..&attribution_sig=be00c2e70b20b58ffd96452017476a48234b85f552e64d8a4747f88ddd83fbdd (C:\\Users\\User\\Downloads\\Firefox Installer.exe). State: Complete. Received 349976 of 349976 bytes. Interrupt Reason: No Interrupt - Success. Danger Type: Content May Be Malicious - (eg: extension is exe but Safe Browsing has not finished checking the content).",
+                    "sqlite/chrome_27_history",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "997": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:37:07.505660+00:00",
+        "date_time_max": "2023-12-26 00:37:07.505660+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "https://stubdownloader.services.mozilla.com/?attribution_code=c291cmNlPXd3dy5iaW5nLmNvbSZtZWRpdW09cmVmZXJyYWwmY2FtcGFpZ249KG5vdCBzZXQpJmNvbnRlbnQ9KG5vdCBzZXQpJmV4cGVyaW1lbnQ9KG5vdCBzZXQpJnZhcmlhdGlvbj0obm90IHNldCkmdWE9ZWRnZSZjbGllbnRfaWQ9NDU5NjUxODgxLjE3MDM1NTEwMTUmc2Vzc2lvbl9pZD0xMzM3MTk2NDI1JmRsc291cmNlPW1vem9yZw..&attribution_sig=be00c2e70b20b58ffd96452017476a48234b85f552e64d8a4747f88ddd83fbdd&lang=en-US&os=win&product=firefox-stub (C:\\Users\\User\\Downloads\\Firefox Installer.exe). State: Complete. Received 349976 of 349976 bytes. Interrupt Reason: No Interrupt - Success. Danger Type: Content May Be Malicious - (eg: extension is exe but Safe Browsing has not finished checking the content).",
+        "category": "Application Installation",
+        "plugin": "sqlite/chrome_27_history",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "997",
+                "raw_entry": [
+                    "2023-12-26 00:37:07.505660+00:00",
+                    "Start Time",
+                    "WEBHIST",
+                    "Chrome History",
+                    "https://stubdownloader.services.mozilla.com/?attribution_code=c291cmNlPXd3dy5iaW5nLmNvbSZtZWRpdW09cmVmZXJyYWwmY2FtcGFpZ249KG5vdCBzZXQpJmNvbnRlbnQ9KG5vdCBzZXQpJmV4cGVyaW1lbnQ9KG5vdCBzZXQpJnZhcmlhdGlvbj0obm90IHNldCkmdWE9ZWRnZSZjbGllbnRfaWQ9NDU5NjUxODgxLjE3MDM1NTEwMTUmc2Vzc2lvbl9pZD0xMzM3MTk2NDI1JmRsc291cmNlPW1vem9yZw..&attribution_sig=be00c2e70b20b58ffd96452017476a48234b85f552e64d8a4747f88ddd83fbdd&lang=en-US&os=win&product=firefox-stub (C:\\Users\\User\\Downloads\\Firefox Installer.exe). State: Complete. Received 349976 of 349976 bytes. Interrupt Reason: No Interrupt - Success. Danger Type: Content May Be Malicious - (eg: extension is exe but Safe Browsing has not finished checking the content).",
+                    "sqlite/chrome_27_history",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1000": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:37:07.947361+00:00",
+        "date_time_max": "2023-12-26 00:37:07.947361+00:00",
+        "evidence_source": "FILE",
+        "type": "Mozilla Firefox Installer Download",
+        "description": "NTFS:\\Users\\User\\Downloads\\Firefox Installer.exe Type: file",
+        "category": "Application Installation",
+        "plugin": "filestat",
+        "files": "NTFS:\\Users\\User\\Downloads\\Firefox Installer.exe",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox Installer"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1000",
+                "raw_entry": [
+                    "2023-12-26 00:37:07.947361+00:00",
+                    "Creation Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Users\\User\\Downloads\\Firefox Installer.exe Type: file",
+                    "filestat",
+                    "NTFS:\\Users\\User\\Downloads\\Firefox Installer.exe"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    }
+}

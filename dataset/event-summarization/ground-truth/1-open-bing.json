@@ -1,0 +1,2477 @@
+{
+    "0": {
+        "id": 865,
+        "date_time_min": "2023-12-26 00:34:33.459996+00:00",
+        "date_time_max": "2023-12-26 00:34:33.459996+00:00",
+        "evidence_source": "Original URL: https://www.bing.com/bloomfilterfiles/ExpandedDomainsFilterGlobal.json",
+        "type": "Web Visit",
+        "description": "Web Visit to 'www.bing.com'",
+        "category": "Web Overview",
+        "plugin": "WEBHIST-Chrome Cache-chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Browser": "WEBHIST-Chrome",
+            "URL": "https://www.bing.com/bloomfilterfiles/ExpandedDomainsFilterGlobal.json",
+            "Domain": "www.bing.com"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 860,
+                    "date_time_min": "2023-12-26 00:34:33.896496+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Sessions\\Session_13348024473092067",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Sessions\\Session_13348024473092067 Type: file",
+                    "provenance": {
+                        "line_number": 860,
+                        "raw_entry": [
+                            "2023-12-26 00:34:33.896496+00:00",
+                            "Creation Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Sessions\\Session_13348024473092067 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Sessions\\Session_13348024473092067",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 861,
+                    "date_time_min": "2023-12-26 00:34:33.253659+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "7192d936-5efd-450d-ba3f-9c06b1e15bb9.tmp File reference: 143792-4 Parent file reference: 41783-3 Update source:  Update reason: USN_REASON_DATA_TRUNCATION",
+                    "provenance": {
+                        "line_number": 861,
+                        "raw_entry": [
+                            "2023-12-26 00:34:33.253659+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "7192d936-5efd-450d-ba3f-9c06b1e15bb9.tmp File reference: 143792-4 Parent file reference: 41783-3 Update source:  Update reason: USN_REASON_DATA_TRUNCATION",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 862,
+                    "date_time_min": "2023-12-26 00:34:33.253659+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "7192d936-5efd-450d-ba3f-9c06b1e15bb9.tmp File reference: 143792-4 Parent file reference: 41783-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 862,
+                        "raw_entry": [
+                            "2023-12-26 00:34:33.253659+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "7192d936-5efd-450d-ba3f-9c06b1e15bb9.tmp File reference: 143792-4 Parent file reference: 41783-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 863,
+                    "date_time_min": "2023-12-26 00:34:33.253659+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "7192d936-5efd-450d-ba3f-9c06b1e15bb9.tmp File reference: 143792-4 Parent file reference: 41783-3 Update source:  Update reason: USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 863,
+                        "raw_entry": [
+                            "2023-12-26 00:34:33.253659+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "7192d936-5efd-450d-ba3f-9c06b1e15bb9.tmp File reference: 143792-4 Parent file reference: 41783-3 Update source:  Update reason: USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 864,
+                    "date_time_min": "2023-12-26 00:34:33.270311+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "7192d936-5efd-450d-ba3f-9c06b1e15bb9.tmp File reference: 143792-4 Parent file reference: 41783-3 Update source:  Update reason: USN_REASON_DATA_TRUNCATION  USN_REASON_SECURITY_CHANGE",
+                    "provenance": {
+                        "line_number": 864,
+                        "raw_entry": [
+                            "2023-12-26 00:34:33.270311+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "7192d936-5efd-450d-ba3f-9c06b1e15bb9.tmp File reference: 143792-4 Parent file reference: 41783-3 Update source:  Update reason: USN_REASON_DATA_TRUNCATION  USN_REASON_SECURITY_CHANGE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 866,
+                    "date_time_min": "2023-12-26 00:34:33.471440+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "000003.log File reference: 143787-4 Parent file reference: 143782-4 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE  USN_REASON_SECURITY_CHANGE",
+                    "provenance": {
+                        "line_number": 866,
+                        "raw_entry": [
+                            "2023-12-26 00:34:33.471440+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "000003.log File reference: 143787-4 Parent file reference: 143782-4 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE  USN_REASON_SECURITY_CHANGE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 867,
+                    "date_time_min": "2023-12-26 00:34:34.216425+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "LOG File reference: 133806-3 Parent file reference: 133805-3 Update source:  Update reason: USN_REASON_RENAME_OLD_NAME",
+                    "provenance": {
+                        "line_number": 867,
+                        "raw_entry": [
+                            "2023-12-26 00:34:34.216425+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "LOG File reference: 133806-3 Parent file reference: 133805-3 Update source:  Update reason: USN_REASON_RENAME_OLD_NAME",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 868,
+                    "date_time_min": "2023-12-26 00:34:34.394221+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "LOG.old File reference: 133806-3 Parent file reference: 133805-3 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME",
+                    "provenance": {
+                        "line_number": 868,
+                        "raw_entry": [
+                            "2023-12-26 00:34:34.394221+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "LOG.old File reference: 133806-3 Parent file reference: 133805-3 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 869,
+                    "date_time_min": "2023-12-26 00:34:34.549926+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "LOG File reference: 143793-4 Parent file reference: 133805-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 869,
+                        "raw_entry": [
+                            "2023-12-26 00:34:34.549926+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "LOG File reference: 143793-4 Parent file reference: 133805-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 870,
+                    "date_time_min": "2023-12-26 00:34:34.549926+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "LOG.old File reference: 133806-3 Parent file reference: 133805-3 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 870,
+                        "raw_entry": [
+                            "2023-12-26 00:34:34.549926+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "LOG.old File reference: 133806-3 Parent file reference: 133805-3 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 865,
+            "description": "URL found in Original URL: https://www.bing.com/bloomfilterfiles/ExpandedDomainsFilterGlobal.json",
+            "test_event": {
+                "type": "WEBHIST",
+                "evidence": "\\b(http|https|www)\\b"
+            },
+            "provenance": {
+                "line_number": 865,
+                "raw_entry": [
+                    "2023-12-26 00:34:33.459996+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.bing.com/bloomfilterfiles/ExpandedDomainsFilterGlobal.json",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "1": {
+        "id": 1269,
+        "date_time_min": "2023-12-26 00:34:53.188330+00:00",
+        "date_time_max": "2023-12-26 00:34:53.188330+00:00",
+        "evidence_source": "Original URL: https://edge.microsoft.com/entityextractiontemplates/api/v1/assets/find-assets?name=domains_config_gz&versio",
+        "type": "Web Visit",
+        "description": "Web Visit to 'edge.microsoft.com'",
+        "category": "Web Overview",
+        "plugin": "WEBHIST-Chrome Cache-chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Browser": "WEBHIST-Chrome",
+            "URL": "https://edge.microsoft.com/entityextractiontemplates/api/v1/assets/find-assets?name=domains_config_gz&versio",
+            "Domain": "edge.microsoft.com"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 1264,
+                    "date_time_min": "2023-12-26 00:34:52.960590+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "LOG File reference: 133860-7 Parent file reference: 175767-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE  USN_REASON_SECURITY_CHANGE",
+                    "provenance": {
+                        "line_number": 1264,
+                        "raw_entry": [
+                            "2023-12-26 00:34:52.960590+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "LOG File reference: 133860-7 Parent file reference: 175767-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE  USN_REASON_SECURITY_CHANGE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1265,
+                    "date_time_min": "2023-12-26 00:34:52.983804+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "000003.log File reference: 143808-4 Parent file reference: 134111-5 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 1265,
+                        "raw_entry": [
+                            "2023-12-26 00:34:52.983804+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "000003.log File reference: 143808-4 Parent file reference: 134111-5 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1266,
+                    "date_time_min": "2023-12-26 00:34:53.149688+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "Microsoft.AccountsControl_cw5n1h2txyewy File reference: 143809-4 Parent file reference: 130814-6 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 1266,
+                        "raw_entry": [
+                            "2023-12-26 00:34:53.149688+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "Microsoft.AccountsControl_cw5n1h2txyewy File reference: 143809-4 Parent file reference: 130814-6 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1267,
+                    "date_time_min": "2023-12-26 00:34:53.149688+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "Microsoft.AccountsControl_cw5n1h2txyewy File reference: 143809-4 Parent file reference: 130814-6 Update source:  Update reason: USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1267,
+                        "raw_entry": [
+                            "2023-12-26 00:34:53.149688+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "Microsoft.AccountsControl_cw5n1h2txyewy File reference: 143809-4 Parent file reference: 130814-6 Update source:  Update reason: USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1268,
+                    "date_time_min": "2023-12-26 00:34:53.149688+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.AccountsControl_cw5n1h2txyewy",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.AccountsControl_cw5n1h2txyewy Type: directory",
+                    "provenance": {
+                        "line_number": 1268,
+                        "raw_entry": [
+                            "2023-12-26 00:34:53.149688+00:00",
+                            "Creation Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.AccountsControl_cw5n1h2txyewy Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.AccountsControl_cw5n1h2txyewy",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 1270,
+                    "date_time_min": "2023-12-26 00:34:53.169117+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "LocalState File reference: 143812-4 Parent file reference: 143809-4 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 1270,
+                        "raw_entry": [
+                            "2023-12-26 00:34:53.169117+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "LocalState File reference: 143812-4 Parent file reference: 143809-4 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1271,
+                    "date_time_min": "2023-12-26 00:34:53.169117+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.AccountsControl_cw5n1h2txyewy\\LocalState",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.AccountsControl_cw5n1h2txyewy\\LocalState Type: directory",
+                    "provenance": {
+                        "line_number": 1271,
+                        "raw_entry": [
+                            "2023-12-26 00:34:53.169117+00:00",
+                            "Content Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.AccountsControl_cw5n1h2txyewy\\LocalState Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.AccountsControl_cw5n1h2txyewy\\LocalState",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1272,
+                    "date_time_min": "2023-12-26 00:34:53.169117+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.AccountsControl_cw5n1h2txyewy\\LocalState",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.AccountsControl_cw5n1h2txyewy\\LocalState Type: directory",
+                    "provenance": {
+                        "line_number": 1272,
+                        "raw_entry": [
+                            "2023-12-26 00:34:53.169117+00:00",
+                            "Creation Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.AccountsControl_cw5n1h2txyewy\\LocalState Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.AccountsControl_cw5n1h2txyewy\\LocalState",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1273,
+                    "date_time_min": "2023-12-26 00:34:53.176905+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "LocalState File reference: 143812-4 Parent file reference: 143809-4 Update source:  Update reason: USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1273,
+                        "raw_entry": [
+                            "2023-12-26 00:34:53.176905+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "LocalState File reference: 143812-4 Parent file reference: 143809-4 Update source:  Update reason: USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1274,
+                    "date_time_min": "2023-12-26 00:34:53.178047+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "LocalState File reference: 143812-4 Parent file reference: 143809-4 Update source:  Update reason: USN_REASON_SECURITY_CHANGE",
+                    "provenance": {
+                        "line_number": 1274,
+                        "raw_entry": [
+                            "2023-12-26 00:34:53.178047+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "LocalState File reference: 143812-4 Parent file reference: 143809-4 Update source:  Update reason: USN_REASON_SECURITY_CHANGE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 1269,
+            "description": "URL found in Original URL: https://edge.microsoft.com/entityextractiontemplates/api/v1/assets/find-assets?name=domains_config_gz&versio",
+            "test_event": {
+                "type": "WEBHIST",
+                "evidence": "\\b(http|https|www)\\b"
+            },
+            "provenance": {
+                "line_number": 1269,
+                "raw_entry": [
+                    "2023-12-26 00:34:53.188330+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://edge.microsoft.com/entityextractiontemplates/api/v1/assets/find-assets?name=domains_config_gz&versio",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "2": {
+        "id": 1552,
+        "date_time_min": "2023-12-26 00:34:59.389128+00:00",
+        "date_time_max": "2023-12-26 00:34:59.389128+00:00",
+        "evidence_source": "https://msn.com/ (MUID) Flags: [HTTP only] = False [Persistent] = True",
+        "type": "Web Visit",
+        "description": "Web Visit to 'msn.com'",
+        "category": "Web Overview",
+        "plugin": "WEBHIST-Chrome Cookies-sqlite/chrome_66_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+        "keys": {
+            "Browser": "WEBHIST-Chrome",
+            "URL": "https://msn.com/",
+            "Domain": "msn.com"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 1547,
+                    "date_time_min": "2023-12-26 00:34:58.839518+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\WinSxS\\amd64_windows-applicationmodel-datasharingsvc_31bf3856ad364e35_10.0.22621.1_none_378bb47548379c22\\dsclient.dll",
+                    "evidence": "NTFS:\\Windows\\WinSxS\\amd64_windows-applicationmodel-datasharingsvc_31bf3856ad364e35_10.0.22621.1_none_378bb47548379c22\\dsclient.dll Type: file",
+                    "provenance": {
+                        "line_number": 1547,
+                        "raw_entry": [
+                            "2023-12-26 00:34:58.839518+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_windows-applicationmodel-datasharingsvc_31bf3856ad364e35_10.0.22621.1_none_378bb47548379c22\\dsclient.dll Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_windows-applicationmodel-datasharingsvc_31bf3856ad364e35_10.0.22621.1_none_378bb47548379c22\\dsclient.dll",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1548,
+                    "date_time_min": "2023-12-26 00:34:58.845690+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "RUNTIMEBROKER.EXE-A171222F.pf File reference: 133136-2 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_TRUNCATION",
+                    "provenance": {
+                        "line_number": 1548,
+                        "raw_entry": [
+                            "2023-12-26 00:34:58.845690+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "RUNTIMEBROKER.EXE-A171222F.pf File reference: 133136-2 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_TRUNCATION",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1549,
+                    "date_time_min": "2023-12-26 00:34:58.847830+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "RUNTIMEBROKER.EXE-A171222F.pf File reference: 133136-2 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION",
+                    "provenance": {
+                        "line_number": 1549,
+                        "raw_entry": [
+                            "2023-12-26 00:34:58.847830+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "RUNTIMEBROKER.EXE-A171222F.pf File reference: 133136-2 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1550,
+                    "date_time_min": "2023-12-26 00:34:58.848744+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "RUNTIMEBROKER.EXE-A171222F.pf File reference: 133136-2 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1550,
+                        "raw_entry": [
+                            "2023-12-26 00:34:58.848744+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "RUNTIMEBROKER.EXE-A171222F.pf File reference: 133136-2 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1551,
+                    "date_time_min": "2023-12-26 00:34:59.230046+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "data_3 File reference: 133800-3 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE",
+                    "provenance": {
+                        "line_number": 1551,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.230046+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "data_3 File reference: 133800-3 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 1553,
+                    "date_time_min": "2023-12-26 00:34:59.390624+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                    "evidence": "http://ntp.msn.com/ (MUIDB) Flags: [HTTP only] = True [Persistent] = True",
+                    "provenance": {
+                        "line_number": 1553,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.390624+00:00",
+                            "Creation Time",
+                            "WEBHIST",
+                            "Chrome Cookies",
+                            "http://ntp.msn.com/ (MUIDB) Flags: [HTTP only] = True [Persistent] = True",
+                            "sqlite/chrome_66_cookies",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Chrome Cookies-sqlite/chrome_66_cookies",
+                    "keys": null
+                },
+                {
+                    "id": 1554,
+                    "date_time_min": "2023-12-26 00:34:59.391080+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                    "evidence": "http://msn.com/ (_EDGE_V) Flags: [HTTP only] = True [Persistent] = True",
+                    "provenance": {
+                        "line_number": 1554,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.391080+00:00",
+                            "Creation Time",
+                            "WEBHIST",
+                            "Chrome Cookies",
+                            "http://msn.com/ (_EDGE_V) Flags: [HTTP only] = True [Persistent] = True",
+                            "sqlite/chrome_66_cookies",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Chrome Cookies-sqlite/chrome_66_cookies",
+                    "keys": null
+                },
+                {
+                    "id": 1555,
+                    "date_time_min": "2023-12-26 00:34:59.795550+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "data_2 File reference: 133798-3 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE",
+                    "provenance": {
+                        "line_number": 1555,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.795550+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "data_2 File reference: 133798-3 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1556,
+                    "date_time_min": "2023-12-26 00:34:59.795550+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\f_000002",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\f_000002 Type: file",
+                    "provenance": {
+                        "line_number": 1556,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.795550+00:00",
+                            "Creation Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\f_000002 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\f_000002",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1557,
+                    "date_time_min": "2023-12-26 00:34:59.802326+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "f_000002 File reference: 175646-5 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 1557,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.802326+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "f_000002 File reference: 175646-5 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 1552,
+            "description": "URL found in https://msn.com/ (MUID) Flags: [HTTP only] = False [Persistent] = True",
+            "test_event": {
+                "type": "WEBHIST",
+                "evidence": "\\b(http|https|www)\\b"
+            },
+            "provenance": {
+                "line_number": 1552,
+                "raw_entry": [
+                    "2023-12-26 00:34:59.389128+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cookies",
+                    "https://msn.com/ (MUID) Flags: [HTTP only] = False [Persistent] = True",
+                    "sqlite/chrome_66_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "3": {
+        "id": 1553,
+        "date_time_min": "2023-12-26 00:34:59.390624+00:00",
+        "date_time_max": "2023-12-26 00:34:59.390624+00:00",
+        "evidence_source": "http://ntp.msn.com/ (MUIDB) Flags: [HTTP only] = True [Persistent] = True",
+        "type": "Web Visit",
+        "description": "Web Visit to 'ntp.msn.com'",
+        "category": "Web Overview",
+        "plugin": "WEBHIST-Chrome Cookies-sqlite/chrome_66_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+        "keys": {
+            "Browser": "WEBHIST-Chrome",
+            "URL": "http://ntp.msn.com/",
+            "Domain": "ntp.msn.com"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 1548,
+                    "date_time_min": "2023-12-26 00:34:58.845690+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "RUNTIMEBROKER.EXE-A171222F.pf File reference: 133136-2 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_TRUNCATION",
+                    "provenance": {
+                        "line_number": 1548,
+                        "raw_entry": [
+                            "2023-12-26 00:34:58.845690+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "RUNTIMEBROKER.EXE-A171222F.pf File reference: 133136-2 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_TRUNCATION",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1549,
+                    "date_time_min": "2023-12-26 00:34:58.847830+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "RUNTIMEBROKER.EXE-A171222F.pf File reference: 133136-2 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION",
+                    "provenance": {
+                        "line_number": 1549,
+                        "raw_entry": [
+                            "2023-12-26 00:34:58.847830+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "RUNTIMEBROKER.EXE-A171222F.pf File reference: 133136-2 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1550,
+                    "date_time_min": "2023-12-26 00:34:58.848744+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "RUNTIMEBROKER.EXE-A171222F.pf File reference: 133136-2 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1550,
+                        "raw_entry": [
+                            "2023-12-26 00:34:58.848744+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "RUNTIMEBROKER.EXE-A171222F.pf File reference: 133136-2 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1551,
+                    "date_time_min": "2023-12-26 00:34:59.230046+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "data_3 File reference: 133800-3 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE",
+                    "provenance": {
+                        "line_number": 1551,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.230046+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "data_3 File reference: 133800-3 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1552,
+                    "date_time_min": "2023-12-26 00:34:59.389128+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                    "evidence": "https://msn.com/ (MUID) Flags: [HTTP only] = False [Persistent] = True",
+                    "provenance": {
+                        "line_number": 1552,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.389128+00:00",
+                            "Creation Time",
+                            "WEBHIST",
+                            "Chrome Cookies",
+                            "https://msn.com/ (MUID) Flags: [HTTP only] = False [Persistent] = True",
+                            "sqlite/chrome_66_cookies",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Chrome Cookies-sqlite/chrome_66_cookies",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 1554,
+                    "date_time_min": "2023-12-26 00:34:59.391080+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                    "evidence": "http://msn.com/ (_EDGE_V) Flags: [HTTP only] = True [Persistent] = True",
+                    "provenance": {
+                        "line_number": 1554,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.391080+00:00",
+                            "Creation Time",
+                            "WEBHIST",
+                            "Chrome Cookies",
+                            "http://msn.com/ (_EDGE_V) Flags: [HTTP only] = True [Persistent] = True",
+                            "sqlite/chrome_66_cookies",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Chrome Cookies-sqlite/chrome_66_cookies",
+                    "keys": null
+                },
+                {
+                    "id": 1555,
+                    "date_time_min": "2023-12-26 00:34:59.795550+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "data_2 File reference: 133798-3 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE",
+                    "provenance": {
+                        "line_number": 1555,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.795550+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "data_2 File reference: 133798-3 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1556,
+                    "date_time_min": "2023-12-26 00:34:59.795550+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\f_000002",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\f_000002 Type: file",
+                    "provenance": {
+                        "line_number": 1556,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.795550+00:00",
+                            "Creation Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\f_000002 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\f_000002",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1557,
+                    "date_time_min": "2023-12-26 00:34:59.802326+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "f_000002 File reference: 175646-5 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 1557,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.802326+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "f_000002 File reference: 175646-5 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1558,
+                    "date_time_min": "2023-12-26 00:34:59.803797+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "f_000002 File reference: 175646-5 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1558,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.803797+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "f_000002 File reference: 175646-5 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 1553,
+            "description": "URL found in http://ntp.msn.com/ (MUIDB) Flags: [HTTP only] = True [Persistent] = True",
+            "test_event": {
+                "type": "WEBHIST",
+                "evidence": "\\b(http|https|www)\\b"
+            },
+            "provenance": {
+                "line_number": 1553,
+                "raw_entry": [
+                    "2023-12-26 00:34:59.390624+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cookies",
+                    "http://ntp.msn.com/ (MUIDB) Flags: [HTTP only] = True [Persistent] = True",
+                    "sqlite/chrome_66_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "4": {
+        "id": 1554,
+        "date_time_min": "2023-12-26 00:34:59.391080+00:00",
+        "date_time_max": "2023-12-26 00:34:59.391080+00:00",
+        "evidence_source": "http://msn.com/ (_EDGE_V) Flags: [HTTP only] = True [Persistent] = True",
+        "type": "Web Visit",
+        "description": "Web Visit to 'msn.com'",
+        "category": "Web Overview",
+        "plugin": "WEBHIST-Chrome Cookies-sqlite/chrome_66_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+        "keys": {
+            "Browser": "WEBHIST-Chrome",
+            "URL": "http://msn.com/",
+            "Domain": "msn.com"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 1549,
+                    "date_time_min": "2023-12-26 00:34:58.847830+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "RUNTIMEBROKER.EXE-A171222F.pf File reference: 133136-2 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION",
+                    "provenance": {
+                        "line_number": 1549,
+                        "raw_entry": [
+                            "2023-12-26 00:34:58.847830+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "RUNTIMEBROKER.EXE-A171222F.pf File reference: 133136-2 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1550,
+                    "date_time_min": "2023-12-26 00:34:58.848744+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "RUNTIMEBROKER.EXE-A171222F.pf File reference: 133136-2 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1550,
+                        "raw_entry": [
+                            "2023-12-26 00:34:58.848744+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "RUNTIMEBROKER.EXE-A171222F.pf File reference: 133136-2 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1551,
+                    "date_time_min": "2023-12-26 00:34:59.230046+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "data_3 File reference: 133800-3 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE",
+                    "provenance": {
+                        "line_number": 1551,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.230046+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "data_3 File reference: 133800-3 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1552,
+                    "date_time_min": "2023-12-26 00:34:59.389128+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                    "evidence": "https://msn.com/ (MUID) Flags: [HTTP only] = False [Persistent] = True",
+                    "provenance": {
+                        "line_number": 1552,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.389128+00:00",
+                            "Creation Time",
+                            "WEBHIST",
+                            "Chrome Cookies",
+                            "https://msn.com/ (MUID) Flags: [HTTP only] = False [Persistent] = True",
+                            "sqlite/chrome_66_cookies",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Chrome Cookies-sqlite/chrome_66_cookies",
+                    "keys": null
+                },
+                {
+                    "id": 1553,
+                    "date_time_min": "2023-12-26 00:34:59.390624+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                    "evidence": "http://ntp.msn.com/ (MUIDB) Flags: [HTTP only] = True [Persistent] = True",
+                    "provenance": {
+                        "line_number": 1553,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.390624+00:00",
+                            "Creation Time",
+                            "WEBHIST",
+                            "Chrome Cookies",
+                            "http://ntp.msn.com/ (MUIDB) Flags: [HTTP only] = True [Persistent] = True",
+                            "sqlite/chrome_66_cookies",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Chrome Cookies-sqlite/chrome_66_cookies",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 1555,
+                    "date_time_min": "2023-12-26 00:34:59.795550+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "data_2 File reference: 133798-3 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE",
+                    "provenance": {
+                        "line_number": 1555,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.795550+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "data_2 File reference: 133798-3 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1556,
+                    "date_time_min": "2023-12-26 00:34:59.795550+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\f_000002",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\f_000002 Type: file",
+                    "provenance": {
+                        "line_number": 1556,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.795550+00:00",
+                            "Creation Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\f_000002 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\f_000002",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1557,
+                    "date_time_min": "2023-12-26 00:34:59.802326+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "f_000002 File reference: 175646-5 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 1557,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.802326+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "f_000002 File reference: 175646-5 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1558,
+                    "date_time_min": "2023-12-26 00:34:59.803797+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "f_000002 File reference: 175646-5 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1558,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.803797+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "f_000002 File reference: 175646-5 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1559,
+                    "date_time_min": "2023-12-26 00:34:59.811263+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "f_000002 File reference: 175646-5 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_DATA_EXTEND",
+                    "provenance": {
+                        "line_number": 1559,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.811263+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "f_000002 File reference: 175646-5 Parent file reference: 132101-3 Update source:  Update reason: USN_REASON_DATA_EXTEND",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 1554,
+            "description": "URL found in http://msn.com/ (_EDGE_V) Flags: [HTTP only] = True [Persistent] = True",
+            "test_event": {
+                "type": "WEBHIST",
+                "evidence": "\\b(http|https|www)\\b"
+            },
+            "provenance": {
+                "line_number": 1554,
+                "raw_entry": [
+                    "2023-12-26 00:34:59.391080+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cookies",
+                    "http://msn.com/ (_EDGE_V) Flags: [HTTP only] = True [Persistent] = True",
+                    "sqlite/chrome_66_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "5": {
+        "id": 1571,
+        "date_time_min": "2023-12-26 00:35:00.425970+00:00",
+        "date_time_max": "2023-12-26 00:35:00.425970+00:00",
+        "evidence_source": "Original URL: https://ntp.msn.com/bundles/v1/edgeChromium/latest/SSR-extension.3665564e43732e273662.js",
+        "type": "Web Visit",
+        "description": "Web Visit to 'ntp.msn.com'",
+        "category": "Web Overview",
+        "plugin": "WEBHIST-Chrome Cache-chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Browser": "WEBHIST-Chrome",
+            "URL": "https://ntp.msn.com/bundles/v1/edgeChromium/latest/SSR-extension.3665564e43732e273662.js",
+            "Domain": "ntp.msn.com"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 1566,
+                    "date_time_min": "2023-12-26 00:34:59.886207+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "settings.dat File reference: 132060-3 Parent file reference: 132056-3 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION",
+                    "provenance": {
+                        "line_number": 1566,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.886207+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "settings.dat File reference: 132060-3 Parent file reference: 132056-3 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1567,
+                    "date_time_min": "2023-12-26 00:34:59.886207+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "settings.dat File reference: 132060-3 Parent file reference: 132056-3 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1567,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.886207+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "settings.dat File reference: 132060-3 Parent file reference: 132056-3 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1568,
+                    "date_time_min": "2023-12-26 00:34:59.886207+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "settings.dat File reference: 132060-3 Parent file reference: 132056-3 Update source:  Update reason: USN_REASON_DATA_TRUNCATION",
+                    "provenance": {
+                        "line_number": 1568,
+                        "raw_entry": [
+                            "2023-12-26 00:34:59.886207+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "settings.dat File reference: 132060-3 Parent file reference: 132056-3 Update source:  Update reason: USN_REASON_DATA_TRUNCATION",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1569,
+                    "date_time_min": "2023-12-26 00:35:00.233952+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                    "evidence": "[10001 / 0x2711] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.AccountsControl_10.0.22621.1_neutral__cw5n1h2txyewy'  '0x00000000'] Computer Name: WinDev2311Eval Record Number: 8465 Event Level: 5",
+                    "provenance": {
+                        "line_number": 1569,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.233952+00:00",
+                            "Content Modification Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[10001 / 0x2711] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.AccountsControl_10.0.22621.1_neutral__cw5n1h2txyewy'  '0x00000000'] Computer Name: WinDev2311Eval Record Number: 8465 Event Level: 5",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1570,
+                    "date_time_min": "2023-12-26 00:35:00.233952+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                    "evidence": "[10001 / 0x2711] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.AccountsControl_10.0.22621.1_neutral__cw5n1h2txyewy'  '0x00000000'] Computer Name: WinDev2311Eval Record Number: 8465 Event Level: 5",
+                    "provenance": {
+                        "line_number": 1570,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.233952+00:00",
+                            "Creation Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[10001 / 0x2711] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.AccountsControl_10.0.22621.1_neutral__cw5n1h2txyewy'  '0x00000000'] Computer Name: WinDev2311Eval Record Number: 8465 Event Level: 5",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 1572,
+                    "date_time_min": "2023-12-26 00:35:00.234160+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                    "evidence": "[10001 / 0x2711] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.AccountsControl_10.0.22621.1_neutral__cw5n1h2txyewy'  '0x00000000'] Computer Name: WinDev2311Eval Record Number: 8466 Event Level: 5",
+                    "provenance": {
+                        "line_number": 1572,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.234160+00:00",
+                            "Content Modification Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[10001 / 0x2711] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.AccountsControl_10.0.22621.1_neutral__cw5n1h2txyewy'  '0x00000000'] Computer Name: WinDev2311Eval Record Number: 8466 Event Level: 5",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1573,
+                    "date_time_min": "2023-12-26 00:35:00.234160+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                    "evidence": "[10001 / 0x2711] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.AccountsControl_10.0.22621.1_neutral__cw5n1h2txyewy'  '0x00000000'] Computer Name: WinDev2311Eval Record Number: 8466 Event Level: 5",
+                    "provenance": {
+                        "line_number": 1573,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.234160+00:00",
+                            "Creation Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[10001 / 0x2711] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.AccountsControl_10.0.22621.1_neutral__cw5n1h2txyewy'  '0x00000000'] Computer Name: WinDev2311Eval Record Number: 8466 Event Level: 5",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1574,
+                    "date_time_min": "2023-12-26 00:35:00.574304+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "ntuser.dat.LOG2 File reference: 42598-3 Parent file reference: 172-9 Update source:  Update reason: USN_REASON_DATA_OVERWRITE",
+                    "provenance": {
+                        "line_number": 1574,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.574304+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "ntuser.dat.LOG2 File reference: 42598-3 Parent file reference: 172-9 Update source:  Update reason: USN_REASON_DATA_OVERWRITE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1575,
+                    "date_time_min": "2023-12-26 00:35:00.629725+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "evidence": "Original URL: https://edgeassetservice.azureedge.net/assets/domains_config_gz/3.0.5/asset?sv=2017-07-29&sr=c&sig=iWnNdiC6i",
+                    "provenance": {
+                        "line_number": 1575,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.629725+00:00",
+                            "Creation Time",
+                            "WEBHIST",
+                            "Chrome Cache",
+                            "Original URL: https://edgeassetservice.azureedge.net/assets/domains_config_gz/3.0.5/asset?sv=2017-07-29&sr=c&sig=iWnNdiC6i",
+                            "chrome_cache",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Chrome Cache-chrome_cache",
+                    "keys": null
+                },
+                {
+                    "id": 1576,
+                    "date_time_min": "2023-12-26 00:35:00.648440+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "evidence": "Original URL: https://ntp.msn.com/bundles/v1/edgeChromium/latest/web-worker.a1e7085adc01f64a7777.js",
+                    "provenance": {
+                        "line_number": 1576,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.648440+00:00",
+                            "Creation Time",
+                            "WEBHIST",
+                            "Chrome Cache",
+                            "Original URL: https://ntp.msn.com/bundles/v1/edgeChromium/latest/web-worker.a1e7085adc01f64a7777.js",
+                            "chrome_cache",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Chrome Cache-chrome_cache",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 1571,
+            "description": "URL found in Original URL: https://ntp.msn.com/bundles/v1/edgeChromium/latest/SSR-extension.3665564e43732e273662.js",
+            "test_event": {
+                "type": "WEBHIST",
+                "evidence": "\\b(http|https|www)\\b"
+            },
+            "provenance": {
+                "line_number": 1571,
+                "raw_entry": [
+                    "2023-12-26 00:35:00.425970+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://ntp.msn.com/bundles/v1/edgeChromium/latest/SSR-extension.3665564e43732e273662.js",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "6": {
+        "id": 1575,
+        "date_time_min": "2023-12-26 00:35:00.629725+00:00",
+        "date_time_max": "2023-12-26 00:35:00.629725+00:00",
+        "evidence_source": "Original URL: https://edgeassetservice.azureedge.net/assets/domains_config_gz/3.0.5/asset?sv=2017-07-29&sr=c&sig=iWnNdiC6i",
+        "type": "Web Visit",
+        "description": "Web Visit to 'edgeassetservice.azureedge.net'",
+        "category": "Web Overview",
+        "plugin": "WEBHIST-Chrome Cache-chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Browser": "WEBHIST-Chrome",
+            "URL": "https://edgeassetservice.azureedge.net/assets/domains_config_gz/3.0.5/asset?sv=2017-07-29&sr=c&sig=iWnNdiC6i",
+            "Domain": "edgeassetservice.azureedge.net"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 1570,
+                    "date_time_min": "2023-12-26 00:35:00.233952+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                    "evidence": "[10001 / 0x2711] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.AccountsControl_10.0.22621.1_neutral__cw5n1h2txyewy'  '0x00000000'] Computer Name: WinDev2311Eval Record Number: 8465 Event Level: 5",
+                    "provenance": {
+                        "line_number": 1570,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.233952+00:00",
+                            "Creation Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[10001 / 0x2711] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.AccountsControl_10.0.22621.1_neutral__cw5n1h2txyewy'  '0x00000000'] Computer Name: WinDev2311Eval Record Number: 8465 Event Level: 5",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1571,
+                    "date_time_min": "2023-12-26 00:35:00.425970+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "evidence": "Original URL: https://ntp.msn.com/bundles/v1/edgeChromium/latest/SSR-extension.3665564e43732e273662.js",
+                    "provenance": {
+                        "line_number": 1571,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.425970+00:00",
+                            "Creation Time",
+                            "WEBHIST",
+                            "Chrome Cache",
+                            "Original URL: https://ntp.msn.com/bundles/v1/edgeChromium/latest/SSR-extension.3665564e43732e273662.js",
+                            "chrome_cache",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Chrome Cache-chrome_cache",
+                    "keys": null
+                },
+                {
+                    "id": 1572,
+                    "date_time_min": "2023-12-26 00:35:00.234160+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                    "evidence": "[10001 / 0x2711] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.AccountsControl_10.0.22621.1_neutral__cw5n1h2txyewy'  '0x00000000'] Computer Name: WinDev2311Eval Record Number: 8466 Event Level: 5",
+                    "provenance": {
+                        "line_number": 1572,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.234160+00:00",
+                            "Content Modification Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[10001 / 0x2711] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.AccountsControl_10.0.22621.1_neutral__cw5n1h2txyewy'  '0x00000000'] Computer Name: WinDev2311Eval Record Number: 8466 Event Level: 5",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1573,
+                    "date_time_min": "2023-12-26 00:35:00.234160+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                    "evidence": "[10001 / 0x2711] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.AccountsControl_10.0.22621.1_neutral__cw5n1h2txyewy'  '0x00000000'] Computer Name: WinDev2311Eval Record Number: 8466 Event Level: 5",
+                    "provenance": {
+                        "line_number": 1573,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.234160+00:00",
+                            "Creation Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[10001 / 0x2711] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.AccountsControl_10.0.22621.1_neutral__cw5n1h2txyewy'  '0x00000000'] Computer Name: WinDev2311Eval Record Number: 8466 Event Level: 5",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1574,
+                    "date_time_min": "2023-12-26 00:35:00.574304+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "ntuser.dat.LOG2 File reference: 42598-3 Parent file reference: 172-9 Update source:  Update reason: USN_REASON_DATA_OVERWRITE",
+                    "provenance": {
+                        "line_number": 1574,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.574304+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "ntuser.dat.LOG2 File reference: 42598-3 Parent file reference: 172-9 Update source:  Update reason: USN_REASON_DATA_OVERWRITE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 1576,
+                    "date_time_min": "2023-12-26 00:35:00.648440+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "evidence": "Original URL: https://ntp.msn.com/bundles/v1/edgeChromium/latest/web-worker.a1e7085adc01f64a7777.js",
+                    "provenance": {
+                        "line_number": 1576,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.648440+00:00",
+                            "Creation Time",
+                            "WEBHIST",
+                            "Chrome Cache",
+                            "Original URL: https://ntp.msn.com/bundles/v1/edgeChromium/latest/web-worker.a1e7085adc01f64a7777.js",
+                            "chrome_cache",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Chrome Cache-chrome_cache",
+                    "keys": null
+                },
+                {
+                    "id": 1577,
+                    "date_time_min": "2023-12-26 00:35:00.679960+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-PushNotification-Platform%4Operational.evtx",
+                    "evidence": "[1208 / 0x04b8] Provider identifier: {88cd9180-4491-4640-b571-e3bee2527943} Source Name: Microsoft-Windows-PushNotifications-Platform Strings: ['0'  '0'] Computer Name: WinDev2311Eval Record Number: 1621 Event Level: 4",
+                    "provenance": {
+                        "line_number": 1577,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.679960+00:00",
+                            "Content Modification Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[1208 / 0x04b8] Provider identifier: {88cd9180-4491-4640-b571-e3bee2527943} Source Name: Microsoft-Windows-PushNotifications-Platform Strings: ['0'  '0'] Computer Name: WinDev2311Eval Record Number: 1621 Event Level: 4",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-PushNotification-Platform%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1578,
+                    "date_time_min": "2023-12-26 00:35:00.679960+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-PushNotification-Platform%4Operational.evtx",
+                    "evidence": "[1208 / 0x04b8] Provider identifier: {88cd9180-4491-4640-b571-e3bee2527943} Source Name: Microsoft-Windows-PushNotifications-Platform Strings: ['0'  '0'] Computer Name: WinDev2311Eval Record Number: 1621 Event Level: 4",
+                    "provenance": {
+                        "line_number": 1578,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.679960+00:00",
+                            "Creation Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[1208 / 0x04b8] Provider identifier: {88cd9180-4491-4640-b571-e3bee2527943} Source Name: Microsoft-Windows-PushNotifications-Platform Strings: ['0'  '0'] Computer Name: WinDev2311Eval Record Number: 1621 Event Level: 4",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-PushNotification-Platform%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1579,
+                    "date_time_min": "2023-12-26 00:35:00.680519+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-PushNotification-Platform%4Operational.evtx",
+                    "evidence": "[1211 / 0x04bb] Provider identifier: {88cd9180-4491-4640-b571-e3bee2527943} Source Name: Microsoft-Windows-PushNotifications-Platform Strings: ['0'  'client.wns.windows.com'  '443'] Computer Name: WinDev2311Eval Record Number: 1622 Event Level: 4",
+                    "provenance": {
+                        "line_number": 1579,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.680519+00:00",
+                            "Content Modification Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[1211 / 0x04bb] Provider identifier: {88cd9180-4491-4640-b571-e3bee2527943} Source Name: Microsoft-Windows-PushNotifications-Platform Strings: ['0'  'client.wns.windows.com'  '443'] Computer Name: WinDev2311Eval Record Number: 1622 Event Level: 4",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-PushNotification-Platform%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1580,
+                    "date_time_min": "2023-12-26 00:35:00.680519+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-PushNotification-Platform%4Operational.evtx",
+                    "evidence": "[1211 / 0x04bb] Provider identifier: {88cd9180-4491-4640-b571-e3bee2527943} Source Name: Microsoft-Windows-PushNotifications-Platform Strings: ['0'  'client.wns.windows.com'  '443'] Computer Name: WinDev2311Eval Record Number: 1622 Event Level: 4",
+                    "provenance": {
+                        "line_number": 1580,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.680519+00:00",
+                            "Creation Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[1211 / 0x04bb] Provider identifier: {88cd9180-4491-4640-b571-e3bee2527943} Source Name: Microsoft-Windows-PushNotifications-Platform Strings: ['0'  'client.wns.windows.com'  '443'] Computer Name: WinDev2311Eval Record Number: 1622 Event Level: 4",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-PushNotification-Platform%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 1575,
+            "description": "URL found in Original URL: https://edgeassetservice.azureedge.net/assets/domains_config_gz/3.0.5/asset?sv=2017-07-29&sr=c&sig=iWnNdiC6i",
+            "test_event": {
+                "type": "WEBHIST",
+                "evidence": "\\b(http|https|www)\\b"
+            },
+            "provenance": {
+                "line_number": 1575,
+                "raw_entry": [
+                    "2023-12-26 00:35:00.629725+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://edgeassetservice.azureedge.net/assets/domains_config_gz/3.0.5/asset?sv=2017-07-29&sr=c&sig=iWnNdiC6i",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "7": {
+        "id": 1576,
+        "date_time_min": "2023-12-26 00:35:00.648440+00:00",
+        "date_time_max": "2023-12-26 00:35:00.648440+00:00",
+        "evidence_source": "Original URL: https://ntp.msn.com/bundles/v1/edgeChromium/latest/web-worker.a1e7085adc01f64a7777.js",
+        "type": "Web Visit",
+        "description": "Web Visit to 'ntp.msn.com'",
+        "category": "Web Overview",
+        "plugin": "WEBHIST-Chrome Cache-chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Browser": "WEBHIST-Chrome",
+            "URL": "https://ntp.msn.com/bundles/v1/edgeChromium/latest/web-worker.a1e7085adc01f64a7777.js",
+            "Domain": "ntp.msn.com"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 1571,
+                    "date_time_min": "2023-12-26 00:35:00.425970+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "evidence": "Original URL: https://ntp.msn.com/bundles/v1/edgeChromium/latest/SSR-extension.3665564e43732e273662.js",
+                    "provenance": {
+                        "line_number": 1571,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.425970+00:00",
+                            "Creation Time",
+                            "WEBHIST",
+                            "Chrome Cache",
+                            "Original URL: https://ntp.msn.com/bundles/v1/edgeChromium/latest/SSR-extension.3665564e43732e273662.js",
+                            "chrome_cache",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Chrome Cache-chrome_cache",
+                    "keys": null
+                },
+                {
+                    "id": 1572,
+                    "date_time_min": "2023-12-26 00:35:00.234160+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                    "evidence": "[10001 / 0x2711] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.AccountsControl_10.0.22621.1_neutral__cw5n1h2txyewy'  '0x00000000'] Computer Name: WinDev2311Eval Record Number: 8466 Event Level: 5",
+                    "provenance": {
+                        "line_number": 1572,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.234160+00:00",
+                            "Content Modification Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[10001 / 0x2711] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.AccountsControl_10.0.22621.1_neutral__cw5n1h2txyewy'  '0x00000000'] Computer Name: WinDev2311Eval Record Number: 8466 Event Level: 5",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1573,
+                    "date_time_min": "2023-12-26 00:35:00.234160+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                    "evidence": "[10001 / 0x2711] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.AccountsControl_10.0.22621.1_neutral__cw5n1h2txyewy'  '0x00000000'] Computer Name: WinDev2311Eval Record Number: 8466 Event Level: 5",
+                    "provenance": {
+                        "line_number": 1573,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.234160+00:00",
+                            "Creation Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[10001 / 0x2711] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['Microsoft.AccountsControl_10.0.22621.1_neutral__cw5n1h2txyewy'  '0x00000000'] Computer Name: WinDev2311Eval Record Number: 8466 Event Level: 5",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1574,
+                    "date_time_min": "2023-12-26 00:35:00.574304+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "ntuser.dat.LOG2 File reference: 42598-3 Parent file reference: 172-9 Update source:  Update reason: USN_REASON_DATA_OVERWRITE",
+                    "provenance": {
+                        "line_number": 1574,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.574304+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "ntuser.dat.LOG2 File reference: 42598-3 Parent file reference: 172-9 Update source:  Update reason: USN_REASON_DATA_OVERWRITE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1575,
+                    "date_time_min": "2023-12-26 00:35:00.629725+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "evidence": "Original URL: https://edgeassetservice.azureedge.net/assets/domains_config_gz/3.0.5/asset?sv=2017-07-29&sr=c&sig=iWnNdiC6i",
+                    "provenance": {
+                        "line_number": 1575,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.629725+00:00",
+                            "Creation Time",
+                            "WEBHIST",
+                            "Chrome Cache",
+                            "Original URL: https://edgeassetservice.azureedge.net/assets/domains_config_gz/3.0.5/asset?sv=2017-07-29&sr=c&sig=iWnNdiC6i",
+                            "chrome_cache",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Chrome Cache-chrome_cache",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 1577,
+                    "date_time_min": "2023-12-26 00:35:00.679960+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-PushNotification-Platform%4Operational.evtx",
+                    "evidence": "[1208 / 0x04b8] Provider identifier: {88cd9180-4491-4640-b571-e3bee2527943} Source Name: Microsoft-Windows-PushNotifications-Platform Strings: ['0'  '0'] Computer Name: WinDev2311Eval Record Number: 1621 Event Level: 4",
+                    "provenance": {
+                        "line_number": 1577,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.679960+00:00",
+                            "Content Modification Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[1208 / 0x04b8] Provider identifier: {88cd9180-4491-4640-b571-e3bee2527943} Source Name: Microsoft-Windows-PushNotifications-Platform Strings: ['0'  '0'] Computer Name: WinDev2311Eval Record Number: 1621 Event Level: 4",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-PushNotification-Platform%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1578,
+                    "date_time_min": "2023-12-26 00:35:00.679960+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-PushNotification-Platform%4Operational.evtx",
+                    "evidence": "[1208 / 0x04b8] Provider identifier: {88cd9180-4491-4640-b571-e3bee2527943} Source Name: Microsoft-Windows-PushNotifications-Platform Strings: ['0'  '0'] Computer Name: WinDev2311Eval Record Number: 1621 Event Level: 4",
+                    "provenance": {
+                        "line_number": 1578,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.679960+00:00",
+                            "Creation Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[1208 / 0x04b8] Provider identifier: {88cd9180-4491-4640-b571-e3bee2527943} Source Name: Microsoft-Windows-PushNotifications-Platform Strings: ['0'  '0'] Computer Name: WinDev2311Eval Record Number: 1621 Event Level: 4",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-PushNotification-Platform%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1579,
+                    "date_time_min": "2023-12-26 00:35:00.680519+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-PushNotification-Platform%4Operational.evtx",
+                    "evidence": "[1211 / 0x04bb] Provider identifier: {88cd9180-4491-4640-b571-e3bee2527943} Source Name: Microsoft-Windows-PushNotifications-Platform Strings: ['0'  'client.wns.windows.com'  '443'] Computer Name: WinDev2311Eval Record Number: 1622 Event Level: 4",
+                    "provenance": {
+                        "line_number": 1579,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.680519+00:00",
+                            "Content Modification Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[1211 / 0x04bb] Provider identifier: {88cd9180-4491-4640-b571-e3bee2527943} Source Name: Microsoft-Windows-PushNotifications-Platform Strings: ['0'  'client.wns.windows.com'  '443'] Computer Name: WinDev2311Eval Record Number: 1622 Event Level: 4",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-PushNotification-Platform%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1580,
+                    "date_time_min": "2023-12-26 00:35:00.680519+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-PushNotification-Platform%4Operational.evtx",
+                    "evidence": "[1211 / 0x04bb] Provider identifier: {88cd9180-4491-4640-b571-e3bee2527943} Source Name: Microsoft-Windows-PushNotifications-Platform Strings: ['0'  'client.wns.windows.com'  '443'] Computer Name: WinDev2311Eval Record Number: 1622 Event Level: 4",
+                    "provenance": {
+                        "line_number": 1580,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.680519+00:00",
+                            "Creation Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[1211 / 0x04bb] Provider identifier: {88cd9180-4491-4640-b571-e3bee2527943} Source Name: Microsoft-Windows-PushNotifications-Platform Strings: ['0'  'client.wns.windows.com'  '443'] Computer Name: WinDev2311Eval Record Number: 1622 Event Level: 4",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-PushNotification-Platform%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1581,
+                    "date_time_min": "2023-12-26 00:35:00.731025+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-StateRepository%4Operational.evtx",
+                    "evidence": "[271 / 0x010f] Provider identifier: {89592015-d996-4636-8f61-066b5d4dd739} Source Name: Microsoft-Windows-StateRepository Strings: ['0x00000000'] Computer Name: WinDev2311Eval Record Number: 1754 Event Level: 5",
+                    "provenance": {
+                        "line_number": 1581,
+                        "raw_entry": [
+                            "2023-12-26 00:35:00.731025+00:00",
+                            "Content Modification Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[271 / 0x010f] Provider identifier: {89592015-d996-4636-8f61-066b5d4dd739} Source Name: Microsoft-Windows-StateRepository Strings: ['0x00000000'] Computer Name: WinDev2311Eval Record Number: 1754 Event Level: 5",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-StateRepository%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 1576,
+            "description": "URL found in Original URL: https://ntp.msn.com/bundles/v1/edgeChromium/latest/web-worker.a1e7085adc01f64a7777.js",
+            "test_event": {
+                "type": "WEBHIST",
+                "evidence": "\\b(http|https|www)\\b"
+            },
+            "provenance": {
+                "line_number": 1576,
+                "raw_entry": [
+                    "2023-12-26 00:35:00.648440+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://ntp.msn.com/bundles/v1/edgeChromium/latest/web-worker.a1e7085adc01f64a7777.js",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "8": {
+        "id": 1719,
+        "date_time_min": "2023-12-26 00:35:04.505863+00:00",
+        "date_time_max": "2023-12-26 00:35:04.505863+00:00",
+        "evidence_source": "Original URL: https://www.microsoft.com/en-us/edge/welcome?ep=255&form=MT00L8&es=59",
+        "type": "Web Visit",
+        "description": "Web Visit to 'www.microsoft.com'",
+        "category": "Web Overview",
+        "plugin": "WEBHIST-Chrome Cache-chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Browser": "WEBHIST-Chrome",
+            "URL": "https://www.microsoft.com/en-us/edge/welcome?ep=255&form=MT00L8&es=59",
+            "Domain": "www.microsoft.com"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 1714,
+                    "date_time_min": "2023-12-26 00:35:04.156559+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\databases\\Databases.db-journal",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\databases\\Databases.db-journal Type: file",
+                    "provenance": {
+                        "line_number": 1714,
+                        "raw_entry": [
+                            "2023-12-26 00:35:04.156559+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\databases\\Databases.db-journal Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\databases\\Databases.db-journal",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1715,
+                    "date_time_min": "2023-12-26 00:35:04.171503+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\databases\\Databases.db-journal",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\databases\\Databases.db-journal Type: file",
+                    "provenance": {
+                        "line_number": 1715,
+                        "raw_entry": [
+                            "2023-12-26 00:35:04.171503+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\databases\\Databases.db-journal Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\databases\\Databases.db-journal",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1716,
+                    "date_time_min": "2023-12-26 00:35:04.211970+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-LiveId%4Operational.evtx",
+                    "evidence": "[6116 / 0x17e4] Provider identifier: {05f02597-fe85-4e67-8542-69567ab8fd4f} Source Name: Microsoft-Windows-LiveId Strings: ['<S:Envelope><S:Header><wsa:Action wsu:Id=\"Action\" S:mustUnderstand=\"1\">*</wsa:Action><wsa:To wsu:Id=\"To\" S:mustUnderstand=\"1\">*</wsa:To><wsse:Security S:mustUnderstand=\"1\"><wsu:Timestamp wsu:Id=\"TS\"><wsu:Created>2023-12-26T00:35:03Z</wsu:Created><wsu:Expires>2023-12-26T00:40:03Z</wsu:Expires></wsu:Timestamp></wsse:Security><psf:pp><psf:serverVersion>1</psf:serverVersion><psf:PUID>*</psf:PUID><psf:configVersion>16.000.28985.00</psf:configVersion><psf:uiVersion>3.100.2179.0</psf:uiVersion><psf:mobileConfigVersion>16.000.26208.0</psf:mobileConfigVersion><psf:appDataVersion>1</psf:appDataVersion><psf:authstate>0x48803</psf:authstate><psf:reqstatus>0x0</psf:reqstatus><psf:serverInfo LocVersion=\"0\" ServerTime=\"2023-12-26T00:35:03Z\" BuildVersion=\"16.0.30031.16\">SN1PEPF00010F8D 2023.12.11.19.09.00</psf:serverInfo><psf:cookies/><psf:credProperties><psf:credProperty Name=\"AuthMembername\">*</psf:credProperty><psf:credProperty Name=\"AgeGroup\">*</psf:credProperty><psf:credProperty Name=\"ChildFlags\">*</psf:credProperty><psf:credProperty Name=\"Flags\">*</psf:credProperty><psf:credProperty Name=\"FlagsV2\">*</psf:credProperty><psf:credProperty Name=\"IP\">*</psf:credProperty><psf:credProperty Name=\"AssociatedForStrongAuth\">*</psf:credProperty><psf:credProperty Name=\"RestrictedDA\">*</psf:credProperty><psf:credProperty Name=\"TemporaryPassword\">*</psf:credProperty><psf:credProperty Name=\"KeyPurposes\">*</psf:credProperty><psf:credProperty Name=\"HasPassword\">*</psf:credProperty></psf:credProperties><psf:extProperties><psf:extProperty Name=\"Notifications\"></psf:extProperty></psf:extProperties><psf:response/><psf:DeviceTpmKeyState>*</psf:DeviceTpmKeyState><psf:LicenseSignatureKeyVersion>*</psf:LicenseSignatureKeyVersion></psf:pp></S:Header><S:Body><wst:RequestSecurityTokenResponse><wst:TokenType>urn:passport:legacy</wst:TokenType><wsp:AppliesTo><wsa:EndpointReference><wsa:Address>http://Passport.NET/tb</wsa:Address></wsa:EndpointReference></wsp:AppliesTo><wst:Lifetime><wsu:Created>2023-12-26T00:35:03Z</wsu:Created><wsu:Expires>2024-02-24T02:15:03Z</wsu:Expires></wst:Lifetime><wst:RequestedSecurityToken><EncryptedData xmlns=\"http://www.w3.org/2001/04/xmlenc#\" Id=\"devicesoftware\" Type=\"http://www.w3.org/2001/04/xmlenc#Element\"><EncryptionMethod Algorithm=\"http://www.w3.org/2001/04/xmlenc#tripledes-cbc\"></EncryptionMethod><ds:KeyInfo><ds:KeyName>http://Passport.NET/STS</ds:KeyName></ds:KeyInfo><CipherData><CipherValue>*</CipherValue></CipherData></EncryptedData></wst:RequestedSecurityToken><wst:RequestedAttachedReference><wsse:SecurityTokenReference><wsse:Reference URI=\"2jmj7l5rSw0yVb/vlWAYkK/YBwk=\"></wsse:Reference></wsse:SecurityTokenReference></wst:RequestedAttachedReference><wst:RequestedUnattachedReference><wsse:SecurityTokenReference><wsse:Reference URI=\"2jmj7l5rSw0yVb/vlWAYkK/YBwk=\"></wsse:Reference></wsse:SecurityTokenReference></wst:RequestedUnattachedReference><wst:RequestedProofToken><wst:BinarySecret Type=\"urn:liveid:clepkey\">*</wst:BinarySecret><EncryptedKey xmlns=\"http://www.w3.org/2001/04/xmlenc#\"><EncryptionMethod Algorithm=\"http://www.w3.org/2001/04/xmlenc#rsa-oaep-mgf1p\"/><CipherData><CipherValue>*</CipherValue></CipherData></EncryptedKey></wst:RequestedProofToken></wst:RequestSecurityTokenResponse></S:Body></S:Envelope>'] Computer Name: WinDev2311Eval Record Number: 316 Event Level: 4",
+                    "provenance": {
+                        "line_number": 1716,
+                        "raw_entry": [
+                            "2023-12-26 00:35:04.211970+00:00",
+                            "Content Modification Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[6116 / 0x17e4] Provider identifier: {05f02597-fe85-4e67-8542-69567ab8fd4f} Source Name: Microsoft-Windows-LiveId Strings: ['<S:Envelope><S:Header><wsa:Action wsu:Id=\"Action\" S:mustUnderstand=\"1\">*</wsa:Action><wsa:To wsu:Id=\"To\" S:mustUnderstand=\"1\">*</wsa:To><wsse:Security S:mustUnderstand=\"1\"><wsu:Timestamp wsu:Id=\"TS\"><wsu:Created>2023-12-26T00:35:03Z</wsu:Created><wsu:Expires>2023-12-26T00:40:03Z</wsu:Expires></wsu:Timestamp></wsse:Security><psf:pp><psf:serverVersion>1</psf:serverVersion><psf:PUID>*</psf:PUID><psf:configVersion>16.000.28985.00</psf:configVersion><psf:uiVersion>3.100.2179.0</psf:uiVersion><psf:mobileConfigVersion>16.000.26208.0</psf:mobileConfigVersion><psf:appDataVersion>1</psf:appDataVersion><psf:authstate>0x48803</psf:authstate><psf:reqstatus>0x0</psf:reqstatus><psf:serverInfo LocVersion=\"0\" ServerTime=\"2023-12-26T00:35:03Z\" BuildVersion=\"16.0.30031.16\">SN1PEPF00010F8D 2023.12.11.19.09.00</psf:serverInfo><psf:cookies/><psf:credProperties><psf:credProperty Name=\"AuthMembername\">*</psf:credProperty><psf:credProperty Name=\"AgeGroup\">*</psf:credProperty><psf:credProperty Name=\"ChildFlags\">*</psf:credProperty><psf:credProperty Name=\"Flags\">*</psf:credProperty><psf:credProperty Name=\"FlagsV2\">*</psf:credProperty><psf:credProperty Name=\"IP\">*</psf:credProperty><psf:credProperty Name=\"AssociatedForStrongAuth\">*</psf:credProperty><psf:credProperty Name=\"RestrictedDA\">*</psf:credProperty><psf:credProperty Name=\"TemporaryPassword\">*</psf:credProperty><psf:credProperty Name=\"KeyPurposes\">*</psf:credProperty><psf:credProperty Name=\"HasPassword\">*</psf:credProperty></psf:credProperties><psf:extProperties><psf:extProperty Name=\"Notifications\"></psf:extProperty></psf:extProperties><psf:response/><psf:DeviceTpmKeyState>*</psf:DeviceTpmKeyState><psf:LicenseSignatureKeyVersion>*</psf:LicenseSignatureKeyVersion></psf:pp></S:Header><S:Body><wst:RequestSecurityTokenResponse><wst:TokenType>urn:passport:legacy</wst:TokenType><wsp:AppliesTo><wsa:EndpointReference><wsa:Address>http://Passport.NET/tb</wsa:Address></wsa:EndpointReference></wsp:AppliesTo><wst:Lifetime><wsu:Created>2023-12-26T00:35:03Z</wsu:Created><wsu:Expires>2024-02-24T02:15:03Z</wsu:Expires></wst:Lifetime><wst:RequestedSecurityToken><EncryptedData xmlns=\"http://www.w3.org/2001/04/xmlenc#\" Id=\"devicesoftware\" Type=\"http://www.w3.org/2001/04/xmlenc#Element\"><EncryptionMethod Algorithm=\"http://www.w3.org/2001/04/xmlenc#tripledes-cbc\"></EncryptionMethod><ds:KeyInfo><ds:KeyName>http://Passport.NET/STS</ds:KeyName></ds:KeyInfo><CipherData><CipherValue>*</CipherValue></CipherData></EncryptedData></wst:RequestedSecurityToken><wst:RequestedAttachedReference><wsse:SecurityTokenReference><wsse:Reference URI=\"2jmj7l5rSw0yVb/vlWAYkK/YBwk=\"></wsse:Reference></wsse:SecurityTokenReference></wst:RequestedAttachedReference><wst:RequestedUnattachedReference><wsse:SecurityTokenReference><wsse:Reference URI=\"2jmj7l5rSw0yVb/vlWAYkK/YBwk=\"></wsse:Reference></wsse:SecurityTokenReference></wst:RequestedUnattachedReference><wst:RequestedProofToken><wst:BinarySecret Type=\"urn:liveid:clepkey\">*</wst:BinarySecret><EncryptedKey xmlns=\"http://www.w3.org/2001/04/xmlenc#\"><EncryptionMethod Algorithm=\"http://www.w3.org/2001/04/xmlenc#rsa-oaep-mgf1p\"/><CipherData><CipherValue>*</CipherValue></CipherData></EncryptedKey></wst:RequestedProofToken></wst:RequestSecurityTokenResponse></S:Body></S:Envelope>'] Computer Name: WinDev2311Eval Record Number: 316 Event Level: 4",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-LiveId%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1717,
+                    "date_time_min": "2023-12-26 00:35:04.211970+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-LiveId%4Operational.evtx",
+                    "evidence": "[6116 / 0x17e4] Provider identifier: {05f02597-fe85-4e67-8542-69567ab8fd4f} Source Name: Microsoft-Windows-LiveId Strings: ['<S:Envelope><S:Header><wsa:Action wsu:Id=\"Action\" S:mustUnderstand=\"1\">*</wsa:Action><wsa:To wsu:Id=\"To\" S:mustUnderstand=\"1\">*</wsa:To><wsse:Security S:mustUnderstand=\"1\"><wsu:Timestamp wsu:Id=\"TS\"><wsu:Created>2023-12-26T00:35:03Z</wsu:Created><wsu:Expires>2023-12-26T00:40:03Z</wsu:Expires></wsu:Timestamp></wsse:Security><psf:pp><psf:serverVersion>1</psf:serverVersion><psf:PUID>*</psf:PUID><psf:configVersion>16.000.28985.00</psf:configVersion><psf:uiVersion>3.100.2179.0</psf:uiVersion><psf:mobileConfigVersion>16.000.26208.0</psf:mobileConfigVersion><psf:appDataVersion>1</psf:appDataVersion><psf:authstate>0x48803</psf:authstate><psf:reqstatus>0x0</psf:reqstatus><psf:serverInfo LocVersion=\"0\" ServerTime=\"2023-12-26T00:35:03Z\" BuildVersion=\"16.0.30031.16\">SN1PEPF00010F8D 2023.12.11.19.09.00</psf:serverInfo><psf:cookies/><psf:credProperties><psf:credProperty Name=\"AuthMembername\">*</psf:credProperty><psf:credProperty Name=\"AgeGroup\">*</psf:credProperty><psf:credProperty Name=\"ChildFlags\">*</psf:credProperty><psf:credProperty Name=\"Flags\">*</psf:credProperty><psf:credProperty Name=\"FlagsV2\">*</psf:credProperty><psf:credProperty Name=\"IP\">*</psf:credProperty><psf:credProperty Name=\"AssociatedForStrongAuth\">*</psf:credProperty><psf:credProperty Name=\"RestrictedDA\">*</psf:credProperty><psf:credProperty Name=\"TemporaryPassword\">*</psf:credProperty><psf:credProperty Name=\"KeyPurposes\">*</psf:credProperty><psf:credProperty Name=\"HasPassword\">*</psf:credProperty></psf:credProperties><psf:extProperties><psf:extProperty Name=\"Notifications\"></psf:extProperty></psf:extProperties><psf:response/><psf:DeviceTpmKeyState>*</psf:DeviceTpmKeyState><psf:LicenseSignatureKeyVersion>*</psf:LicenseSignatureKeyVersion></psf:pp></S:Header><S:Body><wst:RequestSecurityTokenResponse><wst:TokenType>urn:passport:legacy</wst:TokenType><wsp:AppliesTo><wsa:EndpointReference><wsa:Address>http://Passport.NET/tb</wsa:Address></wsa:EndpointReference></wsp:AppliesTo><wst:Lifetime><wsu:Created>2023-12-26T00:35:03Z</wsu:Created><wsu:Expires>2024-02-24T02:15:03Z</wsu:Expires></wst:Lifetime><wst:RequestedSecurityToken><EncryptedData xmlns=\"http://www.w3.org/2001/04/xmlenc#\" Id=\"devicesoftware\" Type=\"http://www.w3.org/2001/04/xmlenc#Element\"><EncryptionMethod Algorithm=\"http://www.w3.org/2001/04/xmlenc#tripledes-cbc\"></EncryptionMethod><ds:KeyInfo><ds:KeyName>http://Passport.NET/STS</ds:KeyName></ds:KeyInfo><CipherData><CipherValue>*</CipherValue></CipherData></EncryptedData></wst:RequestedSecurityToken><wst:RequestedAttachedReference><wsse:SecurityTokenReference><wsse:Reference URI=\"2jmj7l5rSw0yVb/vlWAYkK/YBwk=\"></wsse:Reference></wsse:SecurityTokenReference></wst:RequestedAttachedReference><wst:RequestedUnattachedReference><wsse:SecurityTokenReference><wsse:Reference URI=\"2jmj7l5rSw0yVb/vlWAYkK/YBwk=\"></wsse:Reference></wsse:SecurityTokenReference></wst:RequestedUnattachedReference><wst:RequestedProofToken><wst:BinarySecret Type=\"urn:liveid:clepkey\">*</wst:BinarySecret><EncryptedKey xmlns=\"http://www.w3.org/2001/04/xmlenc#\"><EncryptionMethod Algorithm=\"http://www.w3.org/2001/04/xmlenc#rsa-oaep-mgf1p\"/><CipherData><CipherValue>*</CipherValue></CipherData></EncryptedKey></wst:RequestedProofToken></wst:RequestSecurityTokenResponse></S:Body></S:Envelope>'] Computer Name: WinDev2311Eval Record Number: 316 Event Level: 4",
+                    "provenance": {
+                        "line_number": 1717,
+                        "raw_entry": [
+                            "2023-12-26 00:35:04.211970+00:00",
+                            "Creation Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[6116 / 0x17e4] Provider identifier: {05f02597-fe85-4e67-8542-69567ab8fd4f} Source Name: Microsoft-Windows-LiveId Strings: ['<S:Envelope><S:Header><wsa:Action wsu:Id=\"Action\" S:mustUnderstand=\"1\">*</wsa:Action><wsa:To wsu:Id=\"To\" S:mustUnderstand=\"1\">*</wsa:To><wsse:Security S:mustUnderstand=\"1\"><wsu:Timestamp wsu:Id=\"TS\"><wsu:Created>2023-12-26T00:35:03Z</wsu:Created><wsu:Expires>2023-12-26T00:40:03Z</wsu:Expires></wsu:Timestamp></wsse:Security><psf:pp><psf:serverVersion>1</psf:serverVersion><psf:PUID>*</psf:PUID><psf:configVersion>16.000.28985.00</psf:configVersion><psf:uiVersion>3.100.2179.0</psf:uiVersion><psf:mobileConfigVersion>16.000.26208.0</psf:mobileConfigVersion><psf:appDataVersion>1</psf:appDataVersion><psf:authstate>0x48803</psf:authstate><psf:reqstatus>0x0</psf:reqstatus><psf:serverInfo LocVersion=\"0\" ServerTime=\"2023-12-26T00:35:03Z\" BuildVersion=\"16.0.30031.16\">SN1PEPF00010F8D 2023.12.11.19.09.00</psf:serverInfo><psf:cookies/><psf:credProperties><psf:credProperty Name=\"AuthMembername\">*</psf:credProperty><psf:credProperty Name=\"AgeGroup\">*</psf:credProperty><psf:credProperty Name=\"ChildFlags\">*</psf:credProperty><psf:credProperty Name=\"Flags\">*</psf:credProperty><psf:credProperty Name=\"FlagsV2\">*</psf:credProperty><psf:credProperty Name=\"IP\">*</psf:credProperty><psf:credProperty Name=\"AssociatedForStrongAuth\">*</psf:credProperty><psf:credProperty Name=\"RestrictedDA\">*</psf:credProperty><psf:credProperty Name=\"TemporaryPassword\">*</psf:credProperty><psf:credProperty Name=\"KeyPurposes\">*</psf:credProperty><psf:credProperty Name=\"HasPassword\">*</psf:credProperty></psf:credProperties><psf:extProperties><psf:extProperty Name=\"Notifications\"></psf:extProperty></psf:extProperties><psf:response/><psf:DeviceTpmKeyState>*</psf:DeviceTpmKeyState><psf:LicenseSignatureKeyVersion>*</psf:LicenseSignatureKeyVersion></psf:pp></S:Header><S:Body><wst:RequestSecurityTokenResponse><wst:TokenType>urn:passport:legacy</wst:TokenType><wsp:AppliesTo><wsa:EndpointReference><wsa:Address>http://Passport.NET/tb</wsa:Address></wsa:EndpointReference></wsp:AppliesTo><wst:Lifetime><wsu:Created>2023-12-26T00:35:03Z</wsu:Created><wsu:Expires>2024-02-24T02:15:03Z</wsu:Expires></wst:Lifetime><wst:RequestedSecurityToken><EncryptedData xmlns=\"http://www.w3.org/2001/04/xmlenc#\" Id=\"devicesoftware\" Type=\"http://www.w3.org/2001/04/xmlenc#Element\"><EncryptionMethod Algorithm=\"http://www.w3.org/2001/04/xmlenc#tripledes-cbc\"></EncryptionMethod><ds:KeyInfo><ds:KeyName>http://Passport.NET/STS</ds:KeyName></ds:KeyInfo><CipherData><CipherValue>*</CipherValue></CipherData></EncryptedData></wst:RequestedSecurityToken><wst:RequestedAttachedReference><wsse:SecurityTokenReference><wsse:Reference URI=\"2jmj7l5rSw0yVb/vlWAYkK/YBwk=\"></wsse:Reference></wsse:SecurityTokenReference></wst:RequestedAttachedReference><wst:RequestedUnattachedReference><wsse:SecurityTokenReference><wsse:Reference URI=\"2jmj7l5rSw0yVb/vlWAYkK/YBwk=\"></wsse:Reference></wsse:SecurityTokenReference></wst:RequestedUnattachedReference><wst:RequestedProofToken><wst:BinarySecret Type=\"urn:liveid:clepkey\">*</wst:BinarySecret><EncryptedKey xmlns=\"http://www.w3.org/2001/04/xmlenc#\"><EncryptionMethod Algorithm=\"http://www.w3.org/2001/04/xmlenc#rsa-oaep-mgf1p\"/><CipherData><CipherValue>*</CipherValue></CipherData></EncryptedKey></wst:RequestedProofToken></wst:RequestSecurityTokenResponse></S:Body></S:Envelope>'] Computer Name: WinDev2311Eval Record Number: 316 Event Level: 4",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-LiveId%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1718,
+                    "date_time_min": "2023-12-26 00:35:04.215932+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "Functional SAN Data File reference: 192410-3 Parent file reference: 131961-3 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 1718,
+                        "raw_entry": [
+                            "2023-12-26 00:35:04.215932+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "Functional SAN Data File reference: 192410-3 Parent file reference: 131961-3 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 1720,
+                    "date_time_min": "2023-12-26 00:35:04.516638+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "domains_config.json File reference: 192416-3 Parent file reference: 143794-4 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 1720,
+                        "raw_entry": [
+                            "2023-12-26 00:35:04.516638+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "domains_config.json File reference: 192416-3 Parent file reference: 143794-4 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1721,
+                    "date_time_min": "2023-12-26 00:35:04.516638+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\EntityExtraction",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\EntityExtraction Type: directory",
+                    "provenance": {
+                        "line_number": 1721,
+                        "raw_entry": [
+                            "2023-12-26 00:35:04.516638+00:00",
+                            "Content Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\EntityExtraction Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\EntityExtraction",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1722,
+                    "date_time_min": "2023-12-26 00:35:04.516638+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\EntityExtraction",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\EntityExtraction Type: directory",
+                    "provenance": {
+                        "line_number": 1722,
+                        "raw_entry": [
+                            "2023-12-26 00:35:04.516638+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\EntityExtraction Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\EntityExtraction",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1723,
+                    "date_time_min": "2023-12-26 00:35:04.516638+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\EntityExtraction\\domains_config.json",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\EntityExtraction\\domains_config.json Type: file",
+                    "provenance": {
+                        "line_number": 1723,
+                        "raw_entry": [
+                            "2023-12-26 00:35:04.516638+00:00",
+                            "Creation Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\EntityExtraction\\domains_config.json Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\EntityExtraction\\domains_config.json",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1724,
+                    "date_time_min": "2023-12-26 00:35:04.585028+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "a47ef2f9-8ad2-4fd1-b647-b9e1487cbd23.tmp File reference: 192417-3 Parent file reference: 41783-3 Update source:  Update reason: USN_REASON_DATA_TRUNCATION",
+                    "provenance": {
+                        "line_number": 1724,
+                        "raw_entry": [
+                            "2023-12-26 00:35:04.585028+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "a47ef2f9-8ad2-4fd1-b647-b9e1487cbd23.tmp File reference: 192417-3 Parent file reference: 41783-3 Update source:  Update reason: USN_REASON_DATA_TRUNCATION",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 1719,
+            "description": "URL found in Original URL: https://www.microsoft.com/en-us/edge/welcome?ep=255&form=MT00L8&es=59",
+            "test_event": {
+                "type": "WEBHIST",
+                "evidence": "\\b(http|https|www)\\b"
+            },
+            "provenance": {
+                "line_number": 1719,
+                "raw_entry": [
+                    "2023-12-26 00:35:04.505863+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.microsoft.com/en-us/edge/welcome?ep=255&form=MT00L8&es=59",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    }
+}

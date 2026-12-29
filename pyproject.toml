@@ -42,8 +42,9 @@ dependencies = [
 bertscore = [
     "modern-bert-score; python_version >= '3.12'",
 ]
+# Containers and the citations of their files came to the openai package in 1.83.
 llm = [
-    "openai",
+    "openai>=1.83.0",
     "python-dotenv",
 ]
 all = [

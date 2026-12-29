@@ -1,0 +1,1636 @@
+{
+    "1000": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:08.372000+00:00",
+        "date_time_max": "2023-12-26 00:46:08.372000+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_history",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\places.sqlite",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1000",
+                "raw_entry": [
+                    "2023-12-26 00:46:08.372000+00:00",
+                    "Last Visited Time",
+                    "WEBHIST",
+                    "Firefox History",
+                    "https://www.w3schools.com/sql/sql_injection.asp (SQL Injection) [count: 1] Host: www.w3schools.com visited from:  (URL not typed directly) Transition: LINK",
+                    "sqlite/firefox_history",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\places.sqlite",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1001": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:08.372000+00:00",
+        "date_time_max": "2023-12-26 00:46:08.372000+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_history",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\places.sqlite-wal",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1001",
+                "raw_entry": [
+                    "2023-12-26 00:46:08.372000+00:00",
+                    "Last Visited Time",
+                    "WEBHIST",
+                    "Firefox History",
+                    "https://www.w3schools.com/sql/sql_injection.asp (SQL Injection) [count: 1] Host: www.w3schools.com visited from:  (URL not typed directly) Transition: LINK",
+                    "sqlite/firefox_history",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\places.sqlite-wal",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1505": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:16.970000+00:00",
+        "date_time_max": "2023-12-26 00:46:16.970000+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1505",
+                "raw_entry": [
+                    "2023-12-26 00:46:16.970000+00:00",
+                    "Last Access Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://w3schools.com/ (_ga) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1506": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:16.970000+00:00",
+        "date_time_max": "2023-12-26 00:46:16.970000+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1506",
+                "raw_entry": [
+                    "2023-12-26 00:46:16.970000+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://w3schools.com/ (_ga_9YNMTB56NB) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1507": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:16.970000+00:00",
+        "date_time_max": "2023-12-26 00:46:16.970000+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1507",
+                "raw_entry": [
+                    "2023-12-26 00:46:16.970000+00:00",
+                    "Last Access Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://w3schools.com/ (_ga) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1508": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:16.970000+00:00",
+        "date_time_max": "2023-12-26 00:46:16.970000+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1508",
+                "raw_entry": [
+                    "2023-12-26 00:46:16.970000+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://w3schools.com/ (_ga_9YNMTB56NB) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1509": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:16.970002+00:00",
+        "date_time_max": "2023-12-26 00:46:16.970002+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1509",
+                "raw_entry": [
+                    "2023-12-26 00:46:16.970002+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://w3schools.com/ (_ga) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1510": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:16.970002+00:00",
+        "date_time_max": "2023-12-26 00:46:16.970002+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1510",
+                "raw_entry": [
+                    "2023-12-26 00:46:16.970002+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://w3schools.com/ (_ga) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1519": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:17.220000+00:00",
+        "date_time_max": "2023-12-26 00:46:17.220000+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1519",
+                "raw_entry": [
+                    "2023-12-26 00:46:17.220000+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://www.w3schools.com/ (_pbjs_userid_consent_data) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1520": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:17.220000+00:00",
+        "date_time_max": "2023-12-26 00:46:17.220000+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1520",
+                "raw_entry": [
+                    "2023-12-26 00:46:17.220000+00:00",
+                    "Last Access Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://www.w3schools.com/ (_pbjs_userid_consent_data) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1521": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:17.220000+00:00",
+        "date_time_max": "2023-12-26 00:46:17.220000+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1521",
+                "raw_entry": [
+                    "2023-12-26 00:46:17.220000+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://www.w3schools.com/ (_pbjs_userid_consent_data) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1522": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:17.220000+00:00",
+        "date_time_max": "2023-12-26 00:46:17.220000+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1522",
+                "raw_entry": [
+                    "2023-12-26 00:46:17.220000+00:00",
+                    "Last Access Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://www.w3schools.com/ (_pbjs_userid_consent_data) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1524": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:17.260030+00:00",
+        "date_time_max": "2023-12-26 00:46:17.260030+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1524",
+                "raw_entry": [
+                    "2023-12-26 00:46:17.260030+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://w3schools.com/ (_sharedID) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1525": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:17.260030+00:00",
+        "date_time_max": "2023-12-26 00:46:17.260030+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1525",
+                "raw_entry": [
+                    "2023-12-26 00:46:17.260030+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://w3schools.com/ (_sharedID) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1526": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:17.260040+00:00",
+        "date_time_max": "2023-12-26 00:46:17.260040+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1526",
+                "raw_entry": [
+                    "2023-12-26 00:46:17.260040+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://w3schools.com/ (_sharedID_last) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1527": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:17.260040+00:00",
+        "date_time_max": "2023-12-26 00:46:17.260040+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1527",
+                "raw_entry": [
+                    "2023-12-26 00:46:17.260040+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://w3schools.com/ (_sharedID_last) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1551": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:17.240000+00:00",
+        "date_time_max": "2023-12-26 00:46:17.240000+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1551",
+                "raw_entry": [
+                    "2023-12-26 00:46:17.240000+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://www.w3schools.com/ (_lr_retry_request) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1552": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:17.240000+00:00",
+        "date_time_max": "2023-12-26 00:46:17.240000+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1552",
+                "raw_entry": [
+                    "2023-12-26 00:46:17.240000+00:00",
+                    "Last Access Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://www.w3schools.com/ (_lr_retry_request) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1553": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:17.240000+00:00",
+        "date_time_max": "2023-12-26 00:46:17.240000+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1553",
+                "raw_entry": [
+                    "2023-12-26 00:46:17.240000+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://www.w3schools.com/ (_lr_retry_request) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1554": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:17.240000+00:00",
+        "date_time_max": "2023-12-26 00:46:17.240000+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1554",
+                "raw_entry": [
+                    "2023-12-26 00:46:17.240000+00:00",
+                    "Last Access Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://www.w3schools.com/ (_lr_retry_request) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1570": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:17.427000+00:00",
+        "date_time_max": "2023-12-26 00:46:17.427000+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1570",
+                "raw_entry": [
+                    "2023-12-26 00:46:17.427000+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://www.w3schools.com/ (_lr_env_src_ats) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1571": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:17.427000+00:00",
+        "date_time_max": "2023-12-26 00:46:17.427000+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1571",
+                "raw_entry": [
+                    "2023-12-26 00:46:17.427000+00:00",
+                    "Last Access Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://www.w3schools.com/ (_lr_env_src_ats) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1572": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:17.427000+00:00",
+        "date_time_max": "2023-12-26 00:46:17.427000+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1572",
+                "raw_entry": [
+                    "2023-12-26 00:46:17.427000+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://www.w3schools.com/ (_lr_env_src_ats) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1573": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:17.427000+00:00",
+        "date_time_max": "2023-12-26 00:46:17.427000+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1573",
+                "raw_entry": [
+                    "2023-12-26 00:46:17.427000+00:00",
+                    "Last Access Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://www.w3schools.com/ (_lr_env_src_ats) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1574": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:17.921000+00:00",
+        "date_time_max": "2023-12-26 00:46:17.921000+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1574",
+                "raw_entry": [
+                    "2023-12-26 00:46:17.921000+00:00",
+                    "Last Access Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://w3schools.com/ (_sharedID) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1575": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:17.921000+00:00",
+        "date_time_max": "2023-12-26 00:46:17.921000+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1575",
+                "raw_entry": [
+                    "2023-12-26 00:46:17.921000+00:00",
+                    "Last Access Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://w3schools.com/ (_sharedID_last) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1576": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:17.921000+00:00",
+        "date_time_max": "2023-12-26 00:46:17.921000+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1576",
+                "raw_entry": [
+                    "2023-12-26 00:46:17.921000+00:00",
+                    "Last Access Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://w3schools.com/ (_sharedID) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1577": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:17.921000+00:00",
+        "date_time_max": "2023-12-26 00:46:17.921000+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1577",
+                "raw_entry": [
+                    "2023-12-26 00:46:17.921000+00:00",
+                    "Last Access Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://w3schools.com/ (_sharedID_last) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1589": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:18.523177+00:00",
+        "date_time_max": "2023-12-26 00:46:18.523177+00:00",
+        "evidence_source": "FILE",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "usnjrnl",
+        "files": "NTFS:\\$Extend\\$UsnJrnl:$J",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1589",
+                "raw_entry": [
+                    "2023-12-26 00:46:18.523177+00:00",
+                    "Metadata Modification Time",
+                    "FILE",
+                    "NTFS USN change",
+                    "https+++www.w3schools.com File reference: 198944-5 Parent file reference: 244417-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                    "usnjrnl",
+                    "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1590": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:18.523177+00:00",
+        "date_time_max": "2023-12-26 00:46:18.523177+00:00",
+        "evidence_source": "FILE",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "usnjrnl",
+        "files": "NTFS:\\$Extend\\$UsnJrnl:$J",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1590",
+                "raw_entry": [
+                    "2023-12-26 00:46:18.523177+00:00",
+                    "Metadata Modification Time",
+                    "FILE",
+                    "NTFS USN change",
+                    "https+++www.w3schools.com File reference: 198944-5 Parent file reference: 244417-3 Update source:  Update reason: USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                    "usnjrnl",
+                    "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1591": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:18.523177+00:00",
+        "date_time_max": "2023-12-26 00:46:18.523177+00:00",
+        "evidence_source": "FILE",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "filestat",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1591",
+                "raw_entry": [
+                    "2023-12-26 00:46:18.523177+00:00",
+                    "Creation Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com Type: directory",
+                    "filestat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1592": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:18.523177+00:00",
+        "date_time_max": "2023-12-26 00:46:18.523177+00:00",
+        "evidence_source": "FILE",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "filestat",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com\\.metadata-v2",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1592",
+                "raw_entry": [
+                    "2023-12-26 00:46:18.523177+00:00",
+                    "Creation Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com\\.metadata-v2 Type: file",
+                    "filestat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com\\.metadata-v2",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1602": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:18.105569+00:00",
+        "date_time_max": "2023-12-26 00:46:18.105569+00:00",
+        "evidence_source": "FILE",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "filestat",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1602",
+                "raw_entry": [
+                    "2023-12-26 00:46:18.105569+00:00",
+                    "Content Modification Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com Type: directory",
+                    "filestat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1603": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:18.105569+00:00",
+        "date_time_max": "2023-12-26 00:46:18.105569+00:00",
+        "evidence_source": "FILE",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "filestat",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1603",
+                "raw_entry": [
+                    "2023-12-26 00:46:18.105569+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com Type: directory",
+                    "filestat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1604": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:18.105569+00:00",
+        "date_time_max": "2023-12-26 00:46:18.105569+00:00",
+        "evidence_source": "FILE",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "filestat",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1604",
+                "raw_entry": [
+                    "2023-12-26 00:46:18.105569+00:00",
+                    "Metadata Modification Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com Type: directory",
+                    "filestat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1605": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:18.858656+00:00",
+        "date_time_max": "2023-12-26 00:46:18.858656+00:00",
+        "evidence_source": "FILE",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "filestat",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com\\ls",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1605",
+                "raw_entry": [
+                    "2023-12-26 00:46:18.858656+00:00",
+                    "Creation Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com\\ls Type: directory",
+                    "filestat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com\\ls",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1609": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:18.116953+00:00",
+        "date_time_max": "2023-12-26 00:46:18.116953+00:00",
+        "evidence_source": "FILE",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "filestat",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com\\ls\\data.sqlite",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1609",
+                "raw_entry": [
+                    "2023-12-26 00:46:18.116953+00:00",
+                    "Creation Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com\\ls\\data.sqlite Type: file",
+                    "filestat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com\\ls\\data.sqlite",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1636": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:46:18.413373+00:00",
+        "date_time_max": "2023-12-26 00:46:18.413373+00:00",
+        "evidence_source": "FILE",
+        "type": "",
+        "description": "",
+        "category": "",
+        "plugin": "filestat",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com\\ls\\usage",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1636",
+                "raw_entry": [
+                    "2023-12-26 00:46:18.413373+00:00",
+                    "Creation Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com\\ls\\usage Type: file",
+                    "filestat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.w3schools.com\\ls\\usage",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    }
+}

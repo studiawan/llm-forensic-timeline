@@ -9,4 +9,5 @@ build
 dist
 docs/_build
 docs/build
-.env
+**/.env
+**/.DS_Store

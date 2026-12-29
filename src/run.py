@@ -16,7 +16,7 @@ tasks = ["event-summarization"]
 
 
 def main():
-    """Run every task against the OpenAI Assistants API."""
+    """Run every task against the OpenAI Responses API."""
     client = build_client()
     for task in tasks:
         run_task(client, task)

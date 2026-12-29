@@ -1,7 +1,8 @@
 """Evaluation metrics for LLM-based forensic timeline analysis.
 
-The module wraps the three metrics discussed in the paper: BLEU and ROUGE from
-the Hugging Face ``evaluate`` library, and BERTScore from ``modern-bert-score``.
+The module wraps the three metrics discussed in the paper: BLEU from the Hugging
+Face ``evaluate`` library, ROUGE from ``rouge_score``, and BERTScore from
+``modern-bert-score``.
 
 BLEU and ROUGE only measure lexical overlap, so an answer that is worded
 differently but forensically correct scores poorly. BERTScore is semantic-aware
@@ -129,24 +130,29 @@ class BleuMetric(Metric):
 
 
 class RougeMetric(Metric):
-    """ROUGE-1, ROUGE-2, ROUGE-L, and ROUGE-Lsum through ``evaluate``."""
+    """ROUGE-1, ROUGE-2, ROUGE-L, and ROUGE-Lsum through ``rouge_score``.
+
+    The scores equal those of the ``rouge`` metric of ``evaluate``. ROUGE-L is
+    computed by :mod:`llm_forensic_timeline.rouge`, because the original runs
+    out of memory on the long entries of a forensic timeline.
+    """
 
     fields = ROUGE_FIELDS
 
     def __init__(self, backend: Any = None):
         """
-        :param backend: A preloaded ``evaluate`` metric. Loaded on first use
-            when omitted.
+        :param backend: A preloaded metric with the ``compute`` method of
+            ``evaluate``. Loaded on first use when omitted.
         """
         self._backend = backend
 
     @property
     def backend(self) -> Any:
-        """The underlying ``evaluate`` metric, loaded on first access."""
+        """The underlying metric, loaded on first access."""
         if self._backend is None:
-            import evaluate
+            from .rouge import LinearMemoryRouge
 
-            self._backend = evaluate.load("rouge")
+            self._backend = LinearMemoryRouge()
         return self._backend
 
     def compute(

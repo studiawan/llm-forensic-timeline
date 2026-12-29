@@ -1,0 +1,407 @@
+[
+    {
+        "782": {
+            "id": "",
+            "date_time_min": "2023-12-26 00:35:51.386451+00:00",
+            "date_time_max": "2023-12-26 00:35:51.386451+00:00",
+            "evidence_source": "Chrome Cache",
+            "type": "",
+            "description": "",
+            "category": "",
+            "plugin": "chrome_cache",
+            "files": "",
+            "keys": {
+                "Windows Event ID": "",
+                "Windows Event ID (hex)": "",
+                "Executable name": ""
+            },
+            "supporting": {
+                "before": [],
+                "after": []
+            },
+            "trigger": {
+                "id": "",
+                "description": "Original URL: https://www.bing.com/AS/Suggestions?pt=page.home&mkt=en-id&qry=mozilla%20firefox&cp=15&msbqf=false&cvid=4310A5E6B26643",
+                "test_event": {
+                    "type": "",
+                    "evidence": ""
+                },
+                "provenance": {
+                    "line_number": "782",
+                    "raw_entry": [
+                        "2023-12-26 00:35:51.386451+00:00",
+                        "Creation Time",
+                        "WEBHIST",
+                        "Chrome Cache",
+                        "Original URL: https://www.bing.com/AS/Suggestions?pt=page.home&mkt=en-id&qry=mozilla%20firefox&cp=15&msbqf=false&cvid=4310A5E6B26643",
+                        "chrome_cache",
+                        "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                        "-"
+                    ]
+                },
+                "keys": {},
+                "references": ""
+            }
+        }
+    },
+    {
+        "794": {
+            "id": "",
+            "date_time_min": "2023-12-26 00:35:52.637670+00:00",
+            "date_time_max": "2023-12-26 00:35:52.637670+00:00",
+            "evidence_source": "Chrome Cache",
+            "type": "",
+            "description": "",
+            "category": "",
+            "plugin": "chrome_cache",
+            "files": "",
+            "keys": {
+                "Windows Event ID": "",
+                "Windows Event ID (hex)": "",
+                "Executable name": ""
+            },
+            "supporting": {
+                "before": [],
+                "after": []
+            },
+            "trigger": {
+                "id": "",
+                "description": "Original URL: https://www.bing.com/AS/Suggestions?pt=page.home&mkt=en-id&qry=mozilla%20firefox%20dow&cp=19&msbqf=false&cvid=4310A5E6",
+                "test_event": {
+                    "type": "",
+                    "evidence": ""
+                },
+                "provenance": {
+                    "line_number": "794",
+                    "raw_entry": [
+                        "2023-12-26 00:35:52.637670+00:00",
+                        "Creation Time",
+                        "WEBHIST",
+                        "Chrome Cache",
+                        "Original URL: https://www.bing.com/AS/Suggestions?pt=page.home&mkt=en-id&qry=mozilla%20firefox%20dow&cp=19&msbqf=false&cvid=4310A5E6",
+                        "chrome_cache",
+                        "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                        "-"
+                    ]
+                },
+                "keys": {},
+                "references": ""
+            }
+        }
+    },
+    {
+        "808": {
+            "id": "",
+            "date_time_min": "2023-12-26 00:35:52.297457+00:00",
+            "date_time_max": "2023-12-26 00:35:52.297457+00:00",
+            "evidence_source": "Chrome Cache",
+            "type": "",
+            "description": "",
+            "category": "",
+            "plugin": "chrome_cache",
+            "files": "",
+            "keys": {
+                "Windows Event ID": "",
+                "Windows Event ID (hex)": "",
+                "Executable name": ""
+            },
+            "supporting": {
+                "before": [],
+                "after": []
+            },
+            "trigger": {
+                "id": "",
+                "description": "Original URL: https://www.bing.com/AS/Suggestions?pt=page.home&mkt=en-id&qry=mozilla%20firefox%20down&cp=20&msbqf=false&cvid=4310A5E",
+                "test_event": {
+                    "type": "",
+                    "evidence": ""
+                },
+                "provenance": {
+                    "line_number": "808",
+                    "raw_entry": [
+                        "2023-12-26 00:35:52.297457+00:00",
+                        "Creation Time",
+                        "WEBHIST",
+                        "Chrome Cache",
+                        "Original URL: https://www.bing.com/AS/Suggestions?pt=page.home&mkt=en-id&qry=mozilla%20firefox%20down&cp=20&msbqf=false&cvid=4310A5E",
+                        "chrome_cache",
+                        "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                        "-"
+                    ]
+                },
+                "keys": {},
+                "references": ""
+            }
+        }
+    },
+    {
+        "810": {
+            "id": "",
+            "date_time_min": "2023-12-26 00:35:52.315777+00:00",
+            "date_time_max": "2023-12-26 00:35:52.315777+00:00",
+            "evidence_source": "Chrome Cache",
+            "type": "",
+            "description": "",
+            "category": "",
+            "plugin": "chrome_cache",
+            "files": "",
+            "keys": {
+                "Windows Event ID": "",
+                "Windows Event ID (hex)": "",
+                "Executable name": ""
+            },
+            "supporting": {
+                "before": [],
+                "after": []
+            },
+            "trigger": {
+                "id": "",
+                "description": "Original URL: https://www.bing.com/AS/Suggestions?pt=page.home&mkt=en-id&qry=mozilla%20firefox%20downl&cp=21&msbqf=false&cvid=4310A5",
+                "test_event": {
+                    "type": "",
+                    "evidence": ""
+                },
+                "provenance": {
+                    "line_number": "810",
+                    "raw_entry": [
+                        "2023-12-26 00:35:52.315777+00:00",
+                        "Creation Time",
+                        "WEBHIST",
+                        "Chrome Cache",
+                        "Original URL: https://www.bing.com/AS/Suggestions?pt=page.home&mkt=en-id&qry=mozilla%20firefox%20downl&cp=21&msbqf=false&cvid=4310A5",
+                        "chrome_cache",
+                        "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                        "-"
+                    ]
+                },
+                "keys": {},
+                "references": ""
+            }
+        }
+    },
+    {
+        "819": {
+            "id": "",
+            "date_time_min": "2023-12-26 00:35:52.595785+00:00",
+            "date_time_max": "2023-12-26 00:35:52.595785+00:00",
+            "evidence_source": "Chrome Cache",
+            "type": "",
+            "description": "",
+            "category": "",
+            "plugin": "chrome_cache",
+            "files": "",
+            "keys": {
+                "Windows Event ID": "",
+                "Windows Event ID (hex)": "",
+                "Executable name": ""
+            },
+            "supporting": {
+                "before": [],
+                "after": []
+            },
+            "trigger": {
+                "id": "",
+                "description": "Original URL: https://www.bing.com/AS/Suggestions?pt=page.home&mkt=en-id&qry=mozilla%20firefox%20downloa&cp=23&msbqf=false&cvid=4310",
+                "test_event": {
+                    "type": "",
+                    "evidence": ""
+                },
+                "provenance": {
+                    "line_number": "819",
+                    "raw_entry": [
+                        "2023-12-26 00:35:52.595785+00:00",
+                        "Creation Time",
+                        "WEBHIST",
+                        "Chrome Cache",
+                        "Original URL: https://www.bing.com/AS/Suggestions?pt=page.home&mkt=en-id&qry=mozilla%20firefox%20downloa&cp=23&msbqf=false&cvid=4310",
+                        "chrome_cache",
+                        "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                        "-"
+                    ]
+                },
+                "keys": {},
+                "references": ""
+            }
+        }
+    },
+    {
+        "828": {
+            "id": "",
+            "date_time_min": "2023-12-26 00:35:52.933562+00:00",
+            "date_time_max": "2023-12-26 00:35:52.933562+00:00",
+            "evidence_source": "Chrome Cache",
+            "type": "",
+            "description": "",
+            "category": "",
+            "plugin": "chrome_cache",
+            "files": "",
+            "keys": {
+                "Windows Event ID": "",
+                "Windows Event ID (hex)": "",
+                "Executable name": ""
+            },
+            "supporting": {
+                "before": [],
+                "after": []
+            },
+            "trigger": {
+                "id": "",
+                "description": "Original URL: https://www.bing.com/AS/Suggestions?pt=page.home&mkt=en-id&qry=mozilla%20firefox%20download&cp=24&msbqf=false&cvid=431",
+                "test_event": {
+                    "type": "",
+                    "evidence": ""
+                },
+                "provenance": {
+                    "line_number": "828",
+                    "raw_entry": [
+                        "2023-12-26 00:35:52.933562+00:00",
+                        "Creation Time",
+                        "WEBHIST",
+                        "Chrome Cache",
+                        "Original URL: https://www.bing.com/AS/Suggestions?pt=page.home&mkt=en-id&qry=mozilla%20firefox%20download&cp=24&msbqf=false&cvid=431",
+                        "chrome_cache",
+                        "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                        "-"
+                    ]
+                },
+                "keys": {},
+                "references": ""
+            }
+        }
+    },
+    {
+        "877": {
+            "id": "",
+            "date_time_min": "2023-12-26 00:35:54.337559+00:00",
+            "date_time_max": "2023-12-26 00:35:54.337559+00:00",
+            "evidence_source": "Chrome Cache",
+            "type": "",
+            "description": "",
+            "category": "",
+            "plugin": "chrome_cache",
+            "files": "",
+            "keys": {
+                "Windows Event ID": "",
+                "Windows Event ID (hex)": "",
+                "Executable name": ""
+            },
+            "supporting": {
+                "before": [],
+                "after": []
+            },
+            "trigger": {
+                "id": "",
+                "description": "Original URL: https://www.bing.com/search?form=&q=mozilla+firefox+download&form=QBLH&sp=-1&lq=0&pq=mozilla+firefox+download&sc=10-24",
+                "test_event": {
+                    "type": "",
+                    "evidence": ""
+                },
+                "provenance": {
+                    "line_number": "877",
+                    "raw_entry": [
+                        "2023-12-26 00:35:54.337559+00:00",
+                        "Creation Time",
+                        "WEBHIST",
+                        "Chrome Cache",
+                        "Original URL: https://www.bing.com/search?form=&q=mozilla+firefox+download&form=QBLH&sp=-1&lq=0&pq=mozilla+firefox+download&sc=10-24",
+                        "chrome_cache",
+                        "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                        "-"
+                    ]
+                },
+                "keys": {},
+                "references": ""
+            }
+        }
+    },
+    {
+        "1000": {
+            "id": "",
+            "date_time_min": "2023-12-26 00:35:56.655862+00:00",
+            "date_time_max": "2023-12-26 00:35:56.655862+00:00",
+            "evidence_source": "Chrome History",
+            "type": "",
+            "description": "",
+            "category": "",
+            "plugin": "sqlite/chrome_27_history",
+            "files": "",
+            "keys": {
+                "Windows Event ID": "",
+                "Windows Event ID (hex)": "",
+                "Executable name": ""
+            },
+            "supporting": {
+                "before": [],
+                "after": []
+            },
+            "trigger": {
+                "id": "",
+                "description": "https://www.bing.com/search?form=&q=mozilla+firefox+download&form=QBLH&sp=-1&lq=0&pq=mozilla+firefox+download&sc=10-24&qs=n&sk=&cvid=4310A5E6B26643B68C7A27F33D766947&ghsh=0&ghacc=0&ghpl= (mozilla firefox download - Search) [count: 0] Visit from: https://www.bing.com/?toWww=1&redig=D95F100F993743B991E594AB2AD1DAEC (Bing) Visit count: 2 Type: [FORM_SUBMIT - A form the user has submitted values to] (URL not typed directly)",
+                "test_event": {
+                    "type": "",
+                    "evidence": ""
+                },
+                "provenance": {
+                    "line_number": "1000",
+                    "raw_entry": [
+                        "2023-12-26 00:35:56.655862+00:00",
+                        "Last Visited Time",
+                        "WEBHIST",
+                        "Chrome History",
+                        "https://www.bing.com/search?form=&q=mozilla+firefox+download&form=QBLH&sp=-1&lq=0&pq=mozilla+firefox+download&sc=10-24&qs=n&sk=&cvid=4310A5E6B26643B68C7A27F33D766947&ghsh=0&ghacc=0&ghpl= (mozilla firefox download - Search) [count: 0] Visit from: https://www.bing.com/?toWww=1&redig=D95F100F993743B991E594AB2AD1DAEC (Bing) Visit count: 2 Type: [FORM_SUBMIT - A form the user has submitted values to] (URL not typed directly)",
+                        "sqlite/chrome_27_history",
+                        "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History",
+                        "-"
+                    ]
+                },
+                "keys": {},
+                "references": ""
+            }
+        }
+    },
+    {
+        "1001": {
+            "id": "",
+            "date_time_min": "2023-12-26 00:35:56.775574+00:00",
+            "date_time_max": "2023-12-26 00:35:56.775574+00:00",
+            "evidence_source": "Chrome Cache",
+            "type": "",
+            "description": "",
+            "category": "",
+            "plugin": "chrome_cache",
+            "files": "",
+            "keys": {
+                "Windows Event ID": "",
+                "Windows Event ID (hex)": "",
+                "Executable name": ""
+            },
+            "supporting": {
+                "before": [],
+                "after": []
+            },
+            "trigger": {
+                "id": "",
+                "description": "Original URL: https://www.bing.com/qbox?query=mozilla+firefox+download&language=en-US&pt=EdgBox&cvid=4e3da732269d466d88d75b71da622ee",
+                "test_event": {
+                    "type": "",
+                    "evidence": ""
+                },
+                "provenance": {
+                    "line_number": "1001",
+                    "raw_entry": [
+                        "2023-12-26 00:35:56.775574+00:00",
+                        "Creation Time",
+                        "WEBHIST",
+                        "Chrome Cache",
+                        "Original URL: https://www.bing.com/qbox?query=mozilla+firefox+download&language=en-US&pt=EdgBox&cvid=4e3da732269d466d88d75b71da622ee",
+                        "chrome_cache",
+                        "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                        "-"
+                    ]
+                },
+                "keys": {},
+                "references": ""
+            }
+        }
+    }
+]

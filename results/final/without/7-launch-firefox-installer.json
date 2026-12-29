@@ -1,0 +1,614 @@
+{
+    "1000": {
+        "id": "1000",
+        "date_time_min": "2023-12-26 00:38:57.411639+00:00",
+        "date_time_max": "2023-12-26 00:38:57.411639+00:00",
+        "evidence_source": "NTFS USN change",
+        "type": "Launch Event",
+        "description": "Firefox installer event detected in log entry with message: Firefox Installer.exe File reference: 193733-3 Parent file reference: 1377-8 Update source:  Update reason: USN_REASON_STREAM_CHANGE",
+        "category": "Application Launch",
+        "plugin": "usnjrnl",
+        "files": "Firefox",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "1000",
+            "description": "Detects launch of Firefox installer",
+            "test_event": {
+                "type": "Launch",
+                "evidence": "Firefox Installer.exe File reference: 193733-3 Parent file reference: 1377-8 Update source:  Update reason: USN_REASON_STREAM_CHANGE"
+            },
+            "provenance": {
+                "line_number": "1000",
+                "raw_entry": [
+                    "Firefox Installer.exe File reference: 193733-3 Parent file reference: 1377-8 Update source:  Update reason: USN_REASON_STREAM_CHANGE"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1001": {
+        "id": "1001",
+        "date_time_min": "2023-12-26 00:38:57.411639+00:00",
+        "date_time_max": "2023-12-26 00:38:57.411639+00:00",
+        "evidence_source": "NTFS USN change",
+        "type": "Launch Event",
+        "description": "Firefox installer event detected in log entry with message: Firefox Installer.exe File reference: 193733-3 Parent file reference: 1377-8 Update source:  Update reason: USN_REASON_STREAM_CHANGE  USN_REASON_CLOSE",
+        "category": "Application Launch",
+        "plugin": "usnjrnl",
+        "files": "Firefox",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "1001",
+            "description": "Detects launch of Firefox installer",
+            "test_event": {
+                "type": "Launch",
+                "evidence": "Firefox Installer.exe File reference: 193733-3 Parent file reference: 1377-8 Update source:  Update reason: USN_REASON_STREAM_CHANGE  USN_REASON_CLOSE"
+            },
+            "provenance": {
+                "line_number": "1001",
+                "raw_entry": [
+                    "Firefox Installer.exe File reference: 193733-3 Parent file reference: 1377-8 Update source:  Update reason: USN_REASON_STREAM_CHANGE  USN_REASON_CLOSE"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1041": {
+        "id": "1041",
+        "date_time_min": "2023-12-26 00:38:58.293000+00:00",
+        "date_time_max": "2023-12-26 00:38:58.293000+00:00",
+        "evidence_source": "UserAssist Registry Key",
+        "type": "Launch Event",
+        "description": "Firefox installer event detected in log entry with message: [HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\UserAssist\\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\\Count] UserAssist entry: 14 Value name: C:\\Users\\User\\Downloads\\Firefox Installer.exe Count: 1 Application focus count: 0 Application focus duration: 0",
+        "category": "Application Launch",
+        "plugin": "winreg/userassist",
+        "files": "Firefox",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "1041",
+            "description": "Detects launch of Firefox installer",
+            "test_event": {
+                "type": "Launch",
+                "evidence": "[HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\UserAssist\\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\\Count] UserAssist entry: 14 Value name: C:\\Users\\User\\Downloads\\Firefox Installer.exe Count: 1 Application focus count: 0 Application focus duration: 0"
+            },
+            "provenance": {
+                "line_number": "1041",
+                "raw_entry": [
+                    "[HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\UserAssist\\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\\Count] UserAssist entry: 14 Value name: C:\\Users\\User\\Downloads\\Firefox Installer.exe Count: 1 Application focus count: 0 Application focus duration: 0"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1684": {
+        "id": "1684",
+        "date_time_min": "2023-12-26 00:39:14.362020+00:00",
+        "date_time_max": "2023-12-26 00:39:14.362020+00:00",
+        "evidence_source": "NTFS USN change",
+        "type": "Launch Event",
+        "description": "Firefox installer event detected in log entry with message: Firefox Installer.exe File reference: 193733-3 Parent file reference: 1377-8 Update source:  Update reason: USN_REASON_CLOSE",
+        "category": "Application Launch",
+        "plugin": "usnjrnl",
+        "files": "Firefox",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "1684",
+            "description": "Detects launch of Firefox installer",
+            "test_event": {
+                "type": "Launch",
+                "evidence": "Firefox Installer.exe File reference: 193733-3 Parent file reference: 1377-8 Update source:  Update reason: USN_REASON_CLOSE"
+            },
+            "provenance": {
+                "line_number": "1684",
+                "raw_entry": [
+                    "Firefox Installer.exe File reference: 193733-3 Parent file reference: 1377-8 Update source:  Update reason: USN_REASON_CLOSE"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1685": {
+        "id": "1685",
+        "date_time_min": "2023-12-26 00:39:14.362020+00:00",
+        "date_time_max": "2023-12-26 00:39:14.362020+00:00",
+        "evidence_source": "File stat",
+        "type": "Launch Event",
+        "description": "Firefox installer event detected in log entry with message: NTFS:\\Users\\User\\Downloads\\Firefox Installer.exe Type: file",
+        "category": "Application Launch",
+        "plugin": "filestat",
+        "files": "Firefox",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "1685",
+            "description": "Detects launch of Firefox installer",
+            "test_event": {
+                "type": "Launch",
+                "evidence": "NTFS:\\Users\\User\\Downloads\\Firefox Installer.exe Type: file"
+            },
+            "provenance": {
+                "line_number": "1685",
+                "raw_entry": [
+                    "NTFS:\\Users\\User\\Downloads\\Firefox Installer.exe Type: file"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1692": {
+        "id": "1692",
+        "date_time_min": "2023-12-26 00:39:14.473000+00:00",
+        "date_time_max": "2023-12-26 00:39:14.473000+00:00",
+        "evidence_source": "Program Compatibility Assistant (PCA) Log",
+        "type": "Launch Event",
+        "description": "Firefox installer event detected in log entry with message: [C:\\Users\\User\\Downloads\\Firefox Installer.exe] was executed - ",
+        "category": "Application Launch",
+        "plugin": "winpca_dic",
+        "files": "Firefox",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "1692",
+            "description": "Detects launch of Firefox installer",
+            "test_event": {
+                "type": "Launch",
+                "evidence": "[C:\\Users\\User\\Downloads\\Firefox Installer.exe] was executed - "
+            },
+            "provenance": {
+                "line_number": "1692",
+                "raw_entry": [
+                    "[C:\\Users\\User\\Downloads\\Firefox Installer.exe] was executed - "
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1698": {
+        "id": "1698",
+        "date_time_min": "2023-12-26 00:39:14.489042+00:00",
+        "date_time_max": "2023-12-26 00:39:14.489042+00:00",
+        "evidence_source": "WinPrefetch",
+        "type": "Launch Event",
+        "description": "Firefox installer event detected in log entry with message: Prefetch [FIREFOX INSTALLER.EXE] was executed - run count 1 path hints: \\USERS\\USER\\DOWNLOADS\\FIREFOX INSTALLER.EXE hash: 0xAACCDE16 volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+        "category": "Application Launch",
+        "plugin": "prefetch",
+        "files": "FIREFOX",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "FIREFOX"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "1698",
+            "description": "Detects launch of Firefox installer",
+            "test_event": {
+                "type": "Launch",
+                "evidence": "Prefetch [FIREFOX INSTALLER.EXE] was executed - run count 1 path hints: \\USERS\\USER\\DOWNLOADS\\FIREFOX INSTALLER.EXE hash: 0xAACCDE16 volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]"
+            },
+            "provenance": {
+                "line_number": "1698",
+                "raw_entry": [
+                    "Prefetch [FIREFOX INSTALLER.EXE] was executed - run count 1 path hints: \\USERS\\USER\\DOWNLOADS\\FIREFOX INSTALLER.EXE hash: 0xAACCDE16 volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1721": {
+        "id": "1721",
+        "date_time_min": "2023-12-26 00:39:15.741561+00:00",
+        "date_time_max": "2023-12-26 00:39:15.741561+00:00",
+        "evidence_source": "File stat",
+        "type": "Launch Event",
+        "description": "Firefox installer event detected in log entry with message: NTFS:\\Program Files\\Mozilla Firefox\\postSigningData Type: file",
+        "category": "Application Launch",
+        "plugin": "filestat",
+        "files": "Firefox",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "1721",
+            "description": "Detects launch of Firefox installer",
+            "test_event": {
+                "type": "Launch",
+                "evidence": "NTFS:\\Program Files\\Mozilla Firefox\\postSigningData Type: file"
+            },
+            "provenance": {
+                "line_number": "1721",
+                "raw_entry": [
+                    "NTFS:\\Program Files\\Mozilla Firefox\\postSigningData Type: file"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1722": {
+        "id": "1722",
+        "date_time_min": "2023-12-26 00:39:15.741561+00:00",
+        "date_time_max": "2023-12-26 00:39:15.741561+00:00",
+        "evidence_source": "File stat",
+        "type": "Launch Event",
+        "description": "Firefox installer event detected in log entry with message: NTFS:\\Program Files\\Mozilla Firefox\\postSigningData Type: file",
+        "category": "Application Launch",
+        "plugin": "filestat",
+        "files": "Firefox",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "1722",
+            "description": "Detects launch of Firefox installer",
+            "test_event": {
+                "type": "Launch",
+                "evidence": "NTFS:\\Program Files\\Mozilla Firefox\\postSigningData Type: file"
+            },
+            "provenance": {
+                "line_number": "1722",
+                "raw_entry": [
+                    "NTFS:\\Program Files\\Mozilla Firefox\\postSigningData Type: file"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1785": {
+        "id": "1785",
+        "date_time_min": "2023-12-26 00:39:18.722171+00:00",
+        "date_time_max": "2023-12-26 00:39:18.722171+00:00",
+        "evidence_source": "File stat",
+        "type": "Launch Event",
+        "description": "Firefox installer event detected in log entry with message: NTFS:\\Users\\User\\Downloads\\Firefox Installer.exe Type: file",
+        "category": "Application Launch",
+        "plugin": "filestat",
+        "files": "Firefox",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "Firefox"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "1785",
+            "description": "Detects launch of Firefox installer",
+            "test_event": {
+                "type": "Launch",
+                "evidence": "NTFS:\\Users\\User\\Downloads\\Firefox Installer.exe Type: file"
+            },
+            "provenance": {
+                "line_number": "1785",
+                "raw_entry": [
+                    "NTFS:\\Users\\User\\Downloads\\Firefox Installer.exe Type: file"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1912": {
+        "id": "1912",
+        "date_time_min": "2023-12-26 00:39:24.582307+00:00",
+        "date_time_max": "2023-12-26 00:39:24.582307+00:00",
+        "evidence_source": "NTFS USN change",
+        "type": "Launch Event",
+        "description": "Firefox installer event detected in log entry with message: FIREFOX INSTALLER.EXE-AACCDE16.pf File reference: 134442-7 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+        "category": "Application Launch",
+        "plugin": "usnjrnl",
+        "files": "FIREFOX",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "FIREFOX"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "1912",
+            "description": "Detects launch of Firefox installer",
+            "test_event": {
+                "type": "Launch",
+                "evidence": "FIREFOX INSTALLER.EXE-AACCDE16.pf File reference: 134442-7 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE"
+            },
+            "provenance": {
+                "line_number": "1912",
+                "raw_entry": [
+                    "FIREFOX INSTALLER.EXE-AACCDE16.pf File reference: 134442-7 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1913": {
+        "id": "1913",
+        "date_time_min": "2023-12-26 00:39:24.582307+00:00",
+        "date_time_max": "2023-12-26 00:39:24.582307+00:00",
+        "evidence_source": "NTFS USN change",
+        "type": "Launch Event",
+        "description": "Firefox installer event detected in log entry with message: FIREFOX INSTALLER.EXE-AACCDE16.pf File reference: 134442-7 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+        "category": "Application Launch",
+        "plugin": "usnjrnl",
+        "files": "FIREFOX",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "FIREFOX"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "1913",
+            "description": "Detects launch of Firefox installer",
+            "test_event": {
+                "type": "Launch",
+                "evidence": "FIREFOX INSTALLER.EXE-AACCDE16.pf File reference: 134442-7 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE  USN_REASON_CLOSE"
+            },
+            "provenance": {
+                "line_number": "1913",
+                "raw_entry": [
+                    "FIREFOX INSTALLER.EXE-AACCDE16.pf File reference: 134442-7 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE  USN_REASON_CLOSE"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1914": {
+        "id": "1914",
+        "date_time_min": "2023-12-26 00:39:24.582307+00:00",
+        "date_time_max": "2023-12-26 00:39:24.582307+00:00",
+        "evidence_source": "NTFS USN change",
+        "type": "Launch Event",
+        "description": "Firefox installer event detected in log entry with message: FIREFOX INSTALLER.EXE-AACCDE16.pf File reference: 134442-7 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_FILE_CREATE",
+        "category": "Application Launch",
+        "plugin": "usnjrnl",
+        "files": "FIREFOX",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "FIREFOX"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "1914",
+            "description": "Detects launch of Firefox installer",
+            "test_event": {
+                "type": "Launch",
+                "evidence": "FIREFOX INSTALLER.EXE-AACCDE16.pf File reference: 134442-7 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_FILE_CREATE"
+            },
+            "provenance": {
+                "line_number": "1914",
+                "raw_entry": [
+                    "FIREFOX INSTALLER.EXE-AACCDE16.pf File reference: 134442-7 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_FILE_CREATE"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1916": {
+        "id": "1916",
+        "date_time_min": "2023-12-26 00:39:24.582307+00:00",
+        "date_time_max": "2023-12-26 00:39:24.582307+00:00",
+        "evidence_source": "File stat",
+        "type": "Launch Event",
+        "description": "Firefox installer event detected in log entry with message: NTFS:\\Windows\\Prefetch\\FIREFOX INSTALLER.EXE-AACCDE16.pf Type: file",
+        "category": "Application Launch",
+        "plugin": "filestat",
+        "files": "FIREFOX",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "FIREFOX"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "1916",
+            "description": "Detects launch of Firefox installer",
+            "test_event": {
+                "type": "Launch",
+                "evidence": "NTFS:\\Windows\\Prefetch\\FIREFOX INSTALLER.EXE-AACCDE16.pf Type: file"
+            },
+            "provenance": {
+                "line_number": "1916",
+                "raw_entry": [
+                    "NTFS:\\Windows\\Prefetch\\FIREFOX INSTALLER.EXE-AACCDE16.pf Type: file"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1917": {
+        "id": "1917",
+        "date_time_min": "2023-12-26 00:39:24.582307+00:00",
+        "date_time_max": "2023-12-26 00:39:24.582307+00:00",
+        "evidence_source": "File stat",
+        "type": "Launch Event",
+        "description": "Firefox installer event detected in log entry with message: NTFS:\\Windows\\Prefetch\\FIREFOX INSTALLER.EXE-AACCDE16.pf Type: file",
+        "category": "Application Launch",
+        "plugin": "filestat",
+        "files": "FIREFOX",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "FIREFOX"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "1917",
+            "description": "Detects launch of Firefox installer",
+            "test_event": {
+                "type": "Launch",
+                "evidence": "NTFS:\\Windows\\Prefetch\\FIREFOX INSTALLER.EXE-AACCDE16.pf Type: file"
+            },
+            "provenance": {
+                "line_number": "1917",
+                "raw_entry": [
+                    "NTFS:\\Windows\\Prefetch\\FIREFOX INSTALLER.EXE-AACCDE16.pf Type: file"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1918": {
+        "id": "1918",
+        "date_time_min": "2023-12-26 00:39:24.582307+00:00",
+        "date_time_max": "2023-12-26 00:39:24.582307+00:00",
+        "evidence_source": "File stat",
+        "type": "Launch Event",
+        "description": "Firefox installer event detected in log entry with message: NTFS:\\Windows\\Prefetch\\FIREFOX INSTALLER.EXE-AACCDE16.pf Type: file",
+        "category": "Application Launch",
+        "plugin": "filestat",
+        "files": "FIREFOX",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "FIREFOX"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "1918",
+            "description": "Detects launch of Firefox installer",
+            "test_event": {
+                "type": "Launch",
+                "evidence": "NTFS:\\Windows\\Prefetch\\FIREFOX INSTALLER.EXE-AACCDE16.pf Type: file"
+            },
+            "provenance": {
+                "line_number": "1918",
+                "raw_entry": [
+                    "NTFS:\\Windows\\Prefetch\\FIREFOX INSTALLER.EXE-AACCDE16.pf Type: file"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1919": {
+        "id": "1919",
+        "date_time_min": "2023-12-26 00:39:24.582307+00:00",
+        "date_time_max": "2023-12-26 00:39:24.582307+00:00",
+        "evidence_source": "File stat",
+        "type": "Launch Event",
+        "description": "Firefox installer event detected in log entry with message: NTFS:\\Windows\\Prefetch\\FIREFOX INSTALLER.EXE-AACCDE16.pf Type: file",
+        "category": "Application Launch",
+        "plugin": "filestat",
+        "files": "FIREFOX",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "FIREFOX"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "1919",
+            "description": "Detects launch of Firefox installer",
+            "test_event": {
+                "type": "Launch",
+                "evidence": "NTFS:\\Windows\\Prefetch\\FIREFOX INSTALLER.EXE-AACCDE16.pf Type: file"
+            },
+            "provenance": {
+                "line_number": "1919",
+                "raw_entry": [
+                    "NTFS:\\Windows\\Prefetch\\FIREFOX INSTALLER.EXE-AACCDE16.pf Type: file"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    }
+}

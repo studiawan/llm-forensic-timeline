@@ -4,13 +4,18 @@ Evaluation Metrics
 BLEU and ROUGE
 --------------
 
-Both come from the Hugging Face ``evaluate`` library and both measure n-gram
-overlap. They are precise and deterministic, but they score wording, not
+BLEU comes from the Hugging Face ``evaluate`` library and ROUGE from
+``rouge_score``. Both measure n-gram overlap. They are precise and deterministic, but they score wording, not
 meaning: an answer that says the same thing in different words scores low.
 
 Sec. 4.3.1 of the paper reports exactly that. When ChatGPT reproduced a grep
 result correctly but dropped the commas of the CSV, BLEU fell while the content
 was intact.
+
+ROUGE-L is computed by :mod:`llm_forensic_timeline.rouge`. ``rouge_score`` fills
+a table with one cell per pair of tokens, which takes hundreds of gigabytes for
+an entry of more than 100,000 tokens. The replacement returns the same scores
+from a single row of bits.
 
 BERTScore
 ---------

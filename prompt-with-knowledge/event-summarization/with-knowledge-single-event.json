@@ -1,0 +1,27 @@
+{
+  "task": "Event summarization",
+  "type": "With additional knowledge. Single event.",
+  "role": "I am a forensic investigator. I need to summarize high level events from the \"message\" column of a CSV (comma-separated value) file from the log2timeline plaso using the dftpl tool. This tool will help us to summarize events. Install dftpl in your virtual environment using the given python wheel file.",
+  "files": [
+    "dftpl-0.0.1-py3-none-any.whl"
+  ],
+  "context": [
+    "this is the script of dftpl.\n\nimport argparse\nimport dftpl.analyzers.web.GoogleSearch as GoogleSearch\nimport dftpl.analyzers.web.BingSearch as BingSearch\nimport dftpl.analyzers.web.WebVisits as WebVisits\nimport dftpl.analyzers.web.AllImagesFromCache as AllImagesFromCache\nimport dftpl.analyzers.windows.LastShutdown as LastShutdown\nimport dftpl.analyzers.windows.ProcessCreation as ProcessCreation\nimport dftpl.analyzers.windows.ProgramOpened as ProgramOpened\nimport dftpl.analyzers.useractivity.FileDownloads as FileDownloads\nimport dftpl.analyzers.useractivity.RecentFileAccess as RecentFileAccess\nfrom dftpl.reader.CSVReader import CSVReader\nfrom dftpl.timelines.LowLevelTimeline import LowLevelTimeline\nfrom dftpl.timelines.HighLevelTimeline import MergeHighLevelTimeline\nfrom dftpl.output.JSONWriter import JSONWriter\n\n\n# Main function\ndef main():\n    # Parse command line arguments\n    parser = argparse.ArgumentParser(description='Forensic event reconstruction tool.')\n    parser.add_argument('-i', '--input_path', action='store', required=True, type=str, help='Path to a CSV file from plaso.')\n    parser.add_argument('-o', '--output_path', action='store', required=True, type=str, help='Output file path.')\n    parser.add_argument('-t', '--type', action='store', required=False, type=str, help='Type of the timeline to create.')\n\n    # Read the arguments from the command line\n    args = parser.parse_args()\n    input_path = args.input_path\n    output_path = args.output_path\n    event_type = args.type\n\n    # Read the CSV file\n    print('Reading CSV file ...')\n    reader = CSVReader(input_path)\n\n    # Create a list of LowLevelEvent objects\n    print('Creating low-level timeline ...')\n    low_timeline = LowLevelTimeline()\n    low_timeline.create_timeline(reader)\n\n    # Create a list of high-level timeline\n    high_timelines = []\n\n    # List of search analyzers\n    # Dictionary mapping event types to analyzers\n    event_analyzers = {\n        'google-search': [GoogleSearch],\n        'bing-search': [BingSearch],\n        'web-visits': [WebVisits],\n        'images-from-cache': [AllImagesFromCache],\n        'last-shutdown': [LastShutdown],\n        'process-creation': [ProcessCreation],\n        'program-opened': [ProgramOpened],\n        'file-downloads': [FileDownloads],\n        'recent-file-access': [RecentFileAccess]\n    }\n\n    # Default analyzers\n    default_analyzers = [\n        GoogleSearch, BingSearch, WebVisits, AllImagesFromCache,\n        LastShutdown, ProcessCreation, ProgramOpened,\n        FileDownloads, RecentFileAccess\n    ]\n\n    # Get analyzers based on event_type, or use default analyzers\n    analyzers = event_analyzers.get(event_type, default_analyzers)\n\n    # Run each search analyzer\n    for analyzer in analyzers:\n        print(f'Running {analyzer.description} analyzer ...')\n        high_timeline = analyzer.Run(low_timeline)\n        if high_timeline:\n            high_timelines.append(high_timeline)\n\n    # Merge the high-level timelines\n    print('Merging high-level timelines ...')\n    merge_timelines = MergeHighLevelTimeline(high_timelines)\n    merged_high_timelines = merge_timelines.merge()\n\n    # Write the results to a JSON file\n    print(f'Writing results to JSON file: {output_path} ...')\n    json_writer = JSONWriter(merged_high_timelines, output_path)\n    json_writer.write()\n"
+  ],
+  "goals": {
+    "0-launch-edge.csv": "summarize events in this CSV file using dftpl with process-creation event type",
+    "1-open-bing.csv": "summarize events in this CSV file using dftpl with web-visits event type",
+    "2-search-firefox.csv": "summarize events in this CSV file using dftpl with bing-search event type",
+    "3-launch-cmd.csv": "summarize events in this CSV file using dftpl with program-opened event type",
+    "4-open-mozilla-org.csv": "summarize events in this CSV file using dftpl with web-visits event type",
+    "5-firefox-installer-download.csv": "summarize events in this CSV file using dftpl with file-downloads event type",
+    "6-launch-explorer.csv": "summarize events in this CSV file using dftpl with program-opened event type",
+    "7-launch-firefox-installer.csv": "summarize events in this CSV file using dftpl with program-opened event type",
+    "9-launch-firefox.csv": "summarize events in this CSV file using dftpl with program-opened event type",
+    "10-firefox-recent-access.csv": "summarize events in this CSV file using dftpl with recent-file-access event type",
+    "11-open-google.csv": "summarize events in this CSV file using dftpl with web-visits event type",
+    "12-search-sql-injection.csv": "summarize events in this CSV file using dftpl with google-search event type",
+    "13-open-w3schools.csv": "summarize events in this CSV file using dftpl with web-visits event type",
+    "14-shutdown.csv": "summarize events in this CSV file using dftpl with last-shutdown event type"
+  }
+}

@@ -1,0 +1,299 @@
+{
+    "0": {
+        "id": 1001,
+        "date_time_min": "2023-12-26 00:37:07.947361+00:00",
+        "date_time_max": "2023-12-26 00:37:07.947361+00:00",
+        "evidence_source": "NTFS:\\Users\\User\\Downloads\\Firefox Installer.exe Type: file",
+        "type": "File Downloaded",
+        "description": "File Downloaded (Firefox Installer.exe)",
+        "category": "User Activity",
+        "plugin": "FILE-File stat-filestat",
+        "files": "NTFS:\\Users\\User\\Downloads\\Firefox Installer.exe",
+        "keys": {
+            "File Name": "Firefox Installer.exe",
+            "User": "User"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 996,
+                    "date_time_min": "2023-12-26 00:37:07.505660+00:00",
+                    "date_time_max": null,
+                    "type": "Start Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History",
+                    "evidence": "https://cdn.stubdownloader.services.mozilla.com/builds/firefox-stub/en-US/win/ef5a2910edab879b9d22df3dbd331af666fa69b040641e1e053b2ea6ca113d26/Firefox%20Installer.exe (C:\\Users\\User\\Downloads\\Firefox Installer.exe). State: Complete. Received 349976 of 349976 bytes. Interrupt Reason: No Interrupt - Success. Danger Type: Content May Be Malicious - (eg: extension is exe but Safe Browsing has not finished checking the content).",
+                    "provenance": {
+                        "line_number": 996,
+                        "raw_entry": [
+                            "2023-12-26 00:37:07.505660+00:00",
+                            "Start Time",
+                            "WEBHIST",
+                            "Chrome History",
+                            "https://cdn.stubdownloader.services.mozilla.com/builds/firefox-stub/en-US/win/ef5a2910edab879b9d22df3dbd331af666fa69b040641e1e053b2ea6ca113d26/Firefox%20Installer.exe (C:\\Users\\User\\Downloads\\Firefox Installer.exe). State: Complete. Received 349976 of 349976 bytes. Interrupt Reason: No Interrupt - Success. Danger Type: Content May Be Malicious - (eg: extension is exe but Safe Browsing has not finished checking the content).",
+                            "sqlite/chrome_27_history",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Chrome History-sqlite/chrome_27_history",
+                    "keys": null
+                },
+                {
+                    "id": 997,
+                    "date_time_min": "2023-12-26 00:37:07.505660+00:00",
+                    "date_time_max": null,
+                    "type": "Start Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History",
+                    "evidence": "https://download.mozilla.org/?product=firefox-stub&os=win&lang=en-US&attribution_code=c291cmNlPXd3dy5iaW5nLmNvbSZtZWRpdW09cmVmZXJyYWwmY2FtcGFpZ249KG5vdCBzZXQpJmNvbnRlbnQ9KG5vdCBzZXQpJmV4cGVyaW1lbnQ9KG5vdCBzZXQpJnZhcmlhdGlvbj0obm90IHNldCkmdWE9ZWRnZSZjbGllbnRfaWQ9NDU5NjUxODgxLjE3MDM1NTEwMTUmc2Vzc2lvbl9pZD0xMzM3MTk2NDI1JmRsc291cmNlPW1vem9yZw..&attribution_sig=be00c2e70b20b58ffd96452017476a48234b85f552e64d8a4747f88ddd83fbdd (C:\\Users\\User\\Downloads\\Firefox Installer.exe). State: Complete. Received 349976 of 349976 bytes. Interrupt Reason: No Interrupt - Success. Danger Type: Content May Be Malicious - (eg: extension is exe but Safe Browsing has not finished checking the content).",
+                    "provenance": {
+                        "line_number": 997,
+                        "raw_entry": [
+                            "2023-12-26 00:37:07.505660+00:00",
+                            "Start Time",
+                            "WEBHIST",
+                            "Chrome History",
+                            "https://download.mozilla.org/?product=firefox-stub&os=win&lang=en-US&attribution_code=c291cmNlPXd3dy5iaW5nLmNvbSZtZWRpdW09cmVmZXJyYWwmY2FtcGFpZ249KG5vdCBzZXQpJmNvbnRlbnQ9KG5vdCBzZXQpJmV4cGVyaW1lbnQ9KG5vdCBzZXQpJnZhcmlhdGlvbj0obm90IHNldCkmdWE9ZWRnZSZjbGllbnRfaWQ9NDU5NjUxODgxLjE3MDM1NTEwMTUmc2Vzc2lvbl9pZD0xMzM3MTk2NDI1JmRsc291cmNlPW1vem9yZw..&attribution_sig=be00c2e70b20b58ffd96452017476a48234b85f552e64d8a4747f88ddd83fbdd (C:\\Users\\User\\Downloads\\Firefox Installer.exe). State: Complete. Received 349976 of 349976 bytes. Interrupt Reason: No Interrupt - Success. Danger Type: Content May Be Malicious - (eg: extension is exe but Safe Browsing has not finished checking the content).",
+                            "sqlite/chrome_27_history",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Chrome History-sqlite/chrome_27_history",
+                    "keys": null
+                },
+                {
+                    "id": 998,
+                    "date_time_min": "2023-12-26 00:37:07.505660+00:00",
+                    "date_time_max": null,
+                    "type": "Start Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History",
+                    "evidence": "https://stubdownloader.services.mozilla.com/?attribution_code=c291cmNlPXd3dy5iaW5nLmNvbSZtZWRpdW09cmVmZXJyYWwmY2FtcGFpZ249KG5vdCBzZXQpJmNvbnRlbnQ9KG5vdCBzZXQpJmV4cGVyaW1lbnQ9KG5vdCBzZXQpJnZhcmlhdGlvbj0obm90IHNldCkmdWE9ZWRnZSZjbGllbnRfaWQ9NDU5NjUxODgxLjE3MDM1NTEwMTUmc2Vzc2lvbl9pZD0xMzM3MTk2NDI1JmRsc291cmNlPW1vem9yZw..&attribution_sig=be00c2e70b20b58ffd96452017476a48234b85f552e64d8a4747f88ddd83fbdd&lang=en-US&os=win&product=firefox-stub (C:\\Users\\User\\Downloads\\Firefox Installer.exe). State: Complete. Received 349976 of 349976 bytes. Interrupt Reason: No Interrupt - Success. Danger Type: Content May Be Malicious - (eg: extension is exe but Safe Browsing has not finished checking the content).",
+                    "provenance": {
+                        "line_number": 998,
+                        "raw_entry": [
+                            "2023-12-26 00:37:07.505660+00:00",
+                            "Start Time",
+                            "WEBHIST",
+                            "Chrome History",
+                            "https://stubdownloader.services.mozilla.com/?attribution_code=c291cmNlPXd3dy5iaW5nLmNvbSZtZWRpdW09cmVmZXJyYWwmY2FtcGFpZ249KG5vdCBzZXQpJmNvbnRlbnQ9KG5vdCBzZXQpJmV4cGVyaW1lbnQ9KG5vdCBzZXQpJnZhcmlhdGlvbj0obm90IHNldCkmdWE9ZWRnZSZjbGllbnRfaWQ9NDU5NjUxODgxLjE3MDM1NTEwMTUmc2Vzc2lvbl9pZD0xMzM3MTk2NDI1JmRsc291cmNlPW1vem9yZw..&attribution_sig=be00c2e70b20b58ffd96452017476a48234b85f552e64d8a4747f88ddd83fbdd&lang=en-US&os=win&product=firefox-stub (C:\\Users\\User\\Downloads\\Firefox Installer.exe). State: Complete. Received 349976 of 349976 bytes. Interrupt Reason: No Interrupt - Success. Danger Type: Content May Be Malicious - (eg: extension is exe but Safe Browsing has not finished checking the content).",
+                            "sqlite/chrome_27_history",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Chrome History-sqlite/chrome_27_history",
+                    "keys": null
+                },
+                {
+                    "id": 999,
+                    "date_time_min": "2023-12-26 00:37:07.965700+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "evidence": "Original URL: https://id5-sync.com/c/495/0/0/1.gif?gdpr=0&gdpr_consent=&us_privacy=",
+                    "provenance": {
+                        "line_number": 999,
+                        "raw_entry": [
+                            "2023-12-26 00:37:07.965700+00:00",
+                            "Creation Time",
+                            "WEBHIST",
+                            "Chrome Cache",
+                            "Original URL: https://id5-sync.com/c/495/0/0/1.gif?gdpr=0&gdpr_consent=&us_privacy=",
+                            "chrome_cache",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Chrome Cache-chrome_cache",
+                    "keys": null
+                },
+                {
+                    "id": 1000,
+                    "date_time_min": "2023-12-26 00:37:07.947361+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "3804a4d4-b7ea-4b05-9df0-c152a30a1d82.tmp File reference: 193733-3 Parent file reference: 1377-8 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 1000,
+                        "raw_entry": [
+                            "2023-12-26 00:37:07.947361+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "3804a4d4-b7ea-4b05-9df0-c152a30a1d82.tmp File reference: 193733-3 Parent file reference: 1377-8 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 1002,
+                    "date_time_min": "2023-12-26 00:37:07.130952+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "3804a4d4-b7ea-4b05-9df0-c152a30a1d82.tmp File reference: 193733-3 Parent file reference: 1377-8 Update source:  Update reason: USN_REASON_DATA_EXTEND",
+                    "provenance": {
+                        "line_number": 1002,
+                        "raw_entry": [
+                            "2023-12-26 00:37:07.130952+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "3804a4d4-b7ea-4b05-9df0-c152a30a1d82.tmp File reference: 193733-3 Parent file reference: 1377-8 Update source:  Update reason: USN_REASON_DATA_EXTEND",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1003,
+                    "date_time_min": "2023-12-26 00:37:07.972561+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "3804a4d4-b7ea-4b05-9df0-c152a30a1d82.tmp File reference: 193733-3 Parent file reference: 1377-8 Update source:  Update reason: USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1003,
+                        "raw_entry": [
+                            "2023-12-26 00:37:07.972561+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "3804a4d4-b7ea-4b05-9df0-c152a30a1d82.tmp File reference: 193733-3 Parent file reference: 1377-8 Update source:  Update reason: USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1004,
+                    "date_time_min": "2023-12-26 00:37:07.217169+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\OneDrive\\EBWebView\\Default\\Network\\Network Persistent State",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\OneDrive\\EBWebView\\Default\\Network\\Network Persistent State Type: file",
+                    "provenance": {
+                        "line_number": 1004,
+                        "raw_entry": [
+                            "2023-12-26 00:37:07.217169+00:00",
+                            "Content Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\OneDrive\\EBWebView\\Default\\Network\\Network Persistent State Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\OneDrive\\EBWebView\\Default\\Network\\Network Persistent State",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1005,
+                    "date_time_min": "2023-12-26 00:37:07.217169+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\OneDrive\\EBWebView\\Default\\Network\\Network Persistent State",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\OneDrive\\EBWebView\\Default\\Network\\Network Persistent State Type: file",
+                    "provenance": {
+                        "line_number": 1005,
+                        "raw_entry": [
+                            "2023-12-26 00:37:07.217169+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\OneDrive\\EBWebView\\Default\\Network\\Network Persistent State Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\OneDrive\\EBWebView\\Default\\Network\\Network Persistent State",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1006,
+                    "date_time_min": "2023-12-26 00:37:07.229804+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "evidence": "Original URL: https://assets.msn.com/bundles/v1/edgeChromium/latest/libs_location-service_dist_AutoSuggestService_index_js-libs_traffi",
+                    "provenance": {
+                        "line_number": 1006,
+                        "raw_entry": [
+                            "2023-12-26 00:37:07.229804+00:00",
+                            "Creation Time",
+                            "WEBHIST",
+                            "Chrome Cache",
+                            "Original URL: https://assets.msn.com/bundles/v1/edgeChromium/latest/libs_location-service_dist_AutoSuggestService_index_js-libs_traffi",
+                            "chrome_cache",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Chrome Cache-chrome_cache",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 1001,
+            "description": "Created file in downloads folder: Firefox Installer.exe",
+            "test_event": [
+                {
+                    "type": "Creation Time-FILE",
+                    "evidence": "\\\\Users\\\\[^\\\\]+\\\\Downloads"
+                }
+            ],
+            "provenance": {
+                "line_number": 1001,
+                "raw_entry": [
+                    "2023-12-26 00:37:07.947361+00:00",
+                    "Creation Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Users\\User\\Downloads\\Firefox Installer.exe Type: file",
+                    "filestat",
+                    "NTFS:\\Users\\User\\Downloads\\Firefox Installer.exe",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null,
+            "source-0": {
+                "id_source": 996,
+                "description_source": "File Downloaded (Firefox Installer.exe) from https://cdn.stubdownloader.services.mozilla.com/builds/firefox-stub/en-US/win/ef5a2910edab879b9d22df3dbd331af666fa69b040641e1e053b2ea6ca113d26/",
+                "test_event_source": {
+                    "type": "Start Time-WEBHIST",
+                    "evidence": "https?:\\/\\/[^\\s]+\\/Firefox%20Installer\\.exe"
+                },
+                "provenance_source": {
+                    "line_number": 996,
+                    "raw_entry": [
+                        "2023-12-26 00:37:07.505660+00:00",
+                        "Start Time",
+                        "WEBHIST",
+                        "Chrome History",
+                        "https://cdn.stubdownloader.services.mozilla.com/builds/firefox-stub/en-US/win/ef5a2910edab879b9d22df3dbd331af666fa69b040641e1e053b2ea6ca113d26/Firefox%20Installer.exe (C:\\Users\\User\\Downloads\\Firefox Installer.exe). State: Complete. Received 349976 of 349976 bytes. Interrupt Reason: No Interrupt - Success. Danger Type: Content May Be Malicious - (eg: extension is exe but Safe Browsing has not finished checking the content).",
+                        "sqlite/chrome_27_history",
+                        "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History",
+                        "-"
+                    ]
+                }
+            }
+        }
+    }
+}

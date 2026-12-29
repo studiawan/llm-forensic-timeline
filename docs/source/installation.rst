@@ -46,6 +46,8 @@ Dataset
 2. Download ``scenario-1.zip`` and unzip it.
 3. Copy every file from ``scenario-1/timeline/events`` into
    ``dataset/event-summarization``.
+4. Put the ground truth, ``ground-truth-single`` in the event summarization task
+   of the same record, into ``dataset/event-summarization/ground-truth``.
 
 API key
 -------

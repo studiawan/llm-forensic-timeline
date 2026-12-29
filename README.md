@@ -33,7 +33,7 @@ Documentation: <https://llm-forensic-timeline.readthedocs.io>
 
 5. Download `scenario-1.zip` and unzip it
 
-6. Copy all files from `scenario-1/timeline/events` directory to `dataset/event-summarization` directory
+6. Copy all files from `scenario-1/timeline/events` directory to `dataset/event-summarization` directory. The ground truth belongs in `dataset/event-summarization/ground-truth`, see [its README](dataset/event-summarization/README.md)
 
 The extras split the optional halves: `bertscore` adds `modern-bert-score`, `llm` adds `openai` and `python-dotenv`, and `all` adds both. `requirements.txt` still holds the full environment used for the paper.
 
@@ -43,9 +43,17 @@ The extras split the optional halves: `bertscore` adds `modern-bert-score`, `llm
 
 2. Run the task
 
-   `llm-forensic-timeline run --task event-summarization`
+   Without additional knowledge:
 
-   The original script still works: `python src/run.py`
+   `llm-forensic-timeline run --task event-summarization --results-dir results/final/without`
+
+   With additional knowledge, where the model gets the `dftpl` tool and its script (Fig. 2 of the paper):
+
+   `llm-forensic-timeline run --task event-summarization --prompts-dir prompt-with-knowledge --results-dir results/final/with`
+
+   Each command runs all 14 timelines in `dataset/event-summarization`, overwrites the answers in the results directory, and is billed to your OpenAI account.
+
+   The original script still works: `python src/run.py`. It runs without additional knowledge and saves to `results/`.
 
 # How to evaluate
 
@@ -53,16 +61,18 @@ The extras split the optional halves: `bertscore` adds `modern-bert-score`, `llm
 
 ```
 llm-forensic-timeline evaluate \
-    --groundtruth-dir event-reconstruction/ground-truth-multiple \
-    --llm-dir event-reconstruction/chatgpt-with-knowledge-multiple \
-    --output event-reconstruction/chatgpt-with-knowledge-multiple-results.csv
+    --groundtruth-dir dataset/event-summarization/ground-truth \
+    --llm-dir results/final/with \
+    --output results/evaluation/final-with.csv
 ```
 
-The original script still works: edit the `task` and `prediction` variables at the top of `src/evaluation-list.py`, then run it from the directory that contains the task directory.
+Replace `with` by `without` to score the other condition.
+
+The original script still works: edit the `task` and `prediction` variables at the top of `src/evaluation-list.py`, then run it from the root of the project.
 
 Three metrics are reported per file:
 
-1. **BLEU** and **ROUGE** (ROUGE-1, ROUGE-2, ROUGE-L, ROUGE-Lsum) through the Hugging Face `evaluate` library. Both are n-gram overlap metrics, so they only measure lexical similarity.
+1. **BLEU** and **ROUGE** (ROUGE-1, ROUGE-2, ROUGE-L, ROUGE-Lsum) through the Hugging Face `evaluate` library and `rouge_score`. Both are n-gram overlap metrics, so they only measure lexical similarity. ROUGE-L is computed with a linear-memory algorithm that returns the same scores as `rouge_score`, because the entries of a timeline can exceed 100,000 tokens.
 
 2. **BERTScore** through [`modern-bert-score`](https://pypi.org/project/modern-bert-score/), which is semantic-aware and therefore credits an answer that is worded differently but carries the same meaning. This addresses the limitation of BLEU and ROUGE discussed in Sec. 4.4.2 of the paper. The columns `bertscore_precision`, `bertscore_recall`, and `bertscore_f1` hold the mean over all entries of a file.
 

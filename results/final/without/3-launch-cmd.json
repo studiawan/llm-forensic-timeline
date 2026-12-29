@@ -1,0 +1,1346 @@
+{
+    "182": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "Prefetch [MICROSOFTEDGEUPDATE.EXE] was executed - run count 6 path hints: \\PROGRAM FILES (X86)\\MICROSOFT\\EDGEUPDATE\\MICROSOFTEDGEUPDATE.EXE hash: 0x30812F03 volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "182",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "259": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "Prefetch [SVCHOST.EXE] was executed - run count 2 path hints: \\WINDOWS\\SYSTEM32\\SVCHOST.EXE hash: 0x25EC5A23 volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "259",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "287": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "Prefetch [WINDOWSTERMINAL.EXE] was executed - run count 2 path hints: \\PROGRAM FILES\\WINDOWSAPPS\\MICROSOFT.WINDOWSTERMINAL_1.18.2822.0_X64__8WEKYB3D8BBWE\\WINDOWSTERMINAL.EXE hash: 0x908D375D volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "287",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "292": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "Prefetch [MICROSOFTEDGEUPDATE.EXE] was executed - run count 6 path hints: \\PROGRAM FILES (X86)\\MICROSOFT\\EDGEUPDATE\\MICROSOFTEDGEUPDATE.EXE hash: 0x30812F03 volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "292",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "458": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "[HKEY_LOCAL_MACHINE\\Software\\WOW6432Node\\Microsoft\\EdgeUpdate\\UsageStats\\Daily\\Counts] cdp_installer_pick_full: [REG_BINARY] (8 bytes) core_onlogon_completed: [REG_BINARY] (8 bytes) core_onlogon_disabled: [REG_BINARY] (8 bytes) core_onlogon_started: [REG_BINARY] (8 bytes) core_run_not_checking_for_updates: [REG_BINARY] (8 bytes) core_worker_succeeded: [REG_BINARY] (8 bytes) core_worker_total: [REG_BINARY] (8 bytes) goopdate_constructor: [REG_BINARY] (8 bytes) goopdate_main: [REG_BINARY] (8 bytes) opt_in_uid_generated: [REG_BINARY] (8 bytes) worker_app_critical_no_updates_available: [REG_BINARY] (8 bytes) worker_app_critical_updates_available: [REG_BINARY] (8 bytes) worker_app_updates_available: [REG_BINARY] (8 bytes) worker_download_succeeded: [REG_BINARY] (8 bytes) worker_download_total: [REG_BINARY] (8 bytes) worker_install_execute_total: [REG_BINARY] (8 bytes) worker_package_cache_put_succeeded: [REG_BINARY] (8 bytes) worker_package_cache_put_total: [REG_BINARY] (8 bytes) worker_update_check_succeeded: [REG_BINARY] (8 bytes) worker_update_check_total: [REG_BINARY] (8 bytes)",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "458",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "629": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "[HKEY_CURRENT_USER\\Software\\Classes\\AppXvzg9q08e9beqxefd7wynf5essvk7wbhb\\Shell\\open] ActivatableClassId: [REG_SZ] App.AppXw3y1v4jtxtdbjjety98xxwrn994m5xqv.mca ContractId: [REG_SZ] Windows.Protocol DesiredInitialViewState: [REG_DWORD_LE] 1 PackageId: [REG_SZ] Microsoft.WindowsAlarms_1.0.75.0_x64__8wekyb3d8bbwe",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "629",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "630": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "[HKEY_CURRENT_USER\\Software\\Classes\\AppXvzg9q08e9beqxefd7wynf5essvk7wbhb\\Shell\\open\\command] DelegateExecute: [REG_SZ] {4ED3A719-CEA8-4BD9-910D-E252F997AFC2}",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "630",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "642": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "[HKEY_CURRENT_USER\\Software\\Classes\\Extensions\\ContractId\\Windows.Launch\\PackageId\\Microsoft.WindowsAlarms_1.0.75.0_x64__8wekyb3d8bbwe] (empty)",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "642",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "650": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "[HKEY_CURRENT_USER\\Software\\Classes\\Extensions\\ContractId\\Windows.Launch\\PackageId\\Microsoft.WindowsAlarms_1.0.75.0_x64__8wekyb3d8bbwe\\ActivatableClassId\\App] Description: [REG_SZ] @{Microsoft.WindowsAlarms_1.0.75.0_x64__8wekyb3d8bbwe?ms-resource://Microsoft.WindowsAlarms/Resources/AppDescription} DisplayName: [REG_SZ] @{Microsoft.WindowsAlarms_1.0.75.0_x64__8wekyb3d8bbwe?ms-resource://Microsoft.WindowsAlarms/Resources/AppName/Text} Icon: [REG_SZ] @{Microsoft.WindowsAlarms_1.0.75.0_x64__8wekyb3d8bbwe?ms-resource://Microsoft.WindowsAlarms/Files/Assets/AlarmsMedTile.png} Vendor: [REG_SZ] Microsoft Corporation",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "650",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "651": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "[HKEY_CURRENT_USER\\Software\\Classes\\Extensions\\ContractId\\Windows.Launch\\PackageId\\Microsoft.WindowsAlarms_1.0.75.0_x64__8wekyb3d8bbwe\\ActivatableClassId] (empty)",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "651",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "918": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "NTFS:\\ProgramData\\Microsoft\\Windows\\AppRepository\\Packages\\Microsoft.WindowsTerminal_1.18.2822.0_x64__8wekyb3d8bbwe\\PackagedCom\\OpenConsoleProxy.dll Type: file",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "918",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1229": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "Prefetch [SVCHOST.EXE] was executed - run count 1 path hints: \\WINDOWS\\SYSTEM32\\SVCHOST.EXE hash: 0x07A25F9E volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1229",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1254": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "[8001 / 0x1f41] Provider identifier: {9c2a37f3-e5fd-5cae-bcd1-43dafeee1ff0} Source Name: Microsoft-Windows-Store Strings: ['License Manager starting...'  'ServiceInitializeImpl'  'onecoreuap\\\\enduser\\\\winstore\\\\licensemanager\\\\lib\\\\service.cpp'  '2037'] Computer Name: WinDev2311Eval Record Number: 4850 Event Level: 4",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1254",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1255": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "[8001 / 0x1f41] Provider identifier: {9c2a37f3-e5fd-5cae-bcd1-43dafeee1ff0} Source Name: Microsoft-Windows-Store Strings: ['License Manager starting...'  'ServiceInitializeImpl'  'onecoreuap\\\\enduser\\\\winstore\\\\licensemanager\\\\lib\\\\service.cpp'  '2037'] Computer Name: WinDev2311Eval Record Number: 4850 Event Level: 4",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1255",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1260": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "[8001 / 0x1f41] Provider identifier: {9c2a37f3-e5fd-5cae-bcd1-43dafeee1ff0} Source Name: Microsoft-Windows-Store Strings: ['License Manager started'  'ServiceInitializeImpl'  'onecoreuap\\\\enduser\\\\winstore\\\\licensemanager\\\\lib\\\\service.cpp'  '2058'] Computer Name: WinDev2311Eval Record Number: 4853 Event Level: 4",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1260",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1261": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "[8001 / 0x1f41] Provider identifier: {9c2a37f3-e5fd-5cae-bcd1-43dafeee1ff0} Source Name: Microsoft-Windows-Store Strings: ['License Manager started'  'ServiceInitializeImpl'  'onecoreuap\\\\enduser\\\\winstore\\\\licensemanager\\\\lib\\\\service.cpp'  '2058'] Computer Name: WinDev2311Eval Record Number: 4853 Event Level: 4",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1261",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1305": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "Prefetch [SPPSVC.EXE] was executed - run count 1 path hints: \\WINDOWS\\SYSTEM32\\SPPSVC.EXE hash: 0x7B160CA5 volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1305",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1359": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "Prefetch [SVCHOST.EXE] was executed - run count 1 path hints: \\WINDOWS\\SYSTEM32\\SVCHOST.EXE hash: 0x799929EF volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1359",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1476": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "StartUnifiedTileModelCache.dat File reference: 134592-5 Parent file reference: 131484-2 Update source:  Update reason: USN_REASON_RENAME_OLD_NAME",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1476",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1477": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "StartUnifiedTileModelCache.dat File reference: 193754-3 Parent file reference: 131484-2 Update source:  Update reason: USN_REASON_SECURITY_CHANGE  USN_REASON_RENAME_NEW_NAME  USN_REASON_BASIC_INFO_CHANGE",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1477",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1478": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "StartUnifiedTileModelCache.dat File reference: 193754-3 Parent file reference: 131484-2 Update source:  Update reason: USN_REASON_SECURITY_CHANGE  USN_REASON_RENAME_NEW_NAME  USN_REASON_BASIC_INFO_CHANGE  USN_REASON_CLOSE",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1478",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1479": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "StartUnifiedTileModelCache.dat~RF54f7f.TMP File reference: 134592-5 Parent file reference: 131484-2 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1479",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1480": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "StartUnifiedTileModelCache.dat~RF54f7f.TMP File reference: 134592-5 Parent file reference: 131484-2 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1480",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1481": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "StartUnifiedTileModelCache.dat~RF54f7f.TMP File reference: 134592-5 Parent file reference: 131484-2 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME  USN_REASON_CLOSE",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1481",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1482": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "StartUnifiedTileModelCache.dat~RF54f7f.TMP File reference: 193772-3 Parent file reference: 131484-2 Update source:  Update reason: USN_REASON_FILE_CREATE",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1482",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1483": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "StartUnifiedTileModelCache.dat~RF54f7f.TMP File reference: 193772-3 Parent file reference: 131484-2 Update source:  Update reason: USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1483",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1484": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "StartUnifiedTileModelCache.dat~RF54f7f.TMP File reference: 193772-3 Parent file reference: 131484-2 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1484",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1528": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "Prefetch [UHSSVC.EXE] was executed - run count 1 path hints: \\PROGRAM FILES\\MICROSOFT UPDATE HEALTH TOOLS\\UHSSVC.EXE hash: 0x5C42B91C volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1528",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1597": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "Prefetch [SVCHOST.EXE] was executed - run count 1 path hints: \\WINDOWS\\SYSTEM32\\SVCHOST.EXE hash: 0xB988EA99 volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1597",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1920": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "[HKEY_CURRENT_USER\\Software\\Classes\\AppXb4d71zyvem4gbqa3sjppda32jz0psgkz\\Shell\\open\\command] DelegateExecute: [REG_SZ] {A56A841F-E974-45C1-8001-7E3F8A085917}",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1920",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1921": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "[HKEY_CURRENT_USER\\Software\\Classes\\AppXb4d71zyvem4gbqa3sjppda32jz0psgkz\\Shell\\open] AppUserModelID: [REG_SZ] MicrosoftCorporationII.QuickAssist_8wekyb3d8bbwe!App ContractId: [REG_SZ] Windows.Protocol DesiredInitialViewState: [REG_DWORD_LE] 0 DesktopAppXActivateOptions: [REG_DWORD_LE] 32 PackageId: [REG_SZ] MicrosoftCorporationII.QuickAssist_2.0.5.0_x64__8wekyb3d8bbwe PackageRelativeExecutable: [REG_SZ] QuickAssist.exe Parameters: [REG_SZ] %1",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1921",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1957": {
+        "id": "",
+        "date_time_min": "",
+        "date_time_max": "",
+        "evidence_source": "",
+        "type": "",
+        "description": "[HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows NT\\CurrentVersion\\SoftwareProtectionPlatform] AuthorizedContainers: [REG_SZ] Microsoft.Office.*_8wekyb3d8bbwe BackupProductKeyDefault: [REG_SZ] VPMWD-PVNRR-79WJ9-VVJQC-3YH2G CacheStore: [REG_SZ] %WINDIR%\\System32\\spp\\store\\2.0\\cache ClipSvcStart: [REG_DWORD_LE] 1 HasOOBERun: [REG_DWORD_LE] 1 IgnoreContainerOrigin: [REG_DWORD_LE] 0 InactivityShutdownDelay: [REG_DWORD_LE] 30 KeepRunningThresholdMins: [REG_DWORD_LE] 15 LicStatusArray: [REG_BINARY] (56 bytes) NoExpirationUX: [REG_DWORD_LE] 0 PolicyValuesArray: [REG_BINARY] (96 bytes) ServiceSessionId: [REG_BINARY] (16 bytes) SkipRearm: [REG_DWORD_LE] 0 TokenStore: [REG_SZ] %WINDIR%\\System32\\spp\\store\\2.0 UserOperations: [REG_DWORD_LE] 0 VLActivationInterval: [REG_DWORD_LE] 120 VLRenewalInterval: [REG_DWORD_LE] 10080 actionlist: [REG_BINARY] (2704 bytes)",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1957",
+                "raw_entry": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    }
+}

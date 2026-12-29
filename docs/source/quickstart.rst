@@ -6,11 +6,22 @@ Send a timeline to the LLM
 
 .. code-block:: console
 
-   llm-forensic-timeline run --task event-summarization
+   llm-forensic-timeline run --task event-summarization \
+       --results-dir results/final/without
 
 The command reads every prompt in ``prompt/event-summarization/``, uploads the
 CSV timelines those prompts name from ``dataset/event-summarization/``, and
-saves each file the assistant generates into ``results/``.
+saves each file the assistant generates into the results directory. A file is named after
+its timeline, so the answer for ``14-shutdown.csv`` becomes ``14-shutdown.json``
+and matches its ground truth.
+
+To give the model the additional knowledge of the paper, the ``dftpl`` tool and
+its script, use the other prompt directory:
+
+.. code-block:: console
+
+   llm-forensic-timeline run --task event-summarization \
+       --prompts-dir prompt-with-knowledge --results-dir results/final/with
 
 Score the answers
 -----------------
@@ -18,9 +29,9 @@ Score the answers
 .. code-block:: console
 
    llm-forensic-timeline evaluate \
-       --groundtruth-dir event-reconstruction/ground-truth-multiple \
-       --llm-dir event-reconstruction/chatgpt-with-knowledge-multiple \
-       --output event-reconstruction/chatgpt-with-knowledge-multiple-results.csv
+       --groundtruth-dir dataset/event-summarization/ground-truth \
+       --llm-dir results/final/with \
+       --output results/evaluation/final-with.csv
 
 Every ground truth file is paired with the file of the same name in the answer
 directory. The resulting CSV holds one row per file:
@@ -39,8 +50,8 @@ From Python
 
    suite = build_default_suite()
    rows = evaluate_directory(
-       "event-reconstruction/ground-truth-multiple",
-       "event-reconstruction/chatgpt-with-knowledge-multiple",
+       "dataset/event-summarization/ground-truth",
+       "results/final/with",
        suite,
        output_path="results.csv",
    )

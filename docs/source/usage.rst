@@ -39,7 +39,7 @@ Flag                             Description
 Prompt files
 ------------
 
-A prompt is a JSON document with five keys. ``goals`` maps a CSV timeline to
+A prompt is a JSON document. ``goals`` maps a CSV timeline to
 the goal pursued on it, which is how one prompt covers several timelines:
 
 .. code-block:: json
@@ -56,7 +56,35 @@ the goal pursued on it, which is how one prompt covers several timelines:
    }
 
 Two messages are sent per timeline: the persona (``role``), then ``goal``,
-``instructions``, and ``output_format`` joined by blank lines.
+``instructions``, and ``output_format`` joined by blank lines. The last two are
+optional.
+
+Additional knowledge goes into two more optional keys. ``files`` lists files next
+to the prompt that are attached to the persona, and ``context`` lists messages
+sent between the persona and the task. The prompt of the paper gives the model
+the ``dftpl`` library this way:
+
+.. code-block:: console
+
+   llm-forensic-timeline run --task event-summarization \
+       --prompts-dir prompt-with-knowledge --results-dir results/final/with
+
+How ``run`` relates to the paper
+--------------------------------
+
+The paper used the ChatGPT website. ``run`` sends the same messages in the same
+order and attaches the timeline to the last one. Three things differ, because the
+API behaves differently from the website:
+
+* OpenAI adds a prefix to the names of uploaded files. ``run`` removes it in a
+  separate request that is not part of the conversation.
+* The API ends a turn when the model writes text before running code. ChatGPT
+  goes on by itself, so ``run`` asks the model to continue. Nothing is added to
+  the persona or to the prompts.
+* The paper pressed "Refresh" on inconsistent responses, without saying how
+  often. ``run`` regenerates the task at most three times, and only when it
+  yields no file, an empty one, or invalid JSON. It never looks at whether the
+  answer is correct. The log shows each attempt as ``Refreshing the answer``.
 
 Ground truth formats
 --------------------
@@ -67,6 +95,8 @@ The evaluation dispatches on the file suffix.
     Each entry is serialised back to JSON and compared as one string, so the
     metrics see the structure and the values, not just the free text. A single
     high-level event stored as an object is wrapped into a one-entry list.
+    When the ground truth is an object and the answer is a list of events, the
+    whole list is compared with the whole object.
 
 ``.txt``
     The file is compared line by line, which is what the grep task produces.

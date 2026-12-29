@@ -1,7 +1,7 @@
 """Score the LLM answers of one task against the ground truth.
 
 Thin wrapper kept for the workflow documented in the paper. Edit the two
-variables below and run it from the directory that holds the task directory.
+variables below and run it from the root of the project.
 Everything it does is also available as ``llm-forensic-timeline evaluate``.
 """
 
@@ -14,15 +14,15 @@ from llm_forensic_timeline.evaluation import evaluate_directory  # noqa: E402
 from llm_forensic_timeline.metrics import build_default_suite  # noqa: E402
 
 # define the type and prediction
-task = 'event-reconstruction'  # 'suspicious-keyword' # 'grep'
-prediction = 'chatgpt-no-knowledge-multiple'  # 'chatgpt-with-knowledge-multiple' # 'chatgpt-no-knowledge' # 'chatgpt-with-knowledge'
+task = 'event-summarization'
+prediction = 'without'  # 'with'
 
 # define the directories
-groundtruth_dir = f'./{task}/ground-truth-multiple/'  # ground-truth-multiple
-llm_dir = f'./{task}/{prediction}'
+groundtruth_dir = f'./dataset/{task}/ground-truth'
+llm_dir = f'./results/final/{prediction}'
 
 # create a csv file to store the results
-csv_file = f'./{task}/{prediction}-results.csv'
+csv_file = f'./results/evaluation/final-{prediction}.csv'
 
 
 def main():

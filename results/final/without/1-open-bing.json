@@ -1,0 +1,44 @@
+{
+  "event-863": {
+    "id": "",
+    "date_time_min": "",
+    "date_time_max": "",
+    "evidence_source": "",
+    "type": "",
+    "description": "Original URL: https://www.bing.com/bloomfilterfiles/ExpandedDomainsFilterGlobal.json",
+    "category": "",
+    "plugin": "",
+    "files": "",
+    "keys": {
+      "Windows Event ID": "",
+      "Windows Event ID (hex)": "",
+      "Executable name": ""
+    },
+    "supporting": {
+      "before": [],
+      "after": []
+    },
+    "trigger": {
+      "id": "",
+      "description": "Original URL: https://www.bing.com/bloomfilterfiles/ExpandedDomainsFilterGlobal.json",
+      "test_event": {
+        "type": "",
+        "evidence": ""
+      },
+      "provenance": {
+        "line_number": 863,
+        "raw_entry": [
+          "2023-12-26 00:34:33.459996+00:00",
+          "Creation Time",
+          "WEBHIST",
+          "Chrome Cache",
+          "Original URL: https://www.bing.com/bloomfilterfiles/ExpandedDomainsFilterGlobal.json",
+          "chrome_cache",
+          "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index"
+        ]
+      },
+      "keys": {},
+      "references": ""
+    }
+  }
+}

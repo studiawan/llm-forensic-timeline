@@ -1,0 +1,1178 @@
+{
+    "1000": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:24.297000+00:00",
+        "date_time_max": "2023-12-26 00:45:24.297000+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "http://google.com/ [count: 1] Host: google.com visited from:  (URL not typed directly) Transition: TYPED",
+        "category": "Web Activity",
+        "plugin": "sqlite/firefox_history",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "http://google.com/ [count: 1] Host: google.com visited from:  (URL not typed directly) Transition: TYPED"
+            },
+            "provenance": {
+                "line_number": "1000",
+                "raw_entry": [
+                    "2023-12-26 00:45:24.297000+00:00",
+                    "Last Visited Time",
+                    "WEBHIST",
+                    "Firefox History",
+                    "http://google.com/ [count: 1] Host: google.com visited from:  (URL not typed directly) Transition: TYPED",
+                    "sqlite/firefox_history",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\places.sqlite"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1001": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:24.297000+00:00",
+        "date_time_max": "2023-12-26 00:45:24.297000+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "http://google.com/ [count: 1] Host: google.com visited from:  (URL not typed directly) Transition: TYPED",
+        "category": "Web Activity",
+        "plugin": "sqlite/firefox_history",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "http://google.com/ [count: 1] Host: google.com visited from:  (URL not typed directly) Transition: TYPED"
+            },
+            "provenance": {
+                "line_number": "1001",
+                "raw_entry": [
+                    "2023-12-26 00:45:24.297000+00:00",
+                    "Last Visited Time",
+                    "WEBHIST",
+                    "Firefox History",
+                    "http://google.com/ [count: 1] Host: google.com visited from:  (URL not typed directly) Transition: TYPED",
+                    "sqlite/firefox_history",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\places.sqlite-wal"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1052": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:24.494000+00:00",
+        "date_time_max": "2023-12-26 00:45:24.494000+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "http://www.google.com/ [count: 1] Host: www.google.com visited from: http://google.com/ (google.com) (URL not typed directly) Transition: REDIRECT_PERMANENT",
+        "category": "Web Activity",
+        "plugin": "sqlite/firefox_history",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "http://www.google.com/ [count: 1] Host: www.google.com visited from: http://google.com/ (google.com) (URL not typed directly) Transition: REDIRECT_PERMANENT"
+            },
+            "provenance": {
+                "line_number": "1052",
+                "raw_entry": [
+                    "2023-12-26 00:45:24.494000+00:00",
+                    "Last Visited Time",
+                    "WEBHIST",
+                    "Firefox History",
+                    "http://www.google.com/ [count: 1] Host: www.google.com visited from: http://google.com/ (google.com) (URL not typed directly) Transition: REDIRECT_PERMANENT",
+                    "sqlite/firefox_history",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\places.sqlite"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1053": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:24.494000+00:00",
+        "date_time_max": "2023-12-26 00:45:24.494000+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "http://www.google.com/ [count: 1] Host: www.google.com visited from: http://google.com/ (google.com) (URL not typed directly) Transition: REDIRECT_PERMANENT",
+        "category": "Web Activity",
+        "plugin": "sqlite/firefox_history",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "http://www.google.com/ [count: 1] Host: www.google.com visited from: http://google.com/ (google.com) (URL not typed directly) Transition: REDIRECT_PERMANENT"
+            },
+            "provenance": {
+                "line_number": "1053",
+                "raw_entry": [
+                    "2023-12-26 00:45:24.494000+00:00",
+                    "Last Visited Time",
+                    "WEBHIST",
+                    "Firefox History",
+                    "http://www.google.com/ [count: 1] Host: www.google.com visited from: http://google.com/ (google.com) (URL not typed directly) Transition: REDIRECT_PERMANENT",
+                    "sqlite/firefox_history",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\places.sqlite-wal"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1072": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:24.695000+00:00",
+        "date_time_max": "2023-12-26 00:45:24.695000+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "https://google.com/ (1P_JAR) Flags: [HTTP only]: False",
+        "category": "Web Activity",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "https://google.com/ (1P_JAR) Flags: [HTTP only]: False"
+            },
+            "provenance": {
+                "line_number": "1072",
+                "raw_entry": [
+                    "2023-12-26 00:45:24.695000+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "https://google.com/ (1P_JAR) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1073": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:24.695000+00:00",
+        "date_time_max": "2023-12-26 00:45:24.695000+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "https://google.com/ (AEC) Flags: [HTTP only]: True",
+        "category": "Web Activity",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "https://google.com/ (AEC) Flags: [HTTP only]: True"
+            },
+            "provenance": {
+                "line_number": "1073",
+                "raw_entry": [
+                    "2023-12-26 00:45:24.695000+00:00",
+                    "Last Access Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "https://google.com/ (AEC) Flags: [HTTP only]: True",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1074": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:24.695000+00:00",
+        "date_time_max": "2023-12-26 00:45:24.695000+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "https://google.com/ (1P_JAR) Flags: [HTTP only]: False",
+        "category": "Web Activity",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "https://google.com/ (1P_JAR) Flags: [HTTP only]: False"
+            },
+            "provenance": {
+                "line_number": "1074",
+                "raw_entry": [
+                    "2023-12-26 00:45:24.695000+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "https://google.com/ (1P_JAR) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1075": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:24.695000+00:00",
+        "date_time_max": "2023-12-26 00:45:24.695000+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "https://google.com/ (AEC) Flags: [HTTP only]: True",
+        "category": "Web Activity",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "https://google.com/ (AEC) Flags: [HTTP only]: True"
+            },
+            "provenance": {
+                "line_number": "1075",
+                "raw_entry": [
+                    "2023-12-26 00:45:24.695000+00:00",
+                    "Last Access Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "https://google.com/ (AEC) Flags: [HTTP only]: True",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1076": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:24.695001+00:00",
+        "date_time_max": "2023-12-26 00:45:24.695001+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "https://google.com/ (AEC) Flags: [HTTP only]: True",
+        "category": "Web Activity",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "https://google.com/ (AEC) Flags: [HTTP only]: True"
+            },
+            "provenance": {
+                "line_number": "1076",
+                "raw_entry": [
+                    "2023-12-26 00:45:24.695001+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "https://google.com/ (AEC) Flags: [HTTP only]: True",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1077": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:24.695001+00:00",
+        "date_time_max": "2023-12-26 00:45:24.695001+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "https://google.com/ (AEC) Flags: [HTTP only]: True",
+        "category": "Web Activity",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "https://google.com/ (AEC) Flags: [HTTP only]: True"
+            },
+            "provenance": {
+                "line_number": "1077",
+                "raw_entry": [
+                    "2023-12-26 00:45:24.695001+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "https://google.com/ (AEC) Flags: [HTTP only]: True",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1078": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:24.695002+00:00",
+        "date_time_max": "2023-12-26 00:45:24.695002+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "https://google.com/ (NID) Flags: [HTTP only]: True",
+        "category": "Web Activity",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "https://google.com/ (NID) Flags: [HTTP only]: True"
+            },
+            "provenance": {
+                "line_number": "1078",
+                "raw_entry": [
+                    "2023-12-26 00:45:24.695002+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "https://google.com/ (NID) Flags: [HTTP only]: True",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1079": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:24.695002+00:00",
+        "date_time_max": "2023-12-26 00:45:24.695002+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "https://google.com/ (NID) Flags: [HTTP only]: True",
+        "category": "Web Activity",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "https://google.com/ (NID) Flags: [HTTP only]: True"
+            },
+            "provenance": {
+                "line_number": "1079",
+                "raw_entry": [
+                    "2023-12-26 00:45:24.695002+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "https://google.com/ (NID) Flags: [HTTP only]: True",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1107": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:24.831000+00:00",
+        "date_time_max": "2023-12-26 00:45:24.831000+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "https://www.google.com/?gws_rd=ssl (Google) [count: 1] Host: www.google.com visited from: http://www.google.com/ (www.google.com) (URL not typed directly) Transition: REDIRECT_TEMPORARY",
+        "category": "Web Activity",
+        "plugin": "sqlite/firefox_history",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "https://www.google.com/?gws_rd=ssl (Google) [count: 1] Host: www.google.com visited from: http://www.google.com/ (www.google.com) (URL not typed directly) Transition: REDIRECT_TEMPORARY"
+            },
+            "provenance": {
+                "line_number": "1107",
+                "raw_entry": [
+                    "2023-12-26 00:45:24.831000+00:00",
+                    "Last Visited Time",
+                    "WEBHIST",
+                    "Firefox History",
+                    "https://www.google.com/?gws_rd=ssl (Google) [count: 1] Host: www.google.com visited from: http://www.google.com/ (www.google.com) (URL not typed directly) Transition: REDIRECT_TEMPORARY",
+                    "sqlite/firefox_history",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\places.sqlite"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1108": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:24.831000+00:00",
+        "date_time_max": "2023-12-26 00:45:24.831000+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "https://www.google.com/?gws_rd=ssl (Google) [count: 1] Host: www.google.com visited from: http://www.google.com/ (www.google.com) (URL not typed directly) Transition: REDIRECT_TEMPORARY",
+        "category": "Web Activity",
+        "plugin": "sqlite/firefox_history",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "https://www.google.com/?gws_rd=ssl (Google) [count: 1] Host: www.google.com visited from: http://www.google.com/ (www.google.com) (URL not typed directly) Transition: REDIRECT_TEMPORARY"
+            },
+            "provenance": {
+                "line_number": "1108",
+                "raw_entry": [
+                    "2023-12-26 00:45:24.831000+00:00",
+                    "Last Visited Time",
+                    "WEBHIST",
+                    "Firefox History",
+                    "https://www.google.com/?gws_rd=ssl (Google) [count: 1] Host: www.google.com visited from: http://www.google.com/ (www.google.com) (URL not typed directly) Transition: REDIRECT_TEMPORARY",
+                    "sqlite/firefox_history",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\places.sqlite-wal"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1647": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:35.206590+00:00",
+        "date_time_max": "2023-12-26 00:45:35.206590+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "https+++www.google.com File reference: 245138-1 Parent file reference: 244417-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+        "category": "Web Activity",
+        "plugin": "usnjrnl",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "https+++www.google.com File reference: 245138-1 Parent file reference: 244417-3 Update source:  Update reason: USN_REASON_FILE_CREATE"
+            },
+            "provenance": {
+                "line_number": "1647",
+                "raw_entry": [
+                    "2023-12-26 00:45:35.206590+00:00",
+                    "Metadata Modification Time",
+                    "FILE",
+                    "NTFS USN change",
+                    "https+++www.google.com File reference: 245138-1 Parent file reference: 244417-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                    "usnjrnl",
+                    "NTFS:\\$Extend\\$UsnJrnl:$J"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1648": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:35.206590+00:00",
+        "date_time_max": "2023-12-26 00:45:35.206590+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "https+++www.google.com File reference: 245138-1 Parent file reference: 244417-3 Update source:  Update reason: USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+        "category": "Web Activity",
+        "plugin": "usnjrnl",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "https+++www.google.com File reference: 245138-1 Parent file reference: 244417-3 Update source:  Update reason: USN_REASON_FILE_CREATE  USN_REASON_CLOSE"
+            },
+            "provenance": {
+                "line_number": "1648",
+                "raw_entry": [
+                    "2023-12-26 00:45:35.206590+00:00",
+                    "Metadata Modification Time",
+                    "FILE",
+                    "NTFS USN change",
+                    "https+++www.google.com File reference: 245138-1 Parent file reference: 244417-3 Update source:  Update reason: USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                    "usnjrnl",
+                    "NTFS:\\$Extend\\$UsnJrnl:$J"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1649": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:35.206590+00:00",
+        "date_time_max": "2023-12-26 00:45:35.206590+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com Type: directory",
+        "category": "Web Activity",
+        "plugin": "filestat",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com Type: directory"
+            },
+            "provenance": {
+                "line_number": "1649",
+                "raw_entry": [
+                    "2023-12-26 00:45:35.206590+00:00",
+                    "Creation Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com Type: directory",
+                    "filestat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1650": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:35.206590+00:00",
+        "date_time_max": "2023-12-26 00:45:35.206590+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com\\.metadata-v2 Type: file",
+        "category": "Web Activity",
+        "plugin": "filestat",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com\\.metadata-v2 Type: file"
+            },
+            "provenance": {
+                "line_number": "1650",
+                "raw_entry": [
+                    "2023-12-26 00:45:35.206590+00:00",
+                    "Creation Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com\\.metadata-v2 Type: file",
+                    "filestat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com\\.metadata-v2"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1660": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:35.261496+00:00",
+        "date_time_max": "2023-12-26 00:45:35.261496+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com Type: directory",
+        "category": "Web Activity",
+        "plugin": "filestat",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com Type: directory"
+            },
+            "provenance": {
+                "line_number": "1660",
+                "raw_entry": [
+                    "2023-12-26 00:45:35.261496+00:00",
+                    "Content Modification Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com Type: directory",
+                    "filestat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1661": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:35.261496+00:00",
+        "date_time_max": "2023-12-26 00:45:35.261496+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com Type: directory",
+        "category": "Web Activity",
+        "plugin": "filestat",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com Type: directory"
+            },
+            "provenance": {
+                "line_number": "1661",
+                "raw_entry": [
+                    "2023-12-26 00:45:35.261496+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com Type: directory",
+                    "filestat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1662": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:35.261496+00:00",
+        "date_time_max": "2023-12-26 00:45:35.261496+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com Type: directory",
+        "category": "Web Activity",
+        "plugin": "filestat",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com Type: directory"
+            },
+            "provenance": {
+                "line_number": "1662",
+                "raw_entry": [
+                    "2023-12-26 00:45:35.261496+00:00",
+                    "Metadata Modification Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com Type: directory",
+                    "filestat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1663": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:35.261496+00:00",
+        "date_time_max": "2023-12-26 00:45:35.261496+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com\\ls Type: directory",
+        "category": "Web Activity",
+        "plugin": "filestat",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com\\ls Type: directory"
+            },
+            "provenance": {
+                "line_number": "1663",
+                "raw_entry": [
+                    "2023-12-26 00:45:35.261496+00:00",
+                    "Creation Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com\\ls Type: directory",
+                    "filestat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com\\ls"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1664": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:35.261496+00:00",
+        "date_time_max": "2023-12-26 00:45:35.261496+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com\\ls\\data.sqlite Type: file",
+        "category": "Web Activity",
+        "plugin": "filestat",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com\\ls\\data.sqlite Type: file"
+            },
+            "provenance": {
+                "line_number": "1664",
+                "raw_entry": [
+                    "2023-12-26 00:45:35.261496+00:00",
+                    "Creation Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com\\ls\\data.sqlite Type: file",
+                    "filestat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com\\ls\\data.sqlite"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1700": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:35.465331+00:00",
+        "date_time_max": "2023-12-26 00:45:35.465331+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com\\ls\\usage Type: file",
+        "category": "Web Activity",
+        "plugin": "filestat",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com\\ls\\usage Type: file"
+            },
+            "provenance": {
+                "line_number": "1700",
+                "raw_entry": [
+                    "2023-12-26 00:45:35.465331+00:00",
+                    "Creation Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com\\ls\\usage Type: file",
+                    "filestat",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\storage\\default\\https+++www.google.com\\ls\\usage"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1872": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:39.766000+00:00",
+        "date_time_max": "2023-12-26 00:45:39.766000+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "http://google.com/ (OGPC) Flags: [HTTP only]: False",
+        "category": "Web Activity",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "http://google.com/ (OGPC) Flags: [HTTP only]: False"
+            },
+            "provenance": {
+                "line_number": "1872",
+                "raw_entry": [
+                    "2023-12-26 00:45:39.766000+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://google.com/ (OGPC) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1873": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:39.766000+00:00",
+        "date_time_max": "2023-12-26 00:45:39.766000+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "http://google.com/ (OGPC) Flags: [HTTP only]: False",
+        "category": "Web Activity",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "http://google.com/ (OGPC) Flags: [HTTP only]: False"
+            },
+            "provenance": {
+                "line_number": "1873",
+                "raw_entry": [
+                    "2023-12-26 00:45:39.766000+00:00",
+                    "Last Access Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://google.com/ (OGPC) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1874": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:39.766000+00:00",
+        "date_time_max": "2023-12-26 00:45:39.766000+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "http://google.com/ (OGPC) Flags: [HTTP only]: False",
+        "category": "Web Activity",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "http://google.com/ (OGPC) Flags: [HTTP only]: False"
+            },
+            "provenance": {
+                "line_number": "1874",
+                "raw_entry": [
+                    "2023-12-26 00:45:39.766000+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://google.com/ (OGPC) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "1875": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:45:39.766000+00:00",
+        "date_time_max": "2023-12-26 00:45:39.766000+00:00",
+        "evidence_source": "",
+        "type": "",
+        "description": "http://google.com/ (OGPC) Flags: [HTTP only]: False",
+        "category": "Web Activity",
+        "plugin": "sqlite/firefox_10_cookies",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "User opened google.com",
+            "test_event": {
+                "type": "",
+                "evidence": "http://google.com/ (OGPC) Flags: [HTTP only]: False"
+            },
+            "provenance": {
+                "line_number": "1875",
+                "raw_entry": [
+                    "2023-12-26 00:45:39.766000+00:00",
+                    "Last Access Time",
+                    "WEBHIST",
+                    "Firefox Cache",
+                    "http://google.com/ (OGPC) Flags: [HTTP only]: False",
+                    "sqlite/firefox_10_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cookies.sqlite-wal"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    }
+}

@@ -1,0 +1,2969 @@
+{
+    "event_1000": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:45.708978+00:00",
+        "date_time_max": "2023-12-26 00:36:45.708978+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/en-US/firefox/new/",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1000",
+                "raw_entry": [
+                    "2023-12-26 00:36:45.708978+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/en-US/firefox/new/",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1013": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.428764+00:00",
+        "date_time_max": "2023-12-26 00:36:46.428764+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/js/site.9537923fdd7f.js",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1013",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.428764+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/js/site.9537923fdd7f.js",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1014": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.430239+00:00",
+        "date_time_max": "2023-12-26 00:36:46.430239+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/css/protocol-firefox.03b44773f9ba.css",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1014",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.430239+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/css/protocol-firefox.03b44773f9ba.css",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1015": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.430367+00:00",
+        "date_time_max": "2023-12-26 00:36:46.430367+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/css/protocol-card.d77db2f7c1c0.css",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1015",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.430367+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/css/protocol-card.d77db2f7c1c0.css",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1016": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.430446+00:00",
+        "date_time_max": "2023-12-26 00:36:46.430446+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/css/protocol-emphasis-box.4ddd0fb346b4.css",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1016",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.430446+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/css/protocol-emphasis-box.4ddd0fb346b4.css",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1017": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.430508+00:00",
+        "date_time_max": "2023-12-26 00:36:46.430508+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/css/firefox_desktop_download.21f80248506d.css",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1017",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.430508+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/css/firefox_desktop_download.21f80248506d.css",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1018": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.468782+00:00",
+        "date_time_max": "2023-12-26 00:36:46.468782+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/js/gtm-snippet.a788d552f536.js",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1018",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.468782+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/js/gtm-snippet.a788d552f536.js",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1019": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.471808+00:00",
+        "date_time_max": "2023-12-26 00:36:46.471808+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/js/sentry.bef0cad3910b.js",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1019",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.471808+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/js/sentry.bef0cad3910b.js",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1020": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.472675+00:00",
+        "date_time_max": "2023-12-26 00:36:46.472675+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/js/lib.f7cc5ac1f5fe.js",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1020",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.472675+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/js/lib.f7cc5ac1f5fe.js",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1023": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.499242+00:00",
+        "date_time_max": "2023-12-26 00:36:46.499242+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "sqlite/chrome_27_history",
+        "description": "https://www.mozilla.org/en-US/firefox/new/ (Get Firefox for desktop \u2014 Mozilla (US)) [count: 0] Visit from: https://www.bing.com/search?form=&q=mozilla+firefox+download&form=QBLH&sp=-1&lq=0&pq=mozilla+firefox+download&sc=10-24&qs=n&sk=&cvid=4310A5E6B26643B68C7A27F33D766947&ghsh=0&ghacc=0&ghpl= (mozilla firefox download - Search) Visit count: 1 Type: [LINK - User clicked a link] (URL not typed directly)",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1023",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.499242+00:00",
+                    "Last Visited Time",
+                    "WEBHIST",
+                    "Chrome History",
+                    "https://www.mozilla.org/en-US/firefox/new/ (Get Firefox for desktop \u2014 Mozilla (US)) [count: 0] Visit from: https://www.bing.com/search?form=&q=mozilla+firefox+download&form=QBLH&sp=-1&lq=0&pq=mozilla+firefox+download&sc=10-24&qs=n&sk=&cvid=4310A5E6B26643B68C7A27F33D766947&ghsh=0&ghacc=0&ghpl= (mozilla firefox download - Search) Visit count: 1 Type: [LINK - User clicked a link] (URL not typed directly)",
+                    "sqlite/chrome_27_history",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1051": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.842824+00:00",
+        "date_time_max": "2023-12-26 00:36:46.842824+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/js/ui.cc2c33643e11.js",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1051",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.842824+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/js/ui.cc2c33643e11.js",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1052": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.843335+00:00",
+        "date_time_max": "2023-12-26 00:36:46.843335+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/js/fxa.d28e0add80be.js",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1052",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.843335+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/js/fxa.d28e0add80be.js",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1053": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.847721+00:00",
+        "date_time_max": "2023-12-26 00:36:46.847721+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/js/data.6993caf19b0c.js",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1053",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.847721+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/js/data.6993caf19b0c.js",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1054": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.847830+00:00",
+        "date_time_max": "2023-12-26 00:36:46.847830+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/js/stub-attribution.bd58bded0c23.js",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1054",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.847830+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/js/stub-attribution.bd58bded0c23.js",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1055": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.848028+00:00",
+        "date_time_max": "2023-12-26 00:36:46.848028+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/js/firefox_desktop_download.bb43a8702653.js",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1055",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.848028+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/js/firefox_desktop_download.bb43a8702653.js",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1056": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.848462+00:00",
+        "date_time_max": "2023-12-26 00:36:46.848462+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/js/firefox_new_desktop_join_modal.4eac3318aa72.js",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1056",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.848462+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/js/firefox_new_desktop_join_modal.4eac3318aa72.js",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1057": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.848561+00:00",
+        "date_time_max": "2023-12-26 00:36:46.848561+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/protocol/img/logos/mozilla/logo-word-hor.e20791bb4dd4.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1057",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.848561+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/protocol/img/logos/mozilla/logo-word-hor.e20791bb4dd4.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1058": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.848628+00:00",
+        "date_time_max": "2023-12-26 00:36:46.848628+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/protocol/img/logos/firefox/browser/logo.eb1324e44442.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1058",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.848628+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/protocol/img/logos/firefox/browser/logo.eb1324e44442.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1059": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.848817+00:00",
+        "date_time_max": "2023-12-26 00:36:46.848817+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/l10n/en-US/firefox/android/btn-google-play.77bdbc935c58.png",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1059",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.848817+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/l10n/en-US/firefox/android/btn-google-play.77bdbc935c58.png",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1060": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:46.848893+00:00",
+        "date_time_max": "2023-12-26 00:36:46.848893+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/l10n/en-US/firefox/ios/btn-app-store.1cfd5dba4a92.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1060",
+                "raw_entry": [
+                    "2023-12-26 00:36:46.848893+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/l10n/en-US/firefox/ios/btn-app-store.1cfd5dba4a92.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1062": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:47.692200+00:00",
+        "date_time_max": "2023-12-26 00:36:47.692200+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/protocol/fonts/Metropolis-Bold.6a80125e795a.woff2",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1062",
+                "raw_entry": [
+                    "2023-12-26 00:36:47.692200+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/protocol/fonts/Metropolis-Bold.6a80125e795a.woff2",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1063": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:47.692900+00:00",
+        "date_time_max": "2023-12-26 00:36:47.692900+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/protocol/fonts/Inter-Bold.0564381b22b2.woff2",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1063",
+                "raw_entry": [
+                    "2023-12-26 00:36:47.692900+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/protocol/fonts/Inter-Bold.0564381b22b2.woff2",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1064": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:47.222591+00:00",
+        "date_time_max": "2023-12-26 00:36:47.222591+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/protocol/img/logos/firefox/browser/logo-word-hor.7ff44b5b4194.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1064",
+                "raw_entry": [
+                    "2023-12-26 00:36:47.222591+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/protocol/img/logos/firefox/browser/logo-word-hor.7ff44b5b4194.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1065": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:47.693570+00:00",
+        "date_time_max": "2023-12-26 00:36:47.693570+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/protocol/fonts/Inter-Regular.d55e957612a3.woff2",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1065",
+                "raw_entry": [
+                    "2023-12-26 00:36:47.693570+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/protocol/fonts/Inter-Regular.d55e957612a3.woff2",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1066": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:47.291652+00:00",
+        "date_time_max": "2023-12-26 00:36:47.291652+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/hero-mr1.c078ff206641.png",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1066",
+                "raw_entry": [
+                    "2023-12-26 00:36:47.291652+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/hero-mr1.c078ff206641.png",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1067": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:47.301925+00:00",
+        "date_time_max": "2023-12-26 00:36:47.301925+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/release-noodles.9d2052dac440.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1067",
+                "raw_entry": [
+                    "2023-12-26 00:36:47.301925+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/release-noodles.9d2052dac440.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1068": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:47.318063+00:00",
+        "date_time_max": "2023-12-26 00:36:47.318063+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/protocol/img/zaps/zap-08.fc201d70f76b.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1068",
+                "raw_entry": [
+                    "2023-12-26 00:36:47.318063+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/protocol/img/zaps/zap-08.fc201d70f76b.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1069": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:47.370509+00:00",
+        "date_time_max": "2023-12-26 00:36:47.370509+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/protocol/img/zaps/zap-11.b89f1adfc49b.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1069",
+                "raw_entry": [
+                    "2023-12-26 00:36:47.370509+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/protocol/img/zaps/zap-11.b89f1adfc49b.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1070": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:47.373828+00:00",
+        "date_time_max": "2023-12-26 00:36:47.373828+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/comparison-noodles-mr1.c18c975efae6.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1070",
+                "raw_entry": [
+                    "2023-12-26 00:36:47.373828+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/comparison-noodles-mr1.c18c975efae6.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1086": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:48.378371+00:00",
+        "date_time_max": "2023-12-26 00:36:48.378371+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/feature-fxview.5cbce5a8ee41.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1086",
+                "raw_entry": [
+                    "2023-12-26 00:36:48.378371+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/feature-fxview.5cbce5a8ee41.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1087": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:48.382074+00:00",
+        "date_time_max": "2023-12-26 00:36:48.382074+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/feature-pdf-edit.1caefd8b6df8.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1087",
+                "raw_entry": [
+                    "2023-12-26 00:36:48.382074+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/feature-pdf-edit.1caefd8b6df8.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1088": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:48.382801+00:00",
+        "date_time_max": "2023-12-26 00:36:48.382801+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/feature-tracking-protection-shield.5966cde25a83.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1088",
+                "raw_entry": [
+                    "2023-12-26 00:36:48.382801+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/feature-tracking-protection-shield.5966cde25a83.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1089": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:48.399930+00:00",
+        "date_time_max": "2023-12-26 00:36:48.399930+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/logos/chrome/logo-chrome.36729db6cd71.png",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1089",
+                "raw_entry": [
+                    "2023-12-26 00:36:48.399930+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/logos/chrome/logo-chrome.36729db6cd71.png",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1090": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:48.402473+00:00",
+        "date_time_max": "2023-12-26 00:36:48.402473+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/icon-check.a288e927664c.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1090",
+                "raw_entry": [
+                    "2023-12-26 00:36:48.402473+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/icon-check.a288e927664c.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1092": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:48.512285+00:00",
+        "date_time_max": "2023-12-26 00:36:48.512285+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/icon-dash.17b7c28a843b.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1092",
+                "raw_entry": [
+                    "2023-12-26 00:36:48.512285+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/icon-dash.17b7c28a843b.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1098": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:48.742471+00:00",
+        "date_time_max": "2023-12-26 00:36:48.742471+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/protocol/img/zaps/zap-14.59889e9bbc67.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1098",
+                "raw_entry": [
+                    "2023-12-26 00:36:48.742471+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/protocol/img/zaps/zap-14.59889e9bbc67.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1099": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:48.743358+00:00",
+        "date_time_max": "2023-12-26 00:36:48.743358+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/protocol/img/zaps/zap-16.fe39cc0d310d.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1099",
+                "raw_entry": [
+                    "2023-12-26 00:36:48.743358+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/protocol/img/zaps/zap-16.fe39cc0d310d.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1100": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:48.743792+00:00",
+        "date_time_max": "2023-12-26 00:36:48.743792+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/protocol/img/zaps/zap-09.bc0c0b72fdaf.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1100",
+                "raw_entry": [
+                    "2023-12-26 00:36:48.743792+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/protocol/img/zaps/zap-09.bc0c0b72fdaf.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1101": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:48.744985+00:00",
+        "date_time_max": "2023-12-26 00:36:48.744985+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/protocol/img/zaps/zap-10.3ec60d019421.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1101",
+                "raw_entry": [
+                    "2023-12-26 00:36:48.744985+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/protocol/img/zaps/zap-10.3ec60d019421.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1201": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:50.118972+00:00",
+        "date_time_max": "2023-12-26 00:36:50.118972+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/protocol/img/icons/social/twitter/black.3c208dec394a.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1201",
+                "raw_entry": [
+                    "2023-12-26 00:36:50.118972+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/protocol/img/icons/social/twitter/black.3c208dec394a.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1209": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:50.329372+00:00",
+        "date_time_max": "2023-12-26 00:36:50.329372+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/logos/social/mastodon-black.eda6d9fda842.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1209",
+                "raw_entry": [
+                    "2023-12-26 00:36:50.329372+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/logos/social/mastodon-black.eda6d9fda842.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1210": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:50.329484+00:00",
+        "date_time_max": "2023-12-26 00:36:50.329484+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/protocol/img/icons/social/instagram/black.3145aa92e4bd.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1210",
+                "raw_entry": [
+                    "2023-12-26 00:36:50.329484+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/protocol/img/icons/social/instagram/black.3145aa92e4bd.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1213": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:50.639108+00:00",
+        "date_time_max": "2023-12-26 00:36:50.639108+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/logos/social/linkedin-black.5cb4b3466aad.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1213",
+                "raw_entry": [
+                    "2023-12-26 00:36:50.639108+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/logos/social/linkedin-black.5cb4b3466aad.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1214": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:50.658490+00:00",
+        "date_time_max": "2023-12-26 00:36:50.658490+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/logos/social/tiktok-black.37a70992a8d0.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1214",
+                "raw_entry": [
+                    "2023-12-26 00:36:50.658490+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/logos/social/tiktok-black.37a70992a8d0.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1215": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:50.658592+00:00",
+        "date_time_max": "2023-12-26 00:36:50.658592+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/logos/social/spotify-black.d525a374e3f5.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1215",
+                "raw_entry": [
+                    "2023-12-26 00:36:50.658592+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/logos/social/spotify-black.d525a374e3f5.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1216": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:50.658768+00:00",
+        "date_time_max": "2023-12-26 00:36:50.658768+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/protocol/img/icons/social/youtube/black.4676190b1a83.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1216",
+                "raw_entry": [
+                    "2023-12-26 00:36:50.658768+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/protocol/img/icons/social/youtube/black.4676190b1a83.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1285": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:53.871752+00:00",
+        "date_time_max": "2023-12-26 00:36:53.871752+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/logos/edge/logo-edge.016a47a7fab3.png",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1285",
+                "raw_entry": [
+                    "2023-12-26 00:36:53.871752+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/logos/edge/logo-edge.016a47a7fab3.png",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1366": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:55.748995+00:00",
+        "date_time_max": "2023-12-26 00:36:55.748995+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "sqlite/chrome_66_cookies",
+        "description": "http://mozilla.org/ (_gid) Flags: [HTTP only] = False [Persistent] = True",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1366",
+                "raw_entry": [
+                    "2023-12-26 00:36:55.748995+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cookies",
+                    "http://mozilla.org/ (_gid) Flags: [HTTP only] = False [Persistent] = True",
+                    "sqlite/chrome_66_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1367": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:55.788884+00:00",
+        "date_time_max": "2023-12-26 00:36:55.788884+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/en-US/firefox/stub_attribution_code/?referrer=https%3A%2F%2Fwww.bing.com%2F&ua=edge&clie",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1367",
+                "raw_entry": [
+                    "2023-12-26 00:36:55.788884+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/en-US/firefox/stub_attribution_code/?referrer=https%3A%2F%2Fwww.bing.com%2F&ua=edge&clie",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1379": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:56.175934+00:00",
+        "date_time_max": "2023-12-26 00:36:56.175934+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/one.a00c0790c101.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1379",
+                "raw_entry": [
+                    "2023-12-26 00:36:56.175934+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/one.a00c0790c101.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1380": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:56.176548+00:00",
+        "date_time_max": "2023-12-26 00:36:56.176548+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/two.bfc347fab404.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1380",
+                "raw_entry": [
+                    "2023-12-26 00:36:56.176548+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/two.bfc347fab404.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1381": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:56.178162+00:00",
+        "date_time_max": "2023-12-26 00:36:56.178162+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/oval-one.e4113dd8c0e7.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1381",
+                "raw_entry": [
+                    "2023-12-26 00:36:56.178162+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/oval-one.e4113dd8c0e7.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1382": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:56.188596+00:00",
+        "date_time_max": "2023-12-26 00:36:56.188596+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/oval-two.b7a43f0b20fa.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1382",
+                "raw_entry": [
+                    "2023-12-26 00:36:56.188596+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/oval-two.b7a43f0b20fa.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1383": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:56.188733+00:00",
+        "date_time_max": "2023-12-26 00:36:56.188733+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/rect-one.63fc8d035cbb.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1383",
+                "raw_entry": [
+                    "2023-12-26 00:36:56.188733+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/rect-one.63fc8d035cbb.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1384": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:56.188803+00:00",
+        "date_time_max": "2023-12-26 00:36:56.188803+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/rect-two.87563558f61e.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1384",
+                "raw_entry": [
+                    "2023-12-26 00:36:56.188803+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/firefox/new/desktop/features/rect-two.87563558f61e.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1385": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:56.196853+00:00",
+        "date_time_max": "2023-12-26 00:36:56.196853+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/favicons/firefox/browser/favicon.f093404c0135.ico",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1385",
+                "raw_entry": [
+                    "2023-12-26 00:36:56.196853+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/favicons/firefox/browser/favicon.f093404c0135.ico",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1401": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:56.436387+00:00",
+        "date_time_max": "2023-12-26 00:36:56.436387+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "sqlite/chrome_66_cookies",
+        "description": "http://www.mozilla.org/ (moz-stub-attribution-code) Flags: [HTTP only] = False [Persistent] = True",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1401",
+                "raw_entry": [
+                    "2023-12-26 00:36:56.436387+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cookies",
+                    "http://www.mozilla.org/ (moz-stub-attribution-code) Flags: [HTTP only] = False [Persistent] = True",
+                    "sqlite/chrome_66_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1402": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:36:56.441802+00:00",
+        "date_time_max": "2023-12-26 00:36:56.441802+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "sqlite/chrome_66_cookies",
+        "description": "http://www.mozilla.org/ (moz-stub-attribution-sig) Flags: [HTTP only] = False [Persistent] = True",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1402",
+                "raw_entry": [
+                    "2023-12-26 00:36:56.441802+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cookies",
+                    "http://www.mozilla.org/ (moz-stub-attribution-sig) Flags: [HTTP only] = False [Persistent] = True",
+                    "sqlite/chrome_66_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1509": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:37:00.106850+00:00",
+        "date_time_max": "2023-12-26 00:37:00.106850+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/en-US/firefox/download/thanks/",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1509",
+                "raw_entry": [
+                    "2023-12-26 00:37:00.106850+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/en-US/firefox/download/thanks/",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1514": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:37:00.841137+00:00",
+        "date_time_max": "2023-12-26 00:37:00.841137+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "sqlite/chrome_27_history",
+        "description": "https://www.mozilla.org/en-US/firefox/download/thanks/ (Get Firefox for desktop \u2014 Mozilla (US)) [count: 0] Visit from: https://www.mozilla.org/en-US/firefox/new/ (Get Firefox for desktop \u2014 Mozilla (US)) Visit count: 1 Type: [LINK - User clicked a link] (URL not typed directly)",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1514",
+                "raw_entry": [
+                    "2023-12-26 00:37:00.841137+00:00",
+                    "Last Visited Time",
+                    "WEBHIST",
+                    "Chrome History",
+                    "https://www.mozilla.org/en-US/firefox/download/thanks/ (Get Firefox for desktop \u2014 Mozilla (US)) [count: 0] Visit from: https://www.mozilla.org/en-US/firefox/new/ (Get Firefox for desktop \u2014 Mozilla (US)) Visit count: 1 Type: [LINK - User clicked a link] (URL not typed directly)",
+                    "sqlite/chrome_27_history",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1517": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:37:00.933272+00:00",
+        "date_time_max": "2023-12-26 00:37:00.933272+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/css/protocol-call-out.8aa9401fb138.css",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1517",
+                "raw_entry": [
+                    "2023-12-26 00:37:00.933272+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/css/protocol-call-out.8aa9401fb138.css",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1518": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:37:01.421620+00:00",
+        "date_time_max": "2023-12-26 00:37:01.421620+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/css/firefox_desktop_download_thanks.296aca0a8dad.css",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1518",
+                "raw_entry": [
+                    "2023-12-26 00:37:01.421620+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/css/firefox_desktop_download_thanks.296aca0a8dad.css",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1523": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:37:01.124719+00:00",
+        "date_time_max": "2023-12-26 00:37:01.124719+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/js/firefox_new_thanks.d8e63bc283f0.js",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1523",
+                "raw_entry": [
+                    "2023-12-26 00:37:01.124719+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/js/firefox_new_thanks.d8e63bc283f0.js",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1546": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:37:01.601342+00:00",
+        "date_time_max": "2023-12-26 00:37:01.601342+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://www.mozilla.org/media/img/logos/windows/logo-windows-black.85f4165e8267.svg",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1546",
+                "raw_entry": [
+                    "2023-12-26 00:37:01.601342+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.mozilla.org/media/img/logos/windows/logo-windows-black.85f4165e8267.svg",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1589": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:37:03.659550+00:00",
+        "date_time_max": "2023-12-26 00:37:03.659550+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "sqlite/chrome_66_cookies",
+        "description": "http://mozilla.org/ (_ga) Flags: [HTTP only] = False [Persistent] = True",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1589",
+                "raw_entry": [
+                    "2023-12-26 00:37:03.659550+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cookies",
+                    "http://mozilla.org/ (_ga) Flags: [HTTP only] = False [Persistent] = True",
+                    "sqlite/chrome_66_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1652": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:37:03.746367+00:00",
+        "date_time_max": "2023-12-26 00:37:03.746367+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "sqlite/chrome_66_cookies",
+        "description": "http://mozilla.org/ (_ga) Flags: [HTTP only] = False [Persistent] = True",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1652",
+                "raw_entry": [
+                    "2023-12-26 00:37:03.746367+00:00",
+                    "Last Access Time",
+                    "WEBHIST",
+                    "Chrome Cookies",
+                    "http://mozilla.org/ (_ga) Flags: [HTTP only] = False [Persistent] = True",
+                    "sqlite/chrome_66_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1653": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:37:03.764430+00:00",
+        "date_time_max": "2023-12-26 00:37:03.764430+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "sqlite/chrome_66_cookies",
+        "description": "http://mozilla.org/ (_gid) Flags: [HTTP only] = False [Persistent] = True",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1653",
+                "raw_entry": [
+                    "2023-12-26 00:37:03.764430+00:00",
+                    "Last Access Time",
+                    "WEBHIST",
+                    "Chrome Cookies",
+                    "http://mozilla.org/ (_gid) Flags: [HTTP only] = False [Persistent] = True",
+                    "sqlite/chrome_66_cookies",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Network\\Cookies",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1774": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:37:04.976727+00:00",
+        "date_time_max": "2023-12-26 00:37:04.976727+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "chrome_cache",
+        "description": "Original URL: https://download.mozilla.org/?product=firefox-stub&os=win&lang=en-US&attribution_code=c291cmNlPXd3dy5iaW5nLmNvbS",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1774",
+                "raw_entry": [
+                    "2023-12-26 00:37:04.976727+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://download.mozilla.org/?product=firefox-stub&os=win&lang=en-US&attribution_code=c291cmNlPXd3dy5iaW5nLmNvbS",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event_1853": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:37:07.505660+00:00",
+        "date_time_max": "2023-12-26 00:37:07.505660+00:00",
+        "evidence_source": "WEBHIST",
+        "type": "sqlite/chrome_27_history",
+        "description": "https://download.mozilla.org/?product=firefox-stub&os=win&lang=en-US&attribution_code=c291cmNlPXd3dy5iaW5nLmNvbSZtZWRpdW09cmVmZXJyYWwmY2FtcGFpZ249KG5vdCBzZXQpJmNvbnRlbnQ9KG5vdCBzZXQpJmV4cGVyaW1lbnQ9KG5vdCBzZXQpJnZhcmlhdGlvbj0obm90IHNldCkmdWE9ZWRnZSZjbGllbnRfaWQ9NDU5NjUxODgxLjE3MDM1NTEwMTUmc2Vzc2lvbl9pZD0xMzM3MTk2NDI1JmRsc291cmNlPW1vem9yZw..&attribution_sig=be00c2e70b20b58ffd96452017476a48234b85f552e64d8a4747f88ddd83fbdd (C:\\Users\\User\\Downloads\\Firefox Installer.exe). State: Complete. Received 349976 of 349976 bytes. Interrupt Reason: No Interrupt - Success. Danger Type: Content May Be Malicious - (eg: extension is exe but Safe Browsing has not finished checking the content).",
+        "category": "",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1853",
+                "raw_entry": [
+                    "2023-12-26 00:37:07.505660+00:00",
+                    "Start Time",
+                    "WEBHIST",
+                    "Chrome History",
+                    "https://download.mozilla.org/?product=firefox-stub&os=win&lang=en-US&attribution_code=c291cmNlPXd3dy5iaW5nLmNvbSZtZWRpdW09cmVmZXJyYWwmY2FtcGFpZ249KG5vdCBzZXQpJmNvbnRlbnQ9KG5vdCBzZXQpJmV4cGVyaW1lbnQ9KG5vdCBzZXQpJnZhcmlhdGlvbj0obm90IHNldCkmdWE9ZWRnZSZjbGllbnRfaWQ9NDU5NjUxODgxLjE3MDM1NTEwMTUmc2Vzc2lvbl9pZD0xMzM3MTk2NDI1JmRsc291cmNlPW1vem9yZw..&attribution_sig=be00c2e70b20b58ffd96452017476a48234b85f552e64d8a4747f88ddd83fbdd (C:\\Users\\User\\Downloads\\Firefox Installer.exe). State: Complete. Received 349976 of 349976 bytes. Interrupt Reason: No Interrupt - Success. Danger Type: Content May Be Malicious - (eg: extension is exe but Safe Browsing has not finished checking the content).",
+                    "sqlite/chrome_27_history",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    }
+}

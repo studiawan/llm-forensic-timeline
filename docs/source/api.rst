@@ -7,6 +7,12 @@ llm_forensic_timeline.metrics
 .. automodule:: llm_forensic_timeline.metrics
    :members:
 
+llm_forensic_timeline.rouge
+---------------------------
+
+.. automodule:: llm_forensic_timeline.rouge
+   :members:
+
 llm_forensic_timeline.evaluation
 --------------------------------
 

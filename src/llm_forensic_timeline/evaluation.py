@@ -91,6 +91,9 @@ def load_json_pair(
     Each entry is serialised back to JSON so that the metrics compare the
     structure and the values, not just the free text.
 
+    A ground truth object is compared as a whole. When the LLM answered with a
+    list of events instead, the whole list is compared with it.
+
     :param groundtruth_path: Path to the ground truth file.
     :param llm_path: Path to the LLM answer.
     :return: The aligned predictions and references, or ``None`` when the
@@ -100,6 +103,15 @@ def load_json_pair(
     llm_data = read_json_file(llm_path)
     if groundtruth_data is None or llm_data is None:
         return None
+
+    if (
+        isinstance(groundtruth_data, dict)
+        and isinstance(llm_data, list)
+        and len(llm_data) > 1
+    ):
+        # The object holds every event and counts as one entry, so the list
+        # must too. Otherwise only its first event would be scored.
+        llm_data = [llm_data]
 
     references = as_entry_list(groundtruth_data)
     predictions = as_entry_list(llm_data)

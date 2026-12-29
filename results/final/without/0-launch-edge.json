@@ -1,0 +1,310 @@
+[
+    {
+        "1553": {
+            "id": "",
+            "date_time_min": "2023-12-26 00:35:01.722795+00:00",
+            "date_time_max": "2023-12-26 00:35:01.722795+00:00",
+            "evidence_source": "REG",
+            "type": "winreg/winreg_default",
+            "description": "[HKEY_CURRENT_USER\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\CurrentVersion\\AppModel\\SystemAppData\\Microsoft.MicrosoftEdge.Stable_8wekyb3d8bbwe\\HAM\\AUI\\App\\V1] (empty)",
+            "category": "Execution",
+            "plugin": "winreg/winreg_default",
+            "files": "",
+            "keys": {
+                "Windows Event ID": "",
+                "Windows Event ID (hex)": "",
+                "Executable name": ""
+            },
+            "supporting": {
+                "before": [],
+                "after": []
+            },
+            "trigger": {
+                "id": "",
+                "description": "",
+                "test_event": {
+                    "type": "",
+                    "evidence": ""
+                },
+                "provenance": {
+                    "line_number": "1553",
+                    "raw_entry": [
+                        "2023-12-26 00:35:01.722795+00:00",
+                        "Content Modification Time",
+                        "REG",
+                        "Registry Key",
+                        "[HKEY_CURRENT_USER\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\CurrentVersion\\AppModel\\SystemAppData\\Microsoft.MicrosoftEdge.Stable_8wekyb3d8bbwe\\HAM\\AUI\\App\\V1] (empty)",
+                        "winreg/winreg_default",
+                        "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Windows\\UsrClass.dat"
+                    ]
+                },
+                "keys": {},
+                "references": ""
+            }
+        }
+    },
+    {
+        "1554": {
+            "id": "",
+            "date_time_min": "2023-12-26 00:35:01.722795+00:00",
+            "date_time_max": "2023-12-26 00:35:01.722795+00:00",
+            "evidence_source": "REG",
+            "type": "winreg/winreg_default",
+            "description": "[HKEY_CURRENT_USER\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\CurrentVersion\\AppModel\\SystemAppData\\Microsoft.MicrosoftEdge.Stable_8wekyb3d8bbwe\\HAM\\AUI\\App] (empty)",
+            "category": "Execution",
+            "plugin": "winreg/winreg_default",
+            "files": "",
+            "keys": {
+                "Windows Event ID": "",
+                "Windows Event ID (hex)": "",
+                "Executable name": ""
+            },
+            "supporting": {
+                "before": [],
+                "after": []
+            },
+            "trigger": {
+                "id": "",
+                "description": "",
+                "test_event": {
+                    "type": "",
+                    "evidence": ""
+                },
+                "provenance": {
+                    "line_number": "1554",
+                    "raw_entry": [
+                        "2023-12-26 00:35:01.722795+00:00",
+                        "Content Modification Time",
+                        "REG",
+                        "Registry Key",
+                        "[HKEY_CURRENT_USER\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\CurrentVersion\\AppModel\\SystemAppData\\Microsoft.MicrosoftEdge.Stable_8wekyb3d8bbwe\\HAM\\AUI\\App] (empty)",
+                        "winreg/winreg_default",
+                        "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Windows\\UsrClass.dat"
+                    ]
+                },
+                "keys": {},
+                "references": ""
+            }
+        }
+    },
+    {
+        "1555": {
+            "id": "",
+            "date_time_min": "2023-12-26 00:35:01.722795+00:00",
+            "date_time_max": "2023-12-26 00:35:01.722795+00:00",
+            "evidence_source": "REG",
+            "type": "winreg/winreg_default",
+            "description": "[HKEY_CURRENT_USER\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\CurrentVersion\\AppModel\\SystemAppData\\Microsoft.MicrosoftEdge.Stable_8wekyb3d8bbwe\\HAM\\AUI] (empty)",
+            "category": "Execution",
+            "plugin": "winreg/winreg_default",
+            "files": "",
+            "keys": {
+                "Windows Event ID": "",
+                "Windows Event ID (hex)": "",
+                "Executable name": ""
+            },
+            "supporting": {
+                "before": [],
+                "after": []
+            },
+            "trigger": {
+                "id": "",
+                "description": "",
+                "test_event": {
+                    "type": "",
+                    "evidence": ""
+                },
+                "provenance": {
+                    "line_number": "1555",
+                    "raw_entry": [
+                        "2023-12-26 00:35:01.722795+00:00",
+                        "Content Modification Time",
+                        "REG",
+                        "Registry Key",
+                        "[HKEY_CURRENT_USER\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\CurrentVersion\\AppModel\\SystemAppData\\Microsoft.MicrosoftEdge.Stable_8wekyb3d8bbwe\\HAM\\AUI] (empty)",
+                        "winreg/winreg_default",
+                        "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Windows\\UsrClass.dat"
+                    ]
+                },
+                "keys": {},
+                "references": ""
+            }
+        }
+    },
+    {
+        "1556": {
+            "id": "",
+            "date_time_min": "2023-12-26 00:35:01.722795+00:00",
+            "date_time_max": "2023-12-26 00:35:01.722795+00:00",
+            "evidence_source": "REG",
+            "type": "winreg/winreg_default",
+            "description": "[HKEY_CURRENT_USER\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\CurrentVersion\\AppModel\\SystemAppData\\Microsoft.MicrosoftEdge.Stable_8wekyb3d8bbwe\\HAM] (empty)",
+            "category": "Execution",
+            "plugin": "winreg/winreg_default",
+            "files": "",
+            "keys": {
+                "Windows Event ID": "",
+                "Windows Event ID (hex)": "",
+                "Executable name": ""
+            },
+            "supporting": {
+                "before": [],
+                "after": []
+            },
+            "trigger": {
+                "id": "",
+                "description": "",
+                "test_event": {
+                    "type": "",
+                    "evidence": ""
+                },
+                "provenance": {
+                    "line_number": "1556",
+                    "raw_entry": [
+                        "2023-12-26 00:35:01.722795+00:00",
+                        "Content Modification Time",
+                        "REG",
+                        "Registry Key",
+                        "[HKEY_CURRENT_USER\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\CurrentVersion\\AppModel\\SystemAppData\\Microsoft.MicrosoftEdge.Stable_8wekyb3d8bbwe\\HAM] (empty)",
+                        "winreg/winreg_default",
+                        "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Windows\\UsrClass.dat"
+                    ]
+                },
+                "keys": {},
+                "references": ""
+            }
+        }
+    },
+    {
+        "1557": {
+            "id": "",
+            "date_time_min": "2023-12-26 00:35:01.722795+00:00",
+            "date_time_max": "2023-12-26 00:35:01.722795+00:00",
+            "evidence_source": "REG",
+            "type": "winreg/winreg_default",
+            "description": "[HKEY_CURRENT_USER\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\CurrentVersion\\AppModel\\SystemAppData\\Microsoft.MicrosoftEdge.Stable_8wekyb3d8bbwe] WasEverActivated: [REG_DWORD_LE] 1",
+            "category": "Execution",
+            "plugin": "winreg/winreg_default",
+            "files": "",
+            "keys": {
+                "Windows Event ID": "",
+                "Windows Event ID (hex)": "",
+                "Executable name": ""
+            },
+            "supporting": {
+                "before": [],
+                "after": []
+            },
+            "trigger": {
+                "id": "",
+                "description": "",
+                "test_event": {
+                    "type": "",
+                    "evidence": ""
+                },
+                "provenance": {
+                    "line_number": "1557",
+                    "raw_entry": [
+                        "2023-12-26 00:35:01.722795+00:00",
+                        "Content Modification Time",
+                        "REG",
+                        "Registry Key",
+                        "[HKEY_CURRENT_USER\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\CurrentVersion\\AppModel\\SystemAppData\\Microsoft.MicrosoftEdge.Stable_8wekyb3d8bbwe] WasEverActivated: [REG_DWORD_LE] 1",
+                        "winreg/winreg_default",
+                        "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Windows\\UsrClass.dat"
+                    ]
+                },
+                "keys": {},
+                "references": ""
+            }
+        }
+    },
+    {
+        "1558": {
+            "id": "",
+            "date_time_min": "2023-12-26 00:35:01.737678+00:00",
+            "date_time_max": "2023-12-26 00:35:01.737678+00:00",
+            "evidence_source": "EVT",
+            "type": "winevtx",
+            "description": "[201 / 0x00c9] Provider identifier: {f1ef270a-0d32-4352-ba52-dbab41e1d859} Source Name: Microsoft-Windows-AppModel-Runtime Strings: ['4052'  'Microsoft.MicrosoftEdge.Stable_120.0.2210.91_neutral__8wekyb3d8bbwe'  'identity_helper.exe'  'Microsoft.MicrosoftEdge.Stable_8wekyb3d8bbwe!App'  '[FinishPackageActivation]'] Computer Name: WinDev2311Eval Record Number: 326 Event Level: 4",
+            "category": "Execution",
+            "plugin": "winevtx",
+            "files": "",
+            "keys": {
+                "Windows Event ID": "",
+                "Windows Event ID (hex)": "",
+                "Executable name": ""
+            },
+            "supporting": {
+                "before": [],
+                "after": []
+            },
+            "trigger": {
+                "id": "",
+                "description": "",
+                "test_event": {
+                    "type": "",
+                    "evidence": ""
+                },
+                "provenance": {
+                    "line_number": "1558",
+                    "raw_entry": [
+                        "2023-12-26 00:35:01.737678+00:00",
+                        "Content Modification Time",
+                        "EVT",
+                        "WinEVTX",
+                        "[201 / 0x00c9] Provider identifier: {f1ef270a-0d32-4352-ba52-dbab41e1d859} Source Name: Microsoft-Windows-AppModel-Runtime Strings: ['4052'  'Microsoft.MicrosoftEdge.Stable_120.0.2210.91_neutral__8wekyb3d8bbwe'  'identity_helper.exe'  'Microsoft.MicrosoftEdge.Stable_8wekyb3d8bbwe!App'  '[FinishPackageActivation]'] Computer Name: WinDev2311Eval Record Number: 326 Event Level: 4",
+                        "winevtx",
+                        "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppModel-Runtime%4Admin.evtx"
+                    ]
+                },
+                "keys": {},
+                "references": ""
+            }
+        }
+    },
+    {
+        "1559": {
+            "id": "",
+            "date_time_min": "2023-12-26 00:35:01.737678+00:00",
+            "date_time_max": "2023-12-26 00:35:01.737678+00:00",
+            "evidence_source": "EVT",
+            "type": "winevtx",
+            "description": "[201 / 0x00c9] Provider identifier: {f1ef270a-0d32-4352-ba52-dbab41e1d859} Source Name: Microsoft-Windows-AppModel-Runtime Strings: ['4052'  'Microsoft.MicrosoftEdge.Stable_120.0.2210.91_neutral__8wekyb3d8bbwe'  'identity_helper.exe'  'Microsoft.MicrosoftEdge.Stable_8wekyb3d8bbwe!App'  '[FinishPackageActivation]'] Computer Name: WinDev2311Eval Record Number: 326 Event Level: 4",
+            "category": "Execution",
+            "plugin": "winevtx",
+            "files": "",
+            "keys": {
+                "Windows Event ID": "",
+                "Windows Event ID (hex)": "",
+                "Executable name": ""
+            },
+            "supporting": {
+                "before": [],
+                "after": []
+            },
+            "trigger": {
+                "id": "",
+                "description": "",
+                "test_event": {
+                    "type": "",
+                    "evidence": ""
+                },
+                "provenance": {
+                    "line_number": "1559",
+                    "raw_entry": [
+                        "2023-12-26 00:35:01.737678+00:00",
+                        "Creation Time",
+                        "EVT",
+                        "WinEVTX",
+                        "[201 / 0x00c9] Provider identifier: {f1ef270a-0d32-4352-ba52-dbab41e1d859} Source Name: Microsoft-Windows-AppModel-Runtime Strings: ['4052'  'Microsoft.MicrosoftEdge.Stable_120.0.2210.91_neutral__8wekyb3d8bbwe'  'identity_helper.exe'  'Microsoft.MicrosoftEdge.Stable_8wekyb3d8bbwe!App'  '[FinishPackageActivation]'] Computer Name: WinDev2311Eval Record Number: 326 Event Level: 4",
+                        "winevtx",
+                        "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppModel-Runtime%4Admin.evtx"
+                    ]
+                },
+                "keys": {},
+                "references": ""
+            }
+        }
+    }
+]

@@ -1,0 +1,556 @@
+{
+    "0": {
+        "id": 1000,
+        "date_time_min": "2023-12-26 00:45:45.817000+00:00",
+        "date_time_max": "2023-12-26 00:45:45.817000+00:00",
+        "evidence_source": "https://www.google.com/search?q=how+to+perform+sql+injection+attack&sca_esv=593660335&source=hp&ei=JCKKZa2nJpyQ4-EPxMC0gAc&iflsig=AO6bgOgAAAAAZYowNLiilF7qtRZRa87l8OG8Glw10jwB&ved=0ahUKEwitye3776uDAxUcyDgGHUQgDXAQ4dUDCAk&uact=5&oq=how+to+perform+sql+injection+attack&gs_lp=Egdnd3Mtd2l6IiNob3cgdG8gcGVyZm9ybSBzcWwgaW5qZWN0aW9uIGF0dGFjazIHEAAYgAQYEzIHEAAYgAQYEzIHEAAYgAQYEzIHEAAYgAQYEzIIEAAYFhgeGBMyCBAAGBYYHhgTMggQABgWGB4YEzIIEAAYFhgeGBMyCBAAGBYYHhgTMggQABgWGB4YE0i1ZVDZFVjRWHABeACQAQCYAewHoAH2Y6oBDzAuMS40LjQuMy4yLjguMbgBA8gBAPgBAagCCsICEBAAGAMYjwEY5QIY6gIYjAPCAhAQLhgDGI8BGOUCGOoCGIwDwgIFEAAYgATCAggQLhiABBjUAsICCBAAGIAEGLEDwgILEAAYgAQYsQMYgwHCAgUQLhiABMICBBAAGAPCAggQLhiABBixA8ICBhAAGBYYHsICCRAAGIAEGA0YEw&sclient=gws-wiz (how to perform sql injection attack - Penelusuran Google) [count: 1] Host: www.google.com visited from: https://www.google.com/?gws_rd=ssl (www.google.com) (URL not typed directly) Transition: LINK",
+        "type": "Google Search",
+        "description": "Google Search for 'how to perform sql injection attack'",
+        "category": "Web",
+        "plugin": "WEBHIST-Firefox History-sqlite/firefox_history",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\places.sqlite",
+        "keys": {
+            "Browser": "WEBHIST-Firefox",
+            "Path": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\places.sqlite",
+            "Search_Term": "how to perform sql injection attack"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 995,
+                    "date_time_min": "2023-12-26 00:45:45.658521+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cache2\\entries\\93F76C4F8C617292FD8AE3EE0E4AD4F87B46E91E",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cache2\\entries\\93F76C4F8C617292FD8AE3EE0E4AD4F87B46E91E Type: file",
+                    "provenance": {
+                        "line_number": 995,
+                        "raw_entry": [
+                            "2023-12-26 00:45:45.658521+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cache2\\entries\\93F76C4F8C617292FD8AE3EE0E4AD4F87B46E91E Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cache2\\entries\\93F76C4F8C617292FD8AE3EE0E4AD4F87B46E91E",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 996,
+                    "date_time_min": "2023-12-26 00:45:45.658521+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cache2\\entries\\93F76C4F8C617292FD8AE3EE0E4AD4F87B46E91E",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cache2\\entries\\93F76C4F8C617292FD8AE3EE0E4AD4F87B46E91E Type: file",
+                    "provenance": {
+                        "line_number": 996,
+                        "raw_entry": [
+                            "2023-12-26 00:45:45.658521+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cache2\\entries\\93F76C4F8C617292FD8AE3EE0E4AD4F87B46E91E Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cache2\\entries\\93F76C4F8C617292FD8AE3EE0E4AD4F87B46E91E",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 997,
+                    "date_time_min": "2023-12-26 00:45:45.802909+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "permissions.sqlite-journal File reference: 245188-1 Parent file reference: 244337-3 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 997,
+                        "raw_entry": [
+                            "2023-12-26 00:45:45.802909+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "permissions.sqlite-journal File reference: 245188-1 Parent file reference: 244337-3 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 998,
+                    "date_time_min": "2023-12-26 00:45:45.802909+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "permissions.sqlite-journal File reference: 245188-1 Parent file reference: 244337-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE  USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 998,
+                        "raw_entry": [
+                            "2023-12-26 00:45:45.802909+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "permissions.sqlite-journal File reference: 245188-1 Parent file reference: 244337-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE  USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 999,
+                    "date_time_min": "2023-12-26 00:45:45.802909+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "permissions.sqlite-journal File reference: 245188-1 Parent file reference: 244337-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 999,
+                        "raw_entry": [
+                            "2023-12-26 00:45:45.802909+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "permissions.sqlite-journal File reference: 245188-1 Parent file reference: 244337-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 1001,
+                    "date_time_min": "2023-12-26 00:45:45.817000+00:00",
+                    "date_time_max": null,
+                    "type": "Last Visited Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\places.sqlite-wal",
+                    "evidence": "https://www.google.com/search?q=how+to+perform+sql+injection+attack&sca_esv=593660335&source=hp&ei=JCKKZa2nJpyQ4-EPxMC0gAc&iflsig=AO6bgOgAAAAAZYowNLiilF7qtRZRa87l8OG8Glw10jwB&ved=0ahUKEwitye3776uDAxUcyDgGHUQgDXAQ4dUDCAk&uact=5&oq=how+to+perform+sql+injection+attack&gs_lp=Egdnd3Mtd2l6IiNob3cgdG8gcGVyZm9ybSBzcWwgaW5qZWN0aW9uIGF0dGFjazIHEAAYgAQYEzIHEAAYgAQYEzIHEAAYgAQYEzIHEAAYgAQYEzIIEAAYFhgeGBMyCBAAGBYYHhgTMggQABgWGB4YEzIIEAAYFhgeGBMyCBAAGBYYHhgTMggQABgWGB4YE0i1ZVDZFVjRWHABeACQAQCYAewHoAH2Y6oBDzAuMS40LjQuMy4yLjguMbgBA8gBAPgBAagCCsICEBAAGAMYjwEY5QIY6gIYjAPCAhAQLhgDGI8BGOUCGOoCGIwDwgIFEAAYgATCAggQLhiABBjUAsICCBAAGIAEGLEDwgILEAAYgAQYsQMYgwHCAgUQLhiABMICBBAAGAPCAggQLhiABBixA8ICBhAAGBYYHsICCRAAGIAEGA0YEw&sclient=gws-wiz (how to perform sql injection attack - Penelusuran Google) [count: 1] Host: www.google.com visited from: https://www.google.com/?gws_rd=ssl (www.google.com) (URL not typed directly) Transition: LINK",
+                    "provenance": {
+                        "line_number": 1001,
+                        "raw_entry": [
+                            "2023-12-26 00:45:45.817000+00:00",
+                            "Last Visited Time",
+                            "WEBHIST",
+                            "Firefox History",
+                            "https://www.google.com/search?q=how+to+perform+sql+injection+attack&sca_esv=593660335&source=hp&ei=JCKKZa2nJpyQ4-EPxMC0gAc&iflsig=AO6bgOgAAAAAZYowNLiilF7qtRZRa87l8OG8Glw10jwB&ved=0ahUKEwitye3776uDAxUcyDgGHUQgDXAQ4dUDCAk&uact=5&oq=how+to+perform+sql+injection+attack&gs_lp=Egdnd3Mtd2l6IiNob3cgdG8gcGVyZm9ybSBzcWwgaW5qZWN0aW9uIGF0dGFjazIHEAAYgAQYEzIHEAAYgAQYEzIHEAAYgAQYEzIHEAAYgAQYEzIIEAAYFhgeGBMyCBAAGBYYHhgTMggQABgWGB4YEzIIEAAYFhgeGBMyCBAAGBYYHhgTMggQABgWGB4YE0i1ZVDZFVjRWHABeACQAQCYAewHoAH2Y6oBDzAuMS40LjQuMy4yLjguMbgBA8gBAPgBAagCCsICEBAAGAMYjwEY5QIY6gIYjAPCAhAQLhgDGI8BGOUCGOoCGIwDwgIFEAAYgATCAggQLhiABBjUAsICCBAAGIAEGLEDwgILEAAYgAQYsQMYgwHCAgUQLhiABMICBBAAGAPCAggQLhiABBixA8ICBhAAGBYYHsICCRAAGIAEGA0YEw&sclient=gws-wiz (how to perform sql injection attack - Penelusuran Google) [count: 1] Host: www.google.com visited from: https://www.google.com/?gws_rd=ssl (www.google.com) (URL not typed directly) Transition: LINK",
+                            "sqlite/firefox_history",
+                            "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\places.sqlite-wal",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Firefox History-sqlite/firefox_history",
+                    "keys": null
+                },
+                {
+                    "id": 1002,
+                    "date_time_min": "2023-12-26 00:45:45.872296+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "permissions.sqlite-journal File reference: 245188-1 Parent file reference: 244337-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE  USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1002,
+                        "raw_entry": [
+                            "2023-12-26 00:45:45.872296+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "permissions.sqlite-journal File reference: 245188-1 Parent file reference: 244337-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE  USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1003,
+                    "date_time_min": "2023-12-26 00:45:45.872296+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "permissions.sqlite-journal File reference: 245188-1 Parent file reference: 244337-3 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1003,
+                        "raw_entry": [
+                            "2023-12-26 00:45:45.872296+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "permissions.sqlite-journal File reference: 245188-1 Parent file reference: 244337-3 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1004,
+                    "date_time_min": "2023-12-26 00:45:46.285240+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "AE0B26033E349310891A7B3202776559460D3EEC File reference: 245188-2 Parent file reference: 244354-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 1004,
+                        "raw_entry": [
+                            "2023-12-26 00:45:46.285240+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "AE0B26033E349310891A7B3202776559460D3EEC File reference: 245188-2 Parent file reference: 244354-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1005,
+                    "date_time_min": "2023-12-26 00:45:46.285240+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cache2\\entries\\AE0B26033E349310891A7B3202776559460D3EEC",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cache2\\entries\\AE0B26033E349310891A7B3202776559460D3EEC Type: file",
+                    "provenance": {
+                        "line_number": 1005,
+                        "raw_entry": [
+                            "2023-12-26 00:45:46.285240+00:00",
+                            "Creation Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cache2\\entries\\AE0B26033E349310891A7B3202776559460D3EEC Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cache2\\entries\\AE0B26033E349310891A7B3202776559460D3EEC",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 1000,
+            "description": "Google search URL found in https://www.google.com/search?q=how+to+perform+sql+injection+attack&sca_esv=593660335&source=hp&ei=JCKKZa2nJpyQ4-EPxMC0gAc&iflsig=AO6bgOgAAAAAZYowNLiilF7qtRZRa87l8OG8Glw10jwB&ved=0ahUKEwitye3776uDAxUcyDgGHUQgDXAQ4dUDCAk&uact=5&oq=how+to+perform+sql+injection+attack&gs_lp=Egdnd3Mtd2l6IiNob3cgdG8gcGVyZm9ybSBzcWwgaW5qZWN0aW9uIGF0dGFjazIHEAAYgAQYEzIHEAAYgAQYEzIHEAAYgAQYEzIHEAAYgAQYEzIIEAAYFhgeGBMyCBAAGBYYHhgTMggQABgWGB4YEzIIEAAYFhgeGBMyCBAAGBYYHhgTMggQABgWGB4YE0i1ZVDZFVjRWHABeACQAQCYAewHoAH2Y6oBDzAuMS40LjQuMy4yLjguMbgBA8gBAPgBAagCCsICEBAAGAMYjwEY5QIY6gIYjAPCAhAQLhgDGI8BGOUCGOoCGIwDwgIFEAAYgATCAggQLhiABBjUAsICCBAAGIAEGLEDwgILEAAYgAQYsQMYgwHCAgUQLhiABMICBBAAGAPCAggQLhiABBixA8ICBhAAGBYYHsICCRAAGIAEGA0YEw&sclient=gws-wiz (how to perform sql injection attack - Penelusuran Google) [count: 1] Host: www.google.com visited from: https://www.google.com/?gws_rd=ssl (www.google.com) (URL not typed directly) Transition: LINK",
+            "test_event": [
+                {
+                    "type": "Last Visited Time-WEBHIST",
+                    "evidence": "https?://(.+\\.)(google)\\.(?:com|co\\.uk|fr)"
+                }
+            ],
+            "provenance": {
+                "line_number": 1000,
+                "raw_entry": [
+                    "2023-12-26 00:45:45.817000+00:00",
+                    "Last Visited Time",
+                    "WEBHIST",
+                    "Firefox History",
+                    "https://www.google.com/search?q=how+to+perform+sql+injection+attack&sca_esv=593660335&source=hp&ei=JCKKZa2nJpyQ4-EPxMC0gAc&iflsig=AO6bgOgAAAAAZYowNLiilF7qtRZRa87l8OG8Glw10jwB&ved=0ahUKEwitye3776uDAxUcyDgGHUQgDXAQ4dUDCAk&uact=5&oq=how+to+perform+sql+injection+attack&gs_lp=Egdnd3Mtd2l6IiNob3cgdG8gcGVyZm9ybSBzcWwgaW5qZWN0aW9uIGF0dGFjazIHEAAYgAQYEzIHEAAYgAQYEzIHEAAYgAQYEzIHEAAYgAQYEzIIEAAYFhgeGBMyCBAAGBYYHhgTMggQABgWGB4YEzIIEAAYFhgeGBMyCBAAGBYYHhgTMggQABgWGB4YE0i1ZVDZFVjRWHABeACQAQCYAewHoAH2Y6oBDzAuMS40LjQuMy4yLjguMbgBA8gBAPgBAagCCsICEBAAGAMYjwEY5QIY6gIYjAPCAhAQLhgDGI8BGOUCGOoCGIwDwgIFEAAYgATCAggQLhiABBjUAsICCBAAGIAEGLEDwgILEAAYgAQYsQMYgwHCAgUQLhiABMICBBAAGAPCAggQLhiABBixA8ICBhAAGBYYHsICCRAAGIAEGA0YEw&sclient=gws-wiz (how to perform sql injection attack - Penelusuran Google) [count: 1] Host: www.google.com visited from: https://www.google.com/?gws_rd=ssl (www.google.com) (URL not typed directly) Transition: LINK",
+                    "sqlite/firefox_history",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\places.sqlite",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "1": {
+        "id": 1001,
+        "date_time_min": "2023-12-26 00:45:45.817000+00:00",
+        "date_time_max": "2023-12-26 00:45:45.817000+00:00",
+        "evidence_source": "https://www.google.com/search?q=how+to+perform+sql+injection+attack&sca_esv=593660335&source=hp&ei=JCKKZa2nJpyQ4-EPxMC0gAc&iflsig=AO6bgOgAAAAAZYowNLiilF7qtRZRa87l8OG8Glw10jwB&ved=0ahUKEwitye3776uDAxUcyDgGHUQgDXAQ4dUDCAk&uact=5&oq=how+to+perform+sql+injection+attack&gs_lp=Egdnd3Mtd2l6IiNob3cgdG8gcGVyZm9ybSBzcWwgaW5qZWN0aW9uIGF0dGFjazIHEAAYgAQYEzIHEAAYgAQYEzIHEAAYgAQYEzIHEAAYgAQYEzIIEAAYFhgeGBMyCBAAGBYYHhgTMggQABgWGB4YEzIIEAAYFhgeGBMyCBAAGBYYHhgTMggQABgWGB4YE0i1ZVDZFVjRWHABeACQAQCYAewHoAH2Y6oBDzAuMS40LjQuMy4yLjguMbgBA8gBAPgBAagCCsICEBAAGAMYjwEY5QIY6gIYjAPCAhAQLhgDGI8BGOUCGOoCGIwDwgIFEAAYgATCAggQLhiABBjUAsICCBAAGIAEGLEDwgILEAAYgAQYsQMYgwHCAgUQLhiABMICBBAAGAPCAggQLhiABBixA8ICBhAAGBYYHsICCRAAGIAEGA0YEw&sclient=gws-wiz (how to perform sql injection attack - Penelusuran Google) [count: 1] Host: www.google.com visited from: https://www.google.com/?gws_rd=ssl (www.google.com) (URL not typed directly) Transition: LINK",
+        "type": "Google Search",
+        "description": "Google Search for 'how to perform sql injection attack'",
+        "category": "Web",
+        "plugin": "WEBHIST-Firefox History-sqlite/firefox_history",
+        "files": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\places.sqlite-wal",
+        "keys": {
+            "Browser": "WEBHIST-Firefox",
+            "Path": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\places.sqlite-wal",
+            "Search_Term": "how to perform sql injection attack"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 996,
+                    "date_time_min": "2023-12-26 00:45:45.658521+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cache2\\entries\\93F76C4F8C617292FD8AE3EE0E4AD4F87B46E91E",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cache2\\entries\\93F76C4F8C617292FD8AE3EE0E4AD4F87B46E91E Type: file",
+                    "provenance": {
+                        "line_number": 996,
+                        "raw_entry": [
+                            "2023-12-26 00:45:45.658521+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cache2\\entries\\93F76C4F8C617292FD8AE3EE0E4AD4F87B46E91E Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cache2\\entries\\93F76C4F8C617292FD8AE3EE0E4AD4F87B46E91E",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 997,
+                    "date_time_min": "2023-12-26 00:45:45.802909+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "permissions.sqlite-journal File reference: 245188-1 Parent file reference: 244337-3 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 997,
+                        "raw_entry": [
+                            "2023-12-26 00:45:45.802909+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "permissions.sqlite-journal File reference: 245188-1 Parent file reference: 244337-3 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 998,
+                    "date_time_min": "2023-12-26 00:45:45.802909+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "permissions.sqlite-journal File reference: 245188-1 Parent file reference: 244337-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE  USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 998,
+                        "raw_entry": [
+                            "2023-12-26 00:45:45.802909+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "permissions.sqlite-journal File reference: 245188-1 Parent file reference: 244337-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE  USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 999,
+                    "date_time_min": "2023-12-26 00:45:45.802909+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "permissions.sqlite-journal File reference: 245188-1 Parent file reference: 244337-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 999,
+                        "raw_entry": [
+                            "2023-12-26 00:45:45.802909+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "permissions.sqlite-journal File reference: 245188-1 Parent file reference: 244337-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1000,
+                    "date_time_min": "2023-12-26 00:45:45.817000+00:00",
+                    "date_time_max": null,
+                    "type": "Last Visited Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\places.sqlite",
+                    "evidence": "https://www.google.com/search?q=how+to+perform+sql+injection+attack&sca_esv=593660335&source=hp&ei=JCKKZa2nJpyQ4-EPxMC0gAc&iflsig=AO6bgOgAAAAAZYowNLiilF7qtRZRa87l8OG8Glw10jwB&ved=0ahUKEwitye3776uDAxUcyDgGHUQgDXAQ4dUDCAk&uact=5&oq=how+to+perform+sql+injection+attack&gs_lp=Egdnd3Mtd2l6IiNob3cgdG8gcGVyZm9ybSBzcWwgaW5qZWN0aW9uIGF0dGFjazIHEAAYgAQYEzIHEAAYgAQYEzIHEAAYgAQYEzIHEAAYgAQYEzIIEAAYFhgeGBMyCBAAGBYYHhgTMggQABgWGB4YEzIIEAAYFhgeGBMyCBAAGBYYHhgTMggQABgWGB4YE0i1ZVDZFVjRWHABeACQAQCYAewHoAH2Y6oBDzAuMS40LjQuMy4yLjguMbgBA8gBAPgBAagCCsICEBAAGAMYjwEY5QIY6gIYjAPCAhAQLhgDGI8BGOUCGOoCGIwDwgIFEAAYgATCAggQLhiABBjUAsICCBAAGIAEGLEDwgILEAAYgAQYsQMYgwHCAgUQLhiABMICBBAAGAPCAggQLhiABBixA8ICBhAAGBYYHsICCRAAGIAEGA0YEw&sclient=gws-wiz (how to perform sql injection attack - Penelusuran Google) [count: 1] Host: www.google.com visited from: https://www.google.com/?gws_rd=ssl (www.google.com) (URL not typed directly) Transition: LINK",
+                    "provenance": {
+                        "line_number": 1000,
+                        "raw_entry": [
+                            "2023-12-26 00:45:45.817000+00:00",
+                            "Last Visited Time",
+                            "WEBHIST",
+                            "Firefox History",
+                            "https://www.google.com/search?q=how+to+perform+sql+injection+attack&sca_esv=593660335&source=hp&ei=JCKKZa2nJpyQ4-EPxMC0gAc&iflsig=AO6bgOgAAAAAZYowNLiilF7qtRZRa87l8OG8Glw10jwB&ved=0ahUKEwitye3776uDAxUcyDgGHUQgDXAQ4dUDCAk&uact=5&oq=how+to+perform+sql+injection+attack&gs_lp=Egdnd3Mtd2l6IiNob3cgdG8gcGVyZm9ybSBzcWwgaW5qZWN0aW9uIGF0dGFjazIHEAAYgAQYEzIHEAAYgAQYEzIHEAAYgAQYEzIHEAAYgAQYEzIIEAAYFhgeGBMyCBAAGBYYHhgTMggQABgWGB4YEzIIEAAYFhgeGBMyCBAAGBYYHhgTMggQABgWGB4YE0i1ZVDZFVjRWHABeACQAQCYAewHoAH2Y6oBDzAuMS40LjQuMy4yLjguMbgBA8gBAPgBAagCCsICEBAAGAMYjwEY5QIY6gIYjAPCAhAQLhgDGI8BGOUCGOoCGIwDwgIFEAAYgATCAggQLhiABBjUAsICCBAAGIAEGLEDwgILEAAYgAQYsQMYgwHCAgUQLhiABMICBBAAGAPCAggQLhiABBixA8ICBhAAGBYYHsICCRAAGIAEGA0YEw&sclient=gws-wiz (how to perform sql injection attack - Penelusuran Google) [count: 1] Host: www.google.com visited from: https://www.google.com/?gws_rd=ssl (www.google.com) (URL not typed directly) Transition: LINK",
+                            "sqlite/firefox_history",
+                            "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\places.sqlite",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Firefox History-sqlite/firefox_history",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 1002,
+                    "date_time_min": "2023-12-26 00:45:45.872296+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "permissions.sqlite-journal File reference: 245188-1 Parent file reference: 244337-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE  USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1002,
+                        "raw_entry": [
+                            "2023-12-26 00:45:45.872296+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "permissions.sqlite-journal File reference: 245188-1 Parent file reference: 244337-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE  USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1003,
+                    "date_time_min": "2023-12-26 00:45:45.872296+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "permissions.sqlite-journal File reference: 245188-1 Parent file reference: 244337-3 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1003,
+                        "raw_entry": [
+                            "2023-12-26 00:45:45.872296+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "permissions.sqlite-journal File reference: 245188-1 Parent file reference: 244337-3 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1004,
+                    "date_time_min": "2023-12-26 00:45:46.285240+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "AE0B26033E349310891A7B3202776559460D3EEC File reference: 245188-2 Parent file reference: 244354-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 1004,
+                        "raw_entry": [
+                            "2023-12-26 00:45:46.285240+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "AE0B26033E349310891A7B3202776559460D3EEC File reference: 245188-2 Parent file reference: 244354-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1005,
+                    "date_time_min": "2023-12-26 00:45:46.285240+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cache2\\entries\\AE0B26033E349310891A7B3202776559460D3EEC",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cache2\\entries\\AE0B26033E349310891A7B3202776559460D3EEC Type: file",
+                    "provenance": {
+                        "line_number": 1005,
+                        "raw_entry": [
+                            "2023-12-26 00:45:46.285240+00:00",
+                            "Creation Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cache2\\entries\\AE0B26033E349310891A7B3202776559460D3EEC Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\cache2\\entries\\AE0B26033E349310891A7B3202776559460D3EEC",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1006,
+                    "date_time_min": "2023-12-26 00:45:46.301893+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "AE0B26033E349310891A7B3202776559460D3EEC File reference: 245188-2 Parent file reference: 244354-3 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 1006,
+                        "raw_entry": [
+                            "2023-12-26 00:45:46.301893+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "AE0B26033E349310891A7B3202776559460D3EEC File reference: 245188-2 Parent file reference: 244354-3 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 1001,
+            "description": "Google search URL found in https://www.google.com/search?q=how+to+perform+sql+injection+attack&sca_esv=593660335&source=hp&ei=JCKKZa2nJpyQ4-EPxMC0gAc&iflsig=AO6bgOgAAAAAZYowNLiilF7qtRZRa87l8OG8Glw10jwB&ved=0ahUKEwitye3776uDAxUcyDgGHUQgDXAQ4dUDCAk&uact=5&oq=how+to+perform+sql+injection+attack&gs_lp=Egdnd3Mtd2l6IiNob3cgdG8gcGVyZm9ybSBzcWwgaW5qZWN0aW9uIGF0dGFjazIHEAAYgAQYEzIHEAAYgAQYEzIHEAAYgAQYEzIHEAAYgAQYEzIIEAAYFhgeGBMyCBAAGBYYHhgTMggQABgWGB4YEzIIEAAYFhgeGBMyCBAAGBYYHhgTMggQABgWGB4YE0i1ZVDZFVjRWHABeACQAQCYAewHoAH2Y6oBDzAuMS40LjQuMy4yLjguMbgBA8gBAPgBAagCCsICEBAAGAMYjwEY5QIY6gIYjAPCAhAQLhgDGI8BGOUCGOoCGIwDwgIFEAAYgATCAggQLhiABBjUAsICCBAAGIAEGLEDwgILEAAYgAQYsQMYgwHCAgUQLhiABMICBBAAGAPCAggQLhiABBixA8ICBhAAGBYYHsICCRAAGIAEGA0YEw&sclient=gws-wiz (how to perform sql injection attack - Penelusuran Google) [count: 1] Host: www.google.com visited from: https://www.google.com/?gws_rd=ssl (www.google.com) (URL not typed directly) Transition: LINK",
+            "test_event": [
+                {
+                    "type": "Last Visited Time-WEBHIST",
+                    "evidence": "https?://(.+\\.)(google)\\.(?:com|co\\.uk|fr)"
+                }
+            ],
+            "provenance": {
+                "line_number": 1001,
+                "raw_entry": [
+                    "2023-12-26 00:45:45.817000+00:00",
+                    "Last Visited Time",
+                    "WEBHIST",
+                    "Firefox History",
+                    "https://www.google.com/search?q=how+to+perform+sql+injection+attack&sca_esv=593660335&source=hp&ei=JCKKZa2nJpyQ4-EPxMC0gAc&iflsig=AO6bgOgAAAAAZYowNLiilF7qtRZRa87l8OG8Glw10jwB&ved=0ahUKEwitye3776uDAxUcyDgGHUQgDXAQ4dUDCAk&uact=5&oq=how+to+perform+sql+injection+attack&gs_lp=Egdnd3Mtd2l6IiNob3cgdG8gcGVyZm9ybSBzcWwgaW5qZWN0aW9uIGF0dGFjazIHEAAYgAQYEzIHEAAYgAQYEzIHEAAYgAQYEzIHEAAYgAQYEzIIEAAYFhgeGBMyCBAAGBYYHhgTMggQABgWGB4YEzIIEAAYFhgeGBMyCBAAGBYYHhgTMggQABgWGB4YE0i1ZVDZFVjRWHABeACQAQCYAewHoAH2Y6oBDzAuMS40LjQuMy4yLjguMbgBA8gBAPgBAagCCsICEBAAGAMYjwEY5QIY6gIYjAPCAhAQLhgDGI8BGOUCGOoCGIwDwgIFEAAYgATCAggQLhiABBjUAsICCBAAGIAEGLEDwgILEAAYgAQYsQMYgwHCAgUQLhiABMICBBAAGAPCAggQLhiABBixA8ICBhAAGBYYHsICCRAAGIAEGA0YEw&sclient=gws-wiz (how to perform sql injection attack - Penelusuran Google) [count: 1] Host: www.google.com visited from: https://www.google.com/?gws_rd=ssl (www.google.com) (URL not typed directly) Transition: LINK",
+                    "sqlite/firefox_history",
+                    "NTFS:\\Users\\User\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\my7atezl.default-release\\places.sqlite-wal",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    }
+}

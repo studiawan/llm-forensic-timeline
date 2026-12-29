@@ -1,0 +1,556 @@
+{
+    "0": {
+        "id": 878,
+        "date_time_min": "2023-12-26 00:35:54.337559+00:00",
+        "date_time_max": "2023-12-26 00:35:54.337559+00:00",
+        "evidence_source": "Original URL: https://www.bing.com/search?form=&q=mozilla+firefox+download&form=QBLH&sp=-1&lq=0&pq=mozilla+firefox+download&sc=10-24",
+        "type": "Bing Search",
+        "description": "Bing Search for 'mozilla firefox download'",
+        "category": "Web",
+        "plugin": "WEBHIST-Chrome Cache-chrome_cache",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+        "keys": {
+            "Browser": "WEBHIST-Chrome",
+            "Path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+            "Search_Term": "mozilla firefox download"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 873,
+                    "date_time_min": "2023-12-26 00:35:54.227731+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "3e64a29c0f01ae4e_0 File reference: 192604-3 Parent file reference: 132123-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE  USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 873,
+                        "raw_entry": [
+                            "2023-12-26 00:35:54.227731+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "3e64a29c0f01ae4e_0 File reference: 192604-3 Parent file reference: 132123-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE  USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 874,
+                    "date_time_min": "2023-12-26 00:35:54.227731+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "3e64a29c0f01ae4e_0 File reference: 192604-3 Parent file reference: 132123-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE  USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 874,
+                        "raw_entry": [
+                            "2023-12-26 00:35:54.227731+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "3e64a29c0f01ae4e_0 File reference: 192604-3 Parent file reference: 132123-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE  USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 875,
+                    "date_time_min": "2023-12-26 00:35:54.227731+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Code Cache\\js\\3e64a29c0f01ae4e_0",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Code Cache\\js\\3e64a29c0f01ae4e_0 Type: file",
+                    "provenance": {
+                        "line_number": 875,
+                        "raw_entry": [
+                            "2023-12-26 00:35:54.227731+00:00",
+                            "Content Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Code Cache\\js\\3e64a29c0f01ae4e_0 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Code Cache\\js\\3e64a29c0f01ae4e_0",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 876,
+                    "date_time_min": "2023-12-26 00:35:54.227731+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Code Cache\\js\\3e64a29c0f01ae4e_0",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Code Cache\\js\\3e64a29c0f01ae4e_0 Type: file",
+                    "provenance": {
+                        "line_number": 876,
+                        "raw_entry": [
+                            "2023-12-26 00:35:54.227731+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Code Cache\\js\\3e64a29c0f01ae4e_0 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Code Cache\\js\\3e64a29c0f01ae4e_0",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 877,
+                    "date_time_min": "2023-12-26 00:35:54.227731+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Code Cache\\js\\3e64a29c0f01ae4e_0",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Code Cache\\js\\3e64a29c0f01ae4e_0 Type: file",
+                    "provenance": {
+                        "line_number": 877,
+                        "raw_entry": [
+                            "2023-12-26 00:35:54.227731+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Code Cache\\js\\3e64a29c0f01ae4e_0 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Code Cache\\js\\3e64a29c0f01ae4e_0",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 879,
+                    "date_time_min": "2023-12-26 00:35:54.646634+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "MSEDGE.EXE-F6B373B0.pf File reference: 134447-6 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION",
+                    "provenance": {
+                        "line_number": 879,
+                        "raw_entry": [
+                            "2023-12-26 00:35:54.646634+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "MSEDGE.EXE-F6B373B0.pf File reference: 134447-6 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 880,
+                    "date_time_min": "2023-12-26 00:35:54.646634+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "MSEDGE.EXE-F6B373B0.pf File reference: 134447-6 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_TRUNCATION",
+                    "provenance": {
+                        "line_number": 880,
+                        "raw_entry": [
+                            "2023-12-26 00:35:54.646634+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "MSEDGE.EXE-F6B373B0.pf File reference: 134447-6 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_TRUNCATION",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 881,
+                    "date_time_min": "2023-12-26 00:35:54.650528+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "MSEDGE.EXE-F6B373B0.pf File reference: 134447-6 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 881,
+                        "raw_entry": [
+                            "2023-12-26 00:35:54.650528+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "MSEDGE.EXE-F6B373B0.pf File reference: 134447-6 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 882,
+                    "date_time_min": "2023-12-26 00:35:54.782493+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "Network Action Predictor-journal File reference: 133925-4 Parent file reference: 132071-3 Update source:  Update reason: USN_REASON_DATA_EXTEND",
+                    "provenance": {
+                        "line_number": 882,
+                        "raw_entry": [
+                            "2023-12-26 00:35:54.782493+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "Network Action Predictor-journal File reference: 133925-4 Parent file reference: 132071-3 Update source:  Update reason: USN_REASON_DATA_EXTEND",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 883,
+                    "date_time_min": "2023-12-26 00:35:54.867999+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                    "evidence": "[603 / 0x025b] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['20'  'E2A4F912-2574-4A75-9BB0-0D023378592B_cw5n1h2txyewy'  '67109440'  '262144'  'svchost.exe AppReadiness'  ''] Computer Name: WinDev2311Eval Record Number: 8489 Event Level: 4",
+                    "provenance": {
+                        "line_number": 883,
+                        "raw_entry": [
+                            "2023-12-26 00:35:54.867999+00:00",
+                            "Content Modification Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[603 / 0x025b] Provider identifier: {3f471139-acb7-4a01-b7a7-ff5da4ba2d43} Source Name: Microsoft-Windows-AppXDeployment-Server Strings: ['20'  'E2A4F912-2574-4A75-9BB0-0D023378592B_cw5n1h2txyewy'  '67109440'  '262144'  'svchost.exe AppReadiness'  ''] Computer Name: WinDev2311Eval Record Number: 8489 Event Level: 4",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeploymentServer%4Operational.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 878,
+            "description": "Bing search URL found in Original URL: https://www.bing.com/search?form=&q=mozilla+firefox+download&form=QBLH&sp=-1&lq=0&pq=mozilla+firefox+download&sc=10-24",
+            "test_event": [
+                {
+                    "type": "WEBHIST",
+                    "evidence": "bing\\.com/search"
+                }
+            ],
+            "provenance": {
+                "line_number": 878,
+                "raw_entry": [
+                    "2023-12-26 00:35:54.337559+00:00",
+                    "Creation Time",
+                    "WEBHIST",
+                    "Chrome Cache",
+                    "Original URL: https://www.bing.com/search?form=&q=mozilla+firefox+download&form=QBLH&sp=-1&lq=0&pq=mozilla+firefox+download&sc=10-24",
+                    "chrome_cache",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "1": {
+        "id": 1001,
+        "date_time_min": "2023-12-26 00:35:56.655862+00:00",
+        "date_time_max": "2023-12-26 00:35:56.655862+00:00",
+        "evidence_source": "https://www.bing.com/search?form=&q=mozilla+firefox+download&form=QBLH&sp=-1&lq=0&pq=mozilla+firefox+download&sc=10-24&qs=n&sk=&cvid=4310A5E6B26643B68C7A27F33D766947&ghsh=0&ghacc=0&ghpl= (mozilla firefox download - Search) [count: 0] Visit from: https://www.bing.com/?toWww=1&redig=D95F100F993743B991E594AB2AD1DAEC (Bing) Visit count: 2 Type: [FORM_SUBMIT - A form the user has submitted values to] (URL not typed directly)",
+        "type": "Bing Search",
+        "description": "Bing Search for 'mozilla firefox download'",
+        "category": "Web",
+        "plugin": "WEBHIST-Chrome History-sqlite/chrome_27_history",
+        "files": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History",
+        "keys": {
+            "Browser": "WEBHIST-Chrome",
+            "Path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History",
+            "Search_Term": "mozilla firefox download"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 996,
+                    "date_time_min": "2023-12-26 00:35:56.527728+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "27c236718da5ce49_0 File reference: 192616-3 Parent file reference: 132123-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE  USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 996,
+                        "raw_entry": [
+                            "2023-12-26 00:35:56.527728+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "27c236718da5ce49_0 File reference: 192616-3 Parent file reference: 132123-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE  USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 997,
+                    "date_time_min": "2023-12-26 00:35:56.527728+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "27c236718da5ce49_0 File reference: 192616-3 Parent file reference: 132123-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE  USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 997,
+                        "raw_entry": [
+                            "2023-12-26 00:35:56.527728+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "27c236718da5ce49_0 File reference: 192616-3 Parent file reference: 132123-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE  USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 998,
+                    "date_time_min": "2023-12-26 00:35:56.527728+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "27c236718da5ce49_0 File reference: 192616-3 Parent file reference: 132123-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 998,
+                        "raw_entry": [
+                            "2023-12-26 00:35:56.527728+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "27c236718da5ce49_0 File reference: 192616-3 Parent file reference: 132123-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 999,
+                    "date_time_min": "2023-12-26 00:35:56.527728+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Code Cache\\js\\27c236718da5ce49_0",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Code Cache\\js\\27c236718da5ce49_0 Type: file",
+                    "provenance": {
+                        "line_number": 999,
+                        "raw_entry": [
+                            "2023-12-26 00:35:56.527728+00:00",
+                            "Creation Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Code Cache\\js\\27c236718da5ce49_0 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Code Cache\\js\\27c236718da5ce49_0",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1000,
+                    "date_time_min": "2023-12-26 00:35:56.527890+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "evidence": "Original URL: https://th.bing.com/th?id=ABTD9604E8C275E489362638A9D32C82DF967800D8FD6A02473A43B417AD3F9248F&w=80&h=80&rs=1&o=6&pid=5",
+                    "provenance": {
+                        "line_number": 1000,
+                        "raw_entry": [
+                            "2023-12-26 00:35:56.527890+00:00",
+                            "Creation Time",
+                            "WEBHIST",
+                            "Chrome Cache",
+                            "Original URL: https://th.bing.com/th?id=ABTD9604E8C275E489362638A9D32C82DF967800D8FD6A02473A43B417AD3F9248F&w=80&h=80&rs=1&o=6&pid=5",
+                            "chrome_cache",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Chrome Cache-chrome_cache",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 1002,
+                    "date_time_min": "2023-12-26 00:35:56.775574+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-WEBHIST",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                    "evidence": "Original URL: https://www.bing.com/qbox?query=mozilla+firefox+download&language=en-US&pt=EdgBox&cvid=4e3da732269d466d88d75b71da622ee",
+                    "provenance": {
+                        "line_number": 1002,
+                        "raw_entry": [
+                            "2023-12-26 00:35:56.775574+00:00",
+                            "Creation Time",
+                            "WEBHIST",
+                            "Chrome Cache",
+                            "Original URL: https://www.bing.com/qbox?query=mozilla+firefox+download&language=en-US&pt=EdgBox&cvid=4e3da732269d466d88d75b71da622ee",
+                            "chrome_cache",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache\\Cache_Data\\index",
+                            "-"
+                        ]
+                    },
+                    "plugin": "WEBHIST-Chrome Cache-chrome_cache",
+                    "keys": null
+                },
+                {
+                    "id": 1003,
+                    "date_time_min": "2023-12-26 00:35:56.807091+00:00",
+                    "date_time_max": null,
+                    "type": "Launch Time-REG",
+                    "path": "NTFS:\\Windows\\System32\\config\\SOFTWARE",
+                    "evidence": "[HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache] Task: Registration [Identifier: {3401FB23-8D36-424A-98A2-CEAD2D43DC2E}]",
+                    "provenance": {
+                        "line_number": 1003,
+                        "raw_entry": [
+                            "2023-12-26 00:35:56.807091+00:00",
+                            "Launch Time",
+                            "REG",
+                            "Task Cache Registry Key",
+                            "[HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache] Task: Registration [Identifier: {3401FB23-8D36-424A-98A2-CEAD2D43DC2E}]",
+                            "winreg/windows_task_cache",
+                            "NTFS:\\Windows\\System32\\config\\SOFTWARE",
+                            "-"
+                        ]
+                    },
+                    "plugin": "REG-Task Cache Registry Key-winreg/windows_task_cache",
+                    "keys": null
+                },
+                {
+                    "id": 1004,
+                    "date_time_min": "2023-12-26 00:35:56.881455+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "a1833211-b9a8-459a-8419-f3cc4bb20592.tmp File reference: 192617-3 Parent file reference: 132117-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 1004,
+                        "raw_entry": [
+                            "2023-12-26 00:35:56.881455+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "a1833211-b9a8-459a-8419-f3cc4bb20592.tmp File reference: 192617-3 Parent file reference: 132117-3 Update source:  Update reason: USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1005,
+                    "date_time_min": "2023-12-26 00:35:56.882224+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "a1833211-b9a8-459a-8419-f3cc4bb20592.tmp File reference: 192617-3 Parent file reference: 132117-3 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 1005,
+                        "raw_entry": [
+                            "2023-12-26 00:35:56.882224+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "a1833211-b9a8-459a-8419-f3cc4bb20592.tmp File reference: 192617-3 Parent file reference: 132117-3 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1006,
+                    "date_time_min": "2023-12-26 00:35:56.903120+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "a1833211-b9a8-459a-8419-f3cc4bb20592.tmp File reference: 192617-3 Parent file reference: 132117-3 Update source:  Update reason: USN_REASON_BASIC_INFO_CHANGE",
+                    "provenance": {
+                        "line_number": 1006,
+                        "raw_entry": [
+                            "2023-12-26 00:35:56.903120+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "a1833211-b9a8-459a-8419-f3cc4bb20592.tmp File reference: 192617-3 Parent file reference: 132117-3 Update source:  Update reason: USN_REASON_BASIC_INFO_CHANGE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 1001,
+            "description": "Bing search URL found in https://www.bing.com/search?form=&q=mozilla+firefox+download&form=QBLH&sp=-1&lq=0&pq=mozilla+firefox+download&sc=10-24&qs=n&sk=&cvid=4310A5E6B26643B68C7A27F33D766947&ghsh=0&ghacc=0&ghpl= (mozilla firefox download - Search) [count: 0] Visit from: https://www.bing.com/?toWww=1&redig=D95F100F993743B991E594AB2AD1DAEC (Bing) Visit count: 2 Type: [FORM_SUBMIT - A form the user has submitted values to] (URL not typed directly)",
+            "test_event": [
+                {
+                    "type": "WEBHIST",
+                    "evidence": "bing\\.com/search"
+                }
+            ],
+            "provenance": {
+                "line_number": 1001,
+                "raw_entry": [
+                    "2023-12-26 00:35:56.655862+00:00",
+                    "Last Visited Time",
+                    "WEBHIST",
+                    "Chrome History",
+                    "https://www.bing.com/search?form=&q=mozilla+firefox+download&form=QBLH&sp=-1&lq=0&pq=mozilla+firefox+download&sc=10-24&qs=n&sk=&cvid=4310A5E6B26643B68C7A27F33D766947&ghsh=0&ghacc=0&ghpl= (mozilla firefox download - Search) [count: 0] Visit from: https://www.bing.com/?toWww=1&redig=D95F100F993743B991E594AB2AD1DAEC (Bing) Visit count: 2 Type: [FORM_SUBMIT - A form the user has submitted values to] (URL not typed directly)",
+                    "sqlite/chrome_27_history",
+                    "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\History",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    }
+}

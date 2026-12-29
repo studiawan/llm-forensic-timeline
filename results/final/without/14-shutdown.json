@@ -1,0 +1,819 @@
+{
+    "event-0": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:48:16.119984+00:00",
+        "date_time_max": "2023-12-26 00:48:16.119984+00:00",
+        "evidence_source": "Registry Key",
+        "type": "Windows Shutdown",
+        "description": "[HKEY_LOCAL_MACHINE\\System\\ControlSet001\\Control\\Diagnostics\\Performance] ActiveShutdownDCL: [REG_SZ] C:\\Windows\\System32\\WDI\\LogFiles\\WdiContextLog.etl.003 DisableDiagnosticTracing: [REG_DWORD_LE] 0",
+        "category": "Shutdown",
+        "plugin": "winreg/winreg_default",
+        "files": "NTFS:\\Windows\\System32\\config\\SYSTEM",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "0",
+                "raw_entry": [
+                    "2023-12-26 00:48:16.119984+00:00",
+                    "Content Modification Time",
+                    "REG",
+                    "Registry Key",
+                    "[HKEY_LOCAL_MACHINE\\System\\ControlSet001\\Control\\Diagnostics\\Performance] ActiveShutdownDCL: [REG_SZ] C:\\Windows\\System32\\WDI\\LogFiles\\WdiContextLog.etl.003 DisableDiagnosticTracing: [REG_DWORD_LE] 0",
+                    "winreg/winreg_default",
+                    "NTFS:\\Windows\\System32\\config\\SYSTEM",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event-1": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:48:16.135760+00:00",
+        "date_time_max": "2023-12-26 00:48:16.135760+00:00",
+        "evidence_source": "NTFS USN change",
+        "type": "Windows Shutdown",
+        "description": "ShutdownPerfDiagLogger.etl File reference: 133003-4 Parent file reference: 4708-1 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION  USN_REASON_BASIC_INFO_CHANGE",
+        "category": "Shutdown",
+        "plugin": "usnjrnl",
+        "files": "NTFS:\\$Extend\\$UsnJrnl:$J",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "1",
+                "raw_entry": [
+                    "2023-12-26 00:48:16.135760+00:00",
+                    "Metadata Modification Time",
+                    "FILE",
+                    "NTFS USN change",
+                    "ShutdownPerfDiagLogger.etl File reference: 133003-4 Parent file reference: 4708-1 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION  USN_REASON_BASIC_INFO_CHANGE",
+                    "usnjrnl",
+                    "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event-2": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:48:16.135760+00:00",
+        "date_time_max": "2023-12-26 00:48:16.135760+00:00",
+        "evidence_source": "NTFS USN change",
+        "type": "Windows Shutdown",
+        "description": "ShutdownPerfDiagLogger.etl File reference: 133003-4 Parent file reference: 4708-1 Update source:  Update reason: USN_REASON_DATA_TRUNCATION",
+        "category": "Shutdown",
+        "plugin": "usnjrnl",
+        "files": "NTFS:\\$Extend\\$UsnJrnl:$J",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "2",
+                "raw_entry": [
+                    "2023-12-26 00:48:16.135760+00:00",
+                    "Metadata Modification Time",
+                    "FILE",
+                    "NTFS USN change",
+                    "ShutdownPerfDiagLogger.etl File reference: 133003-4 Parent file reference: 4708-1 Update source:  Update reason: USN_REASON_DATA_TRUNCATION",
+                    "usnjrnl",
+                    "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event-3": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:48:16.135760+00:00",
+        "date_time_max": "2023-12-26 00:48:16.135760+00:00",
+        "evidence_source": "NTFS USN change",
+        "type": "Windows Shutdown",
+        "description": "ShutdownPerfDiagLogger.etl File reference: 133003-4 Parent file reference: 4708-1 Update source:  Update reason: USN_REASON_DATA_TRUNCATION  USN_REASON_BASIC_INFO_CHANGE",
+        "category": "Shutdown",
+        "plugin": "usnjrnl",
+        "files": "NTFS:\\$Extend\\$UsnJrnl:$J",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "3",
+                "raw_entry": [
+                    "2023-12-26 00:48:16.135760+00:00",
+                    "Metadata Modification Time",
+                    "FILE",
+                    "NTFS USN change",
+                    "ShutdownPerfDiagLogger.etl File reference: 133003-4 Parent file reference: 4708-1 Update source:  Update reason: USN_REASON_DATA_TRUNCATION  USN_REASON_BASIC_INFO_CHANGE",
+                    "usnjrnl",
+                    "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event-4": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:48:16.151380+00:00",
+        "date_time_max": "2023-12-26 00:48:16.151380+00:00",
+        "evidence_source": "Registry Key",
+        "type": "Windows Shutdown",
+        "description": "[HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Reliability\\shutdown] ReasonCode: [REG_DWORD_LE] 0",
+        "category": "Shutdown",
+        "plugin": "winreg/winreg_default",
+        "files": "NTFS:\\Windows\\System32\\config\\SOFTWARE",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "4",
+                "raw_entry": [
+                    "2023-12-26 00:48:16.151380+00:00",
+                    "Content Modification Time",
+                    "REG",
+                    "Registry Key",
+                    "[HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Reliability\\shutdown] ReasonCode: [REG_DWORD_LE] 0",
+                    "winreg/winreg_default",
+                    "NTFS:\\Windows\\System32\\config\\SOFTWARE",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event-5": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:48:16.151380+00:00",
+        "date_time_max": "2023-12-26 00:48:16.151380+00:00",
+        "evidence_source": "WinEVTX",
+        "type": "Windows Shutdown",
+        "description": "[1074 / 0x0432] Provider identifier: {b0aa8734-56f7-41cc-b2f4-de228e98b946} Source Name: User32 Strings: ['C:\\\\Windows\\\\System32\\\\RuntimeBroker.exe (WINDEV2311EVAL)'  'WINDEV2311EVAL'  'Other (Unplanned)'  '0x0'  'power off'  None  'WINDEV2311EVAL\\\\User'] Computer Name: WinDev2311Eval Record Number: 1896 Event Level: 4",
+        "category": "Shutdown",
+        "plugin": "winevtx",
+        "files": "NTFS:\\Windows\\System32\\winevt\\Logs\\System.evtx",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "5",
+                "raw_entry": [
+                    "2023-12-26 00:48:16.151380+00:00",
+                    "Content Modification Time",
+                    "EVT",
+                    "WinEVTX",
+                    "[1074 / 0x0432] Provider identifier: {b0aa8734-56f7-41cc-b2f4-de228e98b946} Source Name: User32 Strings: ['C:\\\\Windows\\\\System32\\\\RuntimeBroker.exe (WINDEV2311EVAL)'  'WINDEV2311EVAL'  'Other (Unplanned)'  '0x0'  'power off'  None  'WINDEV2311EVAL\\\\User'] Computer Name: WinDev2311Eval Record Number: 1896 Event Level: 4",
+                    "winevtx",
+                    "NTFS:\\Windows\\System32\\winevt\\Logs\\System.evtx",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event-6": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:48:16.151380+00:00",
+        "date_time_max": "2023-12-26 00:48:16.151380+00:00",
+        "evidence_source": "WinEVTX",
+        "type": "Windows Shutdown",
+        "description": "[1074 / 0x0432] Provider identifier: {b0aa8734-56f7-41cc-b2f4-de228e98b946} Source Name: User32 Strings: ['C:\\\\Windows\\\\System32\\\\RuntimeBroker.exe (WINDEV2311EVAL)'  'WINDEV2311EVAL'  'Other (Unplanned)'  '0x0'  'power off'  None  'WINDEV2311EVAL\\\\User'] Computer Name: WinDev2311Eval Record Number: 1896 Event Level: 4",
+        "category": "Shutdown",
+        "plugin": "winevtx",
+        "files": "NTFS:\\Windows\\System32\\winevt\\Logs\\System.evtx",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "6",
+                "raw_entry": [
+                    "2023-12-26 00:48:16.151380+00:00",
+                    "Creation Time",
+                    "EVT",
+                    "WinEVTX",
+                    "[1074 / 0x0432] Provider identifier: {b0aa8734-56f7-41cc-b2f4-de228e98b946} Source Name: User32 Strings: ['C:\\\\Windows\\\\System32\\\\RuntimeBroker.exe (WINDEV2311EVAL)'  'WINDEV2311EVAL'  'Other (Unplanned)'  '0x0'  'power off'  None  'WINDEV2311EVAL\\\\User'] Computer Name: WinDev2311Eval Record Number: 1896 Event Level: 4",
+                    "winevtx",
+                    "NTFS:\\Windows\\System32\\winevt\\Logs\\System.evtx",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event-7": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:48:22.517698+00:00",
+        "date_time_max": "2023-12-26 00:48:22.517698+00:00",
+        "evidence_source": "File stat",
+        "type": "Windows Shutdown",
+        "description": "NTFS:\\Windows\\System32\\Windows.UI.BlockedShutdown.dll Type: file",
+        "category": "Shutdown",
+        "plugin": "filestat",
+        "files": "NTFS:\\Windows\\System32\\Windows.UI.BlockedShutdown.dll",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "7",
+                "raw_entry": [
+                    "2023-12-26 00:48:22.517698+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Windows\\System32\\Windows.UI.BlockedShutdown.dll Type: file",
+                    "filestat",
+                    "NTFS:\\Windows\\System32\\Windows.UI.BlockedShutdown.dll",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event-8": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:48:22.517698+00:00",
+        "date_time_max": "2023-12-26 00:48:22.517698+00:00",
+        "evidence_source": "File stat",
+        "type": "Windows Shutdown",
+        "description": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-u..kedshutdown-library_31bf3856ad364e35_10.0.22621.1_none_f9c77629fd98bf20\\Windows.UI.BlockedShutdown.dll Type: file",
+        "category": "Shutdown",
+        "plugin": "filestat",
+        "files": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-u..kedshutdown-library_31bf3856ad364e35_10.0.22621.1_none_f9c77629fd98bf20\\Windows.UI.BlockedShutdown.dll",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "8",
+                "raw_entry": [
+                    "2023-12-26 00:48:22.517698+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-u..kedshutdown-library_31bf3856ad364e35_10.0.22621.1_none_f9c77629fd98bf20\\Windows.UI.BlockedShutdown.dll Type: file",
+                    "filestat",
+                    "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-u..kedshutdown-library_31bf3856ad364e35_10.0.22621.1_none_f9c77629fd98bf20\\Windows.UI.BlockedShutdown.dll",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event-9": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:48:22.627500+00:00",
+        "date_time_max": "2023-12-26 00:48:22.627500+00:00",
+        "evidence_source": "File stat",
+        "type": "Windows Shutdown",
+        "description": "NTFS:\\Windows\\SystemResources\\Windows.UI.BlockedShutdown Type: directory",
+        "category": "Shutdown",
+        "plugin": "filestat",
+        "files": "NTFS:\\Windows\\SystemResources\\Windows.UI.BlockedShutdown",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "9",
+                "raw_entry": [
+                    "2023-12-26 00:48:22.627500+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Windows\\SystemResources\\Windows.UI.BlockedShutdown Type: directory",
+                    "filestat",
+                    "NTFS:\\Windows\\SystemResources\\Windows.UI.BlockedShutdown",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event-10": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:48:22.627500+00:00",
+        "date_time_max": "2023-12-26 00:48:22.627500+00:00",
+        "evidence_source": "File stat",
+        "type": "Windows Shutdown",
+        "description": "NTFS:\\Windows\\SystemResources\\Windows.UI.BlockedShutdown\\Windows.UI.BlockedShutdown.pri Type: file",
+        "category": "Shutdown",
+        "plugin": "filestat",
+        "files": "NTFS:\\Windows\\SystemResources\\Windows.UI.BlockedShutdown\\Windows.UI.BlockedShutdown.pri",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "10",
+                "raw_entry": [
+                    "2023-12-26 00:48:22.627500+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Windows\\SystemResources\\Windows.UI.BlockedShutdown\\Windows.UI.BlockedShutdown.pri Type: file",
+                    "filestat",
+                    "NTFS:\\Windows\\SystemResources\\Windows.UI.BlockedShutdown\\Windows.UI.BlockedShutdown.pri",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event-11": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:48:22.627500+00:00",
+        "date_time_max": "2023-12-26 00:48:22.627500+00:00",
+        "evidence_source": "File stat",
+        "type": "Windows Shutdown",
+        "description": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-u..kedshutdown-library_31bf3856ad364e35_10.0.22621.1_none_f9c77629fd98bf20\\Windows.UI.BlockedShutdown.pri Type: file",
+        "category": "Shutdown",
+        "plugin": "filestat",
+        "files": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-u..kedshutdown-library_31bf3856ad364e35_10.0.22621.1_none_f9c77629fd98bf20\\Windows.UI.BlockedShutdown.pri",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "11",
+                "raw_entry": [
+                    "2023-12-26 00:48:22.627500+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-u..kedshutdown-library_31bf3856ad364e35_10.0.22621.1_none_f9c77629fd98bf20\\Windows.UI.BlockedShutdown.pri Type: file",
+                    "filestat",
+                    "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-u..kedshutdown-library_31bf3856ad364e35_10.0.22621.1_none_f9c77629fd98bf20\\Windows.UI.BlockedShutdown.pri",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event-12": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:48:22.651500+00:00",
+        "date_time_max": "2023-12-26 00:48:22.651500+00:00",
+        "evidence_source": "File stat",
+        "type": "Windows Shutdown",
+        "description": "NTFS:\\Windows\\SystemResources\\Windows.UI.BlockedShutdown\\pris Type: directory",
+        "category": "Shutdown",
+        "plugin": "filestat",
+        "files": "NTFS:\\Windows\\SystemResources\\Windows.UI.BlockedShutdown\\pris",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "12",
+                "raw_entry": [
+                    "2023-12-26 00:48:22.651500+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Windows\\SystemResources\\Windows.UI.BlockedShutdown\\pris Type: directory",
+                    "filestat",
+                    "NTFS:\\Windows\\SystemResources\\Windows.UI.BlockedShutdown\\pris",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event-13": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:48:22.800072+00:00",
+        "date_time_max": "2023-12-26 00:48:22.800072+00:00",
+        "evidence_source": "Registry Key",
+        "type": "Windows Shutdown",
+        "description": "[HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Shutdown] CleanShutdown: [REG_DWORD_LE] 1",
+        "category": "Shutdown",
+        "plugin": "winreg/winreg_default",
+        "files": "NTFS:\\Users\\User\\NTUSER.DAT",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "13",
+                "raw_entry": [
+                    "2023-12-26 00:48:22.800072+00:00",
+                    "Content Modification Time",
+                    "REG",
+                    "Registry Key",
+                    "[HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Shutdown] CleanShutdown: [REG_DWORD_LE] 1",
+                    "winreg/winreg_default",
+                    "NTFS:\\Users\\User\\NTUSER.DAT",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event-14": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:48:22.981178+00:00",
+        "date_time_max": "2023-12-26 00:48:22.981178+00:00",
+        "evidence_source": "File stat",
+        "type": "Windows Shutdown",
+        "description": "NTFS:\\Windows\\SystemResources\\Windows.UI.BlockedShutdown\\pris\\Windows.UI.BlockedShutdown.en-US.pri Type: file",
+        "category": "Shutdown",
+        "plugin": "filestat",
+        "files": "NTFS:\\Windows\\SystemResources\\Windows.UI.BlockedShutdown\\pris\\Windows.UI.BlockedShutdown.en-US.pri",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "14",
+                "raw_entry": [
+                    "2023-12-26 00:48:22.981178+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Windows\\SystemResources\\Windows.UI.BlockedShutdown\\pris\\Windows.UI.BlockedShutdown.en-US.pri Type: file",
+                    "filestat",
+                    "NTFS:\\Windows\\SystemResources\\Windows.UI.BlockedShutdown\\pris\\Windows.UI.BlockedShutdown.en-US.pri",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event-15": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:48:22.981178+00:00",
+        "date_time_max": "2023-12-26 00:48:22.981178+00:00",
+        "evidence_source": "File stat",
+        "type": "Windows Shutdown",
+        "description": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-u..n-library.resources_31bf3856ad364e35_10.0.22621.1_en-us_ab1157a85948d4e1\\Windows.UI.BlockedShutdown.en-US.pri Type: file",
+        "category": "Shutdown",
+        "plugin": "filestat",
+        "files": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-u..n-library.resources_31bf3856ad364e35_10.0.22621.1_en-us_ab1157a85948d4e1\\Windows.UI.BlockedShutdown.en-US.pri",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "15",
+                "raw_entry": [
+                    "2023-12-26 00:48:22.981178+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-u..n-library.resources_31bf3856ad364e35_10.0.22621.1_en-us_ab1157a85948d4e1\\Windows.UI.BlockedShutdown.en-US.pri Type: file",
+                    "filestat",
+                    "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-u..n-library.resources_31bf3856ad364e35_10.0.22621.1_en-us_ab1157a85948d4e1\\Windows.UI.BlockedShutdown.en-US.pri",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event-16": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:48:22.981178+00:00",
+        "date_time_max": "2023-12-26 00:48:22.981178+00:00",
+        "evidence_source": "File stat",
+        "type": "Windows Shutdown",
+        "description": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-u..n-library.resources_31bf3856ad364e35_10.0.22621.2506_en-us_2955f18be12a2ca3\\Windows.UI.BlockedShutdown.en-US.pri Type: file",
+        "category": "Shutdown",
+        "plugin": "filestat",
+        "files": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-u..n-library.resources_31bf3856ad364e35_10.0.22621.2506_en-us_2955f18be12a2ca3\\Windows.UI.BlockedShutdown.en-US.pri",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "16",
+                "raw_entry": [
+                    "2023-12-26 00:48:22.981178+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-u..n-library.resources_31bf3856ad364e35_10.0.22621.2506_en-us_2955f18be12a2ca3\\Windows.UI.BlockedShutdown.en-US.pri Type: file",
+                    "filestat",
+                    "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-u..n-library.resources_31bf3856ad364e35_10.0.22621.2506_en-us_2955f18be12a2ca3\\Windows.UI.BlockedShutdown.en-US.pri",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event-17": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:48:26.879365+00:00",
+        "date_time_max": "2023-12-26 00:48:26.879365+00:00",
+        "evidence_source": "File stat",
+        "type": "Windows Shutdown",
+        "description": "NTFS:\\Windows\\System32\\en-US\\ShutdownUX.dll.mui Type: file",
+        "category": "Shutdown",
+        "plugin": "filestat",
+        "files": "NTFS:\\Windows\\System32\\en-US\\ShutdownUX.dll.mui",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "17",
+                "raw_entry": [
+                    "2023-12-26 00:48:26.879365+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Windows\\System32\\en-US\\ShutdownUX.dll.mui Type: file",
+                    "filestat",
+                    "NTFS:\\Windows\\System32\\en-US\\ShutdownUX.dll.mui",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    },
+    "event-18": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:48:26.879365+00:00",
+        "date_time_max": "2023-12-26 00:48:26.879365+00:00",
+        "evidence_source": "File stat",
+        "type": "Windows Shutdown",
+        "description": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-shutdownux.resources_31bf3856ad364e35_10.0.22621.1_en-us_e24f89afc05feee1\\ShutdownUX.dll.mui Type: file",
+        "category": "Shutdown",
+        "plugin": "filestat",
+        "files": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-shutdownux.resources_31bf3856ad364e35_10.0.22621.1_en-us_e24f89afc05feee1\\ShutdownUX.dll.mui",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": ""
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "18",
+                "raw_entry": [
+                    "2023-12-26 00:48:26.879365+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-shutdownux.resources_31bf3856ad364e35_10.0.22621.1_en-us_e24f89afc05feee1\\ShutdownUX.dll.mui Type: file",
+                    "filestat",
+                    "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-shutdownux.resources_31bf3856ad364e35_10.0.22621.1_en-us_e24f89afc05feee1\\ShutdownUX.dll.mui",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    }
+}

@@ -1,6 +1,36 @@
 Changelog
 =========
 
+Unreleased
+----------
+
+* Moved ``run`` from the Assistants API, which OpenAI shut down on August 26,
+  2026, to the Responses API. ``create_assistant`` and ``wait_for_run`` became
+  ``create_response`` and ``wait_for_response``.
+* ``run`` now names each answer after its timeline, so the answers of different
+  timelines no longer overwrite each other and match their ground truth.
+* ``run`` also saves an answer file that the model generated without linking to
+  it, and warns when a timeline yields no answer file.
+* ``run`` keeps one container per timeline and continues an answer that the API
+  cut off after a code run, because the model has not seen the output yet.
+* A prompt can provide additional knowledge through ``files`` and ``context``,
+  and ``instructions`` and ``output_format`` became optional.
+  ``prompt-with-knowledge/`` holds the prompt of Fig. 2 of the paper.
+* ``run`` follows the conversation of the paper more closely. ``files`` are
+  attached to the persona and the timeline to the task, every file keeps its own
+  name in the container, and a task that yields no usable answer is regenerated
+  up to three times, like the "Refresh" button of ChatGPT.
+* The ``llm`` extra now requires ``openai`` 1.83.0 or newer.
+* ``src/evaluation-list.py`` and the examples in the documentation use the
+  directories of this project, ``dataset/`` and ``results/final/``.
+* The Docker image includes ``prompt-with-knowledge/`` and never ``src/.env``.
+* Fixed ``run`` failing with a ``TypeError`` on prompts whose ``output_format``
+  is a JSON object.
+* Fixed ``evaluate`` scoring only the first event of an answer that is a list
+  while the ground truth is an object. The scores of such answers change.
+* Fixed ``evaluate`` running out of memory on long entries. ROUGE-L now needs
+  memory proportional to the text length, and its scores are unchanged.
+
 0.0.2
 -----
 

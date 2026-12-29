@@ -80,6 +80,32 @@ def test_load_json_pair_truncates_an_over_long_answer(tmp_path):
     assert len(predictions) == len(references) == 1
 
 
+def test_load_json_pair_compares_a_whole_list_with_an_object_of_events(tmp_path):
+    groundtruth = {"0": {"id": 1}, "1": {"id": 2}}
+    answer = [{"id": 1}, {"id": 2}, {"id": 3}]
+    (tmp_path / "gt.json").write_text(json.dumps(groundtruth))
+    (tmp_path / "llm.json").write_text(json.dumps(answer))
+
+    predictions, references = load_json_pair(
+        str(tmp_path / "gt.json"), str(tmp_path / "llm.json")
+    )
+
+    assert predictions == [json.dumps(answer)]
+    assert references == [json.dumps(groundtruth)]
+
+
+def test_load_json_pair_unwraps_a_list_holding_one_event(tmp_path):
+    event = {"id": 1002, "type": "Shutdown time"}
+    (tmp_path / "gt.json").write_text(json.dumps(event))
+    (tmp_path / "llm.json").write_text(json.dumps([event]))
+
+    predictions, references = load_json_pair(
+        str(tmp_path / "gt.json"), str(tmp_path / "llm.json")
+    )
+
+    assert predictions == references == [json.dumps(event)]
+
+
 def test_load_json_pair_returns_none_when_the_answer_is_missing(tmp_path):
     (tmp_path / "gt.json").write_text("[]")
 

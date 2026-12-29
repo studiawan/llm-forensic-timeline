@@ -1,0 +1,2732 @@
+{
+    "0": {
+        "id": 15,
+        "date_time_min": "2023-12-26 00:38:43.316782+00:00",
+        "date_time_max": "2023-12-26 00:38:43.316782+00:00",
+        "evidence_source": "NTFS:\\Program Files\\WindowsApps\\MicrosoftWindows.Client.WebExperience_423.29700.0.0_x64__cw5n1h2txyewy\\Dashboard\\Widgets.exe Type: file",
+        "type": "Program opened",
+        "description": "A Windows program Widgets.exe was opened",
+        "category": "System",
+        "plugin": "FILE-File stat-filestat",
+        "files": "NTFS:\\Program Files\\WindowsApps\\MicrosoftWindows.Client.WebExperience_423.29700.0.0_x64__cw5n1h2txyewy\\Dashboard\\Widgets.exe",
+        "keys": {
+            "Program name": "Widgets.exe"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 10,
+                    "date_time_min": "2023-12-26 00:38:43.279771+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\Settings\\settings.dat",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\Settings\\settings.dat Type: file",
+                    "provenance": {
+                        "line_number": 10,
+                        "raw_entry": [
+                            "2023-12-26 00:38:43.279771+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\Settings\\settings.dat Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\Settings\\settings.dat",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 11,
+                    "date_time_min": "2023-12-26 00:38:43.289402+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "settings.dat File reference: 244179-3 Parent file reference: 244172-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE  USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE  USN_REASON_SECURITY_CHANGE  USN_REASON_BASIC_INFO_CHANGE",
+                    "provenance": {
+                        "line_number": 11,
+                        "raw_entry": [
+                            "2023-12-26 00:38:43.289402+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "settings.dat File reference: 244179-3 Parent file reference: 244172-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE  USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE  USN_REASON_SECURITY_CHANGE  USN_REASON_BASIC_INFO_CHANGE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 12,
+                    "date_time_min": "2023-12-26 00:38:43.289402+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "settings.dat File reference: 244179-3 Parent file reference: 244172-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE  USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE  USN_REASON_SECURITY_CHANGE  USN_REASON_BASIC_INFO_CHANGE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 12,
+                        "raw_entry": [
+                            "2023-12-26 00:38:43.289402+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "settings.dat File reference: 244179-3 Parent file reference: 244172-3 Update source:  Update reason: USN_REASON_DATA_OVERWRITE  USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE  USN_REASON_SECURITY_CHANGE  USN_REASON_BASIC_INFO_CHANGE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 13,
+                    "date_time_min": "2023-12-26 00:38:43.297522+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "b1424b87129cfbe5_0 File reference: 168256-6 Parent file reference: 147743-6 Update source:  Update reason: USN_REASON_DATA_OVERWRITE",
+                    "provenance": {
+                        "line_number": 13,
+                        "raw_entry": [
+                            "2023-12-26 00:38:43.297522+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "b1424b87129cfbe5_0 File reference: 168256-6 Parent file reference: 147743-6 Update source:  Update reason: USN_REASON_DATA_OVERWRITE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 14,
+                    "date_time_min": "2023-12-26 00:38:43.297522+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "b1424b87129cfbe5_0 File reference: 168256-6 Parent file reference: 147743-6 Update source:  Update reason: USN_REASON_DATA_OVERWRITE  USN_REASON_DATA_EXTEND",
+                    "provenance": {
+                        "line_number": 14,
+                        "raw_entry": [
+                            "2023-12-26 00:38:43.297522+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "b1424b87129cfbe5_0 File reference: 168256-6 Parent file reference: 147743-6 Update source:  Update reason: USN_REASON_DATA_OVERWRITE  USN_REASON_DATA_EXTEND",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 16,
+                    "date_time_min": "2023-12-26 00:38:43.322733+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "DIPS-journal File reference: 164403-10 Parent file reference: 146982-6 Update source:  Update reason: USN_REASON_DATA_EXTEND",
+                    "provenance": {
+                        "line_number": 16,
+                        "raw_entry": [
+                            "2023-12-26 00:38:43.322733+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "DIPS-journal File reference: 164403-10 Parent file reference: 146982-6 Update source:  Update reason: USN_REASON_DATA_EXTEND",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 17,
+                    "date_time_min": "2023-12-26 00:38:43.437517+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Nurturing\\campaign_history",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Nurturing\\campaign_history Type: file",
+                    "provenance": {
+                        "line_number": 17,
+                        "raw_entry": [
+                            "2023-12-26 00:38:43.437517+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Nurturing\\campaign_history Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Nurturing\\campaign_history",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 18,
+                    "date_time_min": "2023-12-26 00:38:43.440500+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Nurturing\\campaign_history",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Nurturing\\campaign_history Type: file",
+                    "provenance": {
+                        "line_number": 18,
+                        "raw_entry": [
+                            "2023-12-26 00:38:43.440500+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Nurturing\\campaign_history Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Nurturing\\campaign_history",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 19,
+                    "date_time_min": "2023-12-26 00:38:43.598606+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState Type: directory",
+                    "provenance": {
+                        "line_number": 19,
+                        "raw_entry": [
+                            "2023-12-26 00:38:43.598606+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 20,
+                    "date_time_min": "2023-12-26 00:38:43.674733+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Code Cache\\js\\53daf491d305d20d_0",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Code Cache\\js\\53daf491d305d20d_0 Type: file",
+                    "provenance": {
+                        "line_number": 20,
+                        "raw_entry": [
+                            "2023-12-26 00:38:43.674733+00:00",
+                            "Creation Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Code Cache\\js\\53daf491d305d20d_0 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Code Cache\\js\\53daf491d305d20d_0",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 15,
+            "description": "Program Widgets.exe was opened from NTFS:\\Program Files\\WindowsApps\\MicrosoftWindows.Client.WebExperience_423.29700.0.0_x64__cw5n1h2txyewy\\Dashboard\\Widgets.exe",
+            "test_event": {
+                "type": "Last Access Time-FILE",
+                "evidence": "NTFS:\\\\.*\\.exe.*Type:\\s*file"
+            },
+            "provenance": {
+                "line_number": 15,
+                "raw_entry": [
+                    "2023-12-26 00:38:43.316782+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Program Files\\WindowsApps\\MicrosoftWindows.Client.WebExperience_423.29700.0.0_x64__cw5n1h2txyewy\\Dashboard\\Widgets.exe Type: file",
+                    "filestat",
+                    "NTFS:\\Program Files\\WindowsApps\\MicrosoftWindows.Client.WebExperience_423.29700.0.0_x64__cw5n1h2txyewy\\Dashboard\\Widgets.exe",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "1": {
+        "id": 939,
+        "date_time_min": "2023-12-26 00:38:55.593402+00:00",
+        "date_time_max": "2023-12-26 00:38:55.593402+00:00",
+        "evidence_source": "NTFS:\\Windows\\System32\\en-US\\fsquirt.exe.mui Type: file",
+        "type": "Program opened",
+        "description": "A Windows program fsquirt.exe was opened",
+        "category": "System",
+        "plugin": "FILE-File stat-filestat",
+        "files": "NTFS:\\Windows\\System32\\en-US\\fsquirt.exe.mui",
+        "keys": {
+            "Program name": "fsquirt.exe"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 934,
+                    "date_time_min": "2023-12-26 00:38:54.841574+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "45e010735d5dff527a5d5f18914d6233762cc3796585a96d0219977d14c087f7 File reference: 134445-4 Parent file reference: 132995-3 Update source:  Update reason: USN_REASON_RENAME_OLD_NAME",
+                    "provenance": {
+                        "line_number": 934,
+                        "raw_entry": [
+                            "2023-12-26 00:38:54.841574+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "45e010735d5dff527a5d5f18914d6233762cc3796585a96d0219977d14c087f7 File reference: 134445-4 Parent file reference: 132995-3 Update source:  Update reason: USN_REASON_RENAME_OLD_NAME",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 935,
+                    "date_time_min": "2023-12-26 00:38:55.158226+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "23209c1cd126cc9eea19eb6da5f239b83668ae4f8c5d5335c1f91b9db9cd7d77 File reference: 134439-4 Parent file reference: 132697-4 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME",
+                    "provenance": {
+                        "line_number": 935,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.158226+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "23209c1cd126cc9eea19eb6da5f239b83668ae4f8c5d5335c1f91b9db9cd7d77 File reference: 134439-4 Parent file reference: 132697-4 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 936,
+                    "date_time_min": "2023-12-26 00:38:55.158226+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "23209c1cd126cc9eea19eb6da5f239b83668ae4f8c5d5335c1f91b9db9cd7d77 File reference: 134439-4 Parent file reference: 132697-4 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 936,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.158226+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "23209c1cd126cc9eea19eb6da5f239b83668ae4f8c5d5335c1f91b9db9cd7d77 File reference: 134439-4 Parent file reference: 132697-4 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 937,
+                    "date_time_min": "2023-12-26 00:38:55.158226+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "23209c1cd126cc9eea19eb6da5f239b83668ae4f8c5d5335c1f91b9db9cd7d77 File reference: 134439-4 Parent file reference: 132995-3 Update source:  Update reason: USN_REASON_RENAME_OLD_NAME",
+                    "provenance": {
+                        "line_number": 937,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.158226+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "23209c1cd126cc9eea19eb6da5f239b83668ae4f8c5d5335c1f91b9db9cd7d77 File reference: 134439-4 Parent file reference: 132995-3 Update source:  Update reason: USN_REASON_RENAME_OLD_NAME",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 938,
+                    "date_time_min": "2023-12-26 00:38:55.546122+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Roaming\\Microsoft\\Windows\\SendTo\\Desktop.ini",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Roaming\\Microsoft\\Windows\\SendTo\\Desktop.ini Type: file",
+                    "provenance": {
+                        "line_number": 938,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.546122+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Roaming\\Microsoft\\Windows\\SendTo\\Desktop.ini Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Roaming\\Microsoft\\Windows\\SendTo\\Desktop.ini",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 940,
+                    "date_time_min": "2023-12-26 00:38:55.593402+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\WinSxS\\amd64_bth-user.resources_31bf3856ad364e35_10.0.22621.1_en-us_c85042866cabc0bf\\fsquirt.exe.mui",
+                    "evidence": "NTFS:\\Windows\\WinSxS\\amd64_bth-user.resources_31bf3856ad364e35_10.0.22621.1_en-us_c85042866cabc0bf\\fsquirt.exe.mui Type: file",
+                    "provenance": {
+                        "line_number": 940,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.593402+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_bth-user.resources_31bf3856ad364e35_10.0.22621.1_en-us_c85042866cabc0bf\\fsquirt.exe.mui Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_bth-user.resources_31bf3856ad364e35_10.0.22621.1_en-us_c85042866cabc0bf\\fsquirt.exe.mui",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 941,
+                    "date_time_min": "2023-12-26 00:38:55.736879+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\SysWOW64\\en-US\\sendmail.dll.mui",
+                    "evidence": "NTFS:\\Windows\\SysWOW64\\en-US\\sendmail.dll.mui Type: file",
+                    "provenance": {
+                        "line_number": 941,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.736879+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\SysWOW64\\en-US\\sendmail.dll.mui Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\SysWOW64\\en-US\\sendmail.dll.mui",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 942,
+                    "date_time_min": "2023-12-26 00:38:55.736879+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\System32\\en-US\\sendmail.dll.mui",
+                    "evidence": "NTFS:\\Windows\\System32\\en-US\\sendmail.dll.mui Type: file",
+                    "provenance": {
+                        "line_number": 942,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.736879+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\System32\\en-US\\sendmail.dll.mui Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\System32\\en-US\\sendmail.dll.mui",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 943,
+                    "date_time_min": "2023-12-26 00:38:55.736879+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-sendmail.resources_31bf3856ad364e35_10.0.22621.1_en-us_51088eee760d7be9\\sendmail.dll.mui",
+                    "evidence": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-sendmail.resources_31bf3856ad364e35_10.0.22621.1_en-us_51088eee760d7be9\\sendmail.dll.mui Type: file",
+                    "provenance": {
+                        "line_number": 943,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.736879+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-sendmail.resources_31bf3856ad364e35_10.0.22621.1_en-us_51088eee760d7be9\\sendmail.dll.mui Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-sendmail.resources_31bf3856ad364e35_10.0.22621.1_en-us_51088eee760d7be9\\sendmail.dll.mui",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 944,
+                    "date_time_min": "2023-12-26 00:38:55.736879+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\WinSxS\\wow64_microsoft-windows-sendmail.resources_31bf3856ad364e35_10.0.22621.1_en-us_5b5d3940aa6e3de4\\sendmail.dll.mui",
+                    "evidence": "NTFS:\\Windows\\WinSxS\\wow64_microsoft-windows-sendmail.resources_31bf3856ad364e35_10.0.22621.1_en-us_5b5d3940aa6e3de4\\sendmail.dll.mui Type: file",
+                    "provenance": {
+                        "line_number": 944,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.736879+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\WinSxS\\wow64_microsoft-windows-sendmail.resources_31bf3856ad364e35_10.0.22621.1_en-us_5b5d3940aa6e3de4\\sendmail.dll.mui Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\WinSxS\\wow64_microsoft-windows-sendmail.resources_31bf3856ad364e35_10.0.22621.1_en-us_5b5d3940aa6e3de4\\sendmail.dll.mui",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 939,
+            "description": "Program fsquirt.exe was opened from NTFS:\\Windows\\System32\\en-US\\fsquirt.exe.mui",
+            "test_event": {
+                "type": "Last Access Time-FILE",
+                "evidence": "NTFS:\\\\.*\\.exe.*Type:\\s*file"
+            },
+            "provenance": {
+                "line_number": 939,
+                "raw_entry": [
+                    "2023-12-26 00:38:55.593402+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Windows\\System32\\en-US\\fsquirt.exe.mui Type: file",
+                    "filestat",
+                    "NTFS:\\Windows\\System32\\en-US\\fsquirt.exe.mui",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "2": {
+        "id": 940,
+        "date_time_min": "2023-12-26 00:38:55.593402+00:00",
+        "date_time_max": "2023-12-26 00:38:55.593402+00:00",
+        "evidence_source": "NTFS:\\Windows\\WinSxS\\amd64_bth-user.resources_31bf3856ad364e35_10.0.22621.1_en-us_c85042866cabc0bf\\fsquirt.exe.mui Type: file",
+        "type": "Program opened",
+        "description": "A Windows program fsquirt.exe was opened",
+        "category": "System",
+        "plugin": "FILE-File stat-filestat",
+        "files": "NTFS:\\Windows\\WinSxS\\amd64_bth-user.resources_31bf3856ad364e35_10.0.22621.1_en-us_c85042866cabc0bf\\fsquirt.exe.mui",
+        "keys": {
+            "Program name": "fsquirt.exe"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 935,
+                    "date_time_min": "2023-12-26 00:38:55.158226+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "23209c1cd126cc9eea19eb6da5f239b83668ae4f8c5d5335c1f91b9db9cd7d77 File reference: 134439-4 Parent file reference: 132697-4 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME",
+                    "provenance": {
+                        "line_number": 935,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.158226+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "23209c1cd126cc9eea19eb6da5f239b83668ae4f8c5d5335c1f91b9db9cd7d77 File reference: 134439-4 Parent file reference: 132697-4 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 936,
+                    "date_time_min": "2023-12-26 00:38:55.158226+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "23209c1cd126cc9eea19eb6da5f239b83668ae4f8c5d5335c1f91b9db9cd7d77 File reference: 134439-4 Parent file reference: 132697-4 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 936,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.158226+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "23209c1cd126cc9eea19eb6da5f239b83668ae4f8c5d5335c1f91b9db9cd7d77 File reference: 134439-4 Parent file reference: 132697-4 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 937,
+                    "date_time_min": "2023-12-26 00:38:55.158226+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "23209c1cd126cc9eea19eb6da5f239b83668ae4f8c5d5335c1f91b9db9cd7d77 File reference: 134439-4 Parent file reference: 132995-3 Update source:  Update reason: USN_REASON_RENAME_OLD_NAME",
+                    "provenance": {
+                        "line_number": 937,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.158226+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "23209c1cd126cc9eea19eb6da5f239b83668ae4f8c5d5335c1f91b9db9cd7d77 File reference: 134439-4 Parent file reference: 132995-3 Update source:  Update reason: USN_REASON_RENAME_OLD_NAME",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 938,
+                    "date_time_min": "2023-12-26 00:38:55.546122+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Roaming\\Microsoft\\Windows\\SendTo\\Desktop.ini",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Roaming\\Microsoft\\Windows\\SendTo\\Desktop.ini Type: file",
+                    "provenance": {
+                        "line_number": 938,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.546122+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Roaming\\Microsoft\\Windows\\SendTo\\Desktop.ini Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Roaming\\Microsoft\\Windows\\SendTo\\Desktop.ini",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 939,
+                    "date_time_min": "2023-12-26 00:38:55.593402+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\System32\\en-US\\fsquirt.exe.mui",
+                    "evidence": "NTFS:\\Windows\\System32\\en-US\\fsquirt.exe.mui Type: file",
+                    "provenance": {
+                        "line_number": 939,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.593402+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\System32\\en-US\\fsquirt.exe.mui Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\System32\\en-US\\fsquirt.exe.mui",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 941,
+                    "date_time_min": "2023-12-26 00:38:55.736879+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\SysWOW64\\en-US\\sendmail.dll.mui",
+                    "evidence": "NTFS:\\Windows\\SysWOW64\\en-US\\sendmail.dll.mui Type: file",
+                    "provenance": {
+                        "line_number": 941,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.736879+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\SysWOW64\\en-US\\sendmail.dll.mui Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\SysWOW64\\en-US\\sendmail.dll.mui",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 942,
+                    "date_time_min": "2023-12-26 00:38:55.736879+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\System32\\en-US\\sendmail.dll.mui",
+                    "evidence": "NTFS:\\Windows\\System32\\en-US\\sendmail.dll.mui Type: file",
+                    "provenance": {
+                        "line_number": 942,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.736879+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\System32\\en-US\\sendmail.dll.mui Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\System32\\en-US\\sendmail.dll.mui",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 943,
+                    "date_time_min": "2023-12-26 00:38:55.736879+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-sendmail.resources_31bf3856ad364e35_10.0.22621.1_en-us_51088eee760d7be9\\sendmail.dll.mui",
+                    "evidence": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-sendmail.resources_31bf3856ad364e35_10.0.22621.1_en-us_51088eee760d7be9\\sendmail.dll.mui Type: file",
+                    "provenance": {
+                        "line_number": 943,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.736879+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-sendmail.resources_31bf3856ad364e35_10.0.22621.1_en-us_51088eee760d7be9\\sendmail.dll.mui Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-sendmail.resources_31bf3856ad364e35_10.0.22621.1_en-us_51088eee760d7be9\\sendmail.dll.mui",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 944,
+                    "date_time_min": "2023-12-26 00:38:55.736879+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\WinSxS\\wow64_microsoft-windows-sendmail.resources_31bf3856ad364e35_10.0.22621.1_en-us_5b5d3940aa6e3de4\\sendmail.dll.mui",
+                    "evidence": "NTFS:\\Windows\\WinSxS\\wow64_microsoft-windows-sendmail.resources_31bf3856ad364e35_10.0.22621.1_en-us_5b5d3940aa6e3de4\\sendmail.dll.mui Type: file",
+                    "provenance": {
+                        "line_number": 944,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.736879+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\WinSxS\\wow64_microsoft-windows-sendmail.resources_31bf3856ad364e35_10.0.22621.1_en-us_5b5d3940aa6e3de4\\sendmail.dll.mui Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\WinSxS\\wow64_microsoft-windows-sendmail.resources_31bf3856ad364e35_10.0.22621.1_en-us_5b5d3940aa6e3de4\\sendmail.dll.mui",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 945,
+                    "date_time_min": "2023-12-26 00:38:55.799649+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "a0830fdfc1d377128d33de8628cea614964076d512afac5fffabd75daffd5888 File reference: 134436-4 Parent file reference: 132697-4 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME",
+                    "provenance": {
+                        "line_number": 945,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.799649+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "a0830fdfc1d377128d33de8628cea614964076d512afac5fffabd75daffd5888 File reference: 134436-4 Parent file reference: 132697-4 Update source:  Update reason: USN_REASON_RENAME_NEW_NAME",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 940,
+            "description": "Program fsquirt.exe was opened from NTFS:\\Windows\\WinSxS\\amd64_bth-user.resources_31bf3856ad364e35_10.0.22621.1_en-us_c85042866cabc0bf\\fsquirt.exe.mui",
+            "test_event": {
+                "type": "Last Access Time-FILE",
+                "evidence": "NTFS:\\\\.*\\.exe.*Type:\\s*file"
+            },
+            "provenance": {
+                "line_number": 940,
+                "raw_entry": [
+                    "2023-12-26 00:38:55.593402+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Windows\\WinSxS\\amd64_bth-user.resources_31bf3856ad364e35_10.0.22621.1_en-us_c85042866cabc0bf\\fsquirt.exe.mui Type: file",
+                    "filestat",
+                    "NTFS:\\Windows\\WinSxS\\amd64_bth-user.resources_31bf3856ad364e35_10.0.22621.1_en-us_c85042866cabc0bf\\fsquirt.exe.mui",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "3": {
+        "id": 959,
+        "date_time_min": "2023-12-26 00:38:55.830557+00:00",
+        "date_time_max": "2023-12-26 00:38:55.830557+00:00",
+        "evidence_source": "NTFS:\\Windows\\System32\\fsquirt.exe Type: file",
+        "type": "Program opened",
+        "description": "A Windows program fsquirt.exe was opened",
+        "category": "System",
+        "plugin": "FILE-File stat-filestat",
+        "files": "NTFS:\\Windows\\System32\\fsquirt.exe",
+        "keys": {
+            "Program name": "fsquirt.exe"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 954,
+                    "date_time_min": "2023-12-26 00:38:55.830557+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data Type: directory",
+                    "provenance": {
+                        "line_number": 954,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.830557+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 955,
+                    "date_time_min": "2023-12-26 00:38:55.830557+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013 Type: file",
+                    "provenance": {
+                        "line_number": 955,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.830557+00:00",
+                            "Content Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 956,
+                    "date_time_min": "2023-12-26 00:38:55.830557+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013 Type: file",
+                    "provenance": {
+                        "line_number": 956,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.830557+00:00",
+                            "Creation Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 957,
+                    "date_time_min": "2023-12-26 00:38:55.830557+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013 Type: file",
+                    "provenance": {
+                        "line_number": 957,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.830557+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 958,
+                    "date_time_min": "2023-12-26 00:38:55.830557+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013 Type: file",
+                    "provenance": {
+                        "line_number": 958,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.830557+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 960,
+                    "date_time_min": "2023-12-26 00:38:55.830557+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-bth-user_31bf3856ad364e35_10.0.22621.2506_none_44f3a58350cd9b7b\\fsquirt.exe",
+                    "evidence": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-bth-user_31bf3856ad364e35_10.0.22621.2506_none_44f3a58350cd9b7b\\fsquirt.exe Type: file",
+                    "provenance": {
+                        "line_number": 960,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.830557+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-bth-user_31bf3856ad364e35_10.0.22621.2506_none_44f3a58350cd9b7b\\fsquirt.exe Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-bth-user_31bf3856ad364e35_10.0.22621.2506_none_44f3a58350cd9b7b\\fsquirt.exe",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 961,
+                    "date_time_min": "2023-12-26 00:38:55.861833+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_0",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_0 Type: file",
+                    "provenance": {
+                        "line_number": 961,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.861833+00:00",
+                            "Content Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_0 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_0",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 962,
+                    "date_time_min": "2023-12-26 00:38:55.861833+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_0",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_0 Type: file",
+                    "provenance": {
+                        "line_number": 962,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.861833+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_0 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_0",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 963,
+                    "date_time_min": "2023-12-26 00:38:55.861833+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_2",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_2 Type: file",
+                    "provenance": {
+                        "line_number": 963,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.861833+00:00",
+                            "Content Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_2 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_2",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 964,
+                    "date_time_min": "2023-12-26 00:38:55.861833+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_2",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_2 Type: file",
+                    "provenance": {
+                        "line_number": 964,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.861833+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_2 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_2",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 959,
+            "description": "Program fsquirt.exe was opened from NTFS:\\Windows\\System32\\fsquirt.exe",
+            "test_event": {
+                "type": "Last Access Time-FILE",
+                "evidence": "NTFS:\\\\.*\\.exe.*Type:\\s*file"
+            },
+            "provenance": {
+                "line_number": 959,
+                "raw_entry": [
+                    "2023-12-26 00:38:55.830557+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Windows\\System32\\fsquirt.exe Type: file",
+                    "filestat",
+                    "NTFS:\\Windows\\System32\\fsquirt.exe",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "4": {
+        "id": 960,
+        "date_time_min": "2023-12-26 00:38:55.830557+00:00",
+        "date_time_max": "2023-12-26 00:38:55.830557+00:00",
+        "evidence_source": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-bth-user_31bf3856ad364e35_10.0.22621.2506_none_44f3a58350cd9b7b\\fsquirt.exe Type: file",
+        "type": "Program opened",
+        "description": "A Windows program fsquirt.exe was opened",
+        "category": "System",
+        "plugin": "FILE-File stat-filestat",
+        "files": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-bth-user_31bf3856ad364e35_10.0.22621.2506_none_44f3a58350cd9b7b\\fsquirt.exe",
+        "keys": {
+            "Program name": "fsquirt.exe"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 955,
+                    "date_time_min": "2023-12-26 00:38:55.830557+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013 Type: file",
+                    "provenance": {
+                        "line_number": 955,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.830557+00:00",
+                            "Content Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 956,
+                    "date_time_min": "2023-12-26 00:38:55.830557+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013 Type: file",
+                    "provenance": {
+                        "line_number": 956,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.830557+00:00",
+                            "Creation Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 957,
+                    "date_time_min": "2023-12-26 00:38:55.830557+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013 Type: file",
+                    "provenance": {
+                        "line_number": 957,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.830557+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 958,
+                    "date_time_min": "2023-12-26 00:38:55.830557+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013 Type: file",
+                    "provenance": {
+                        "line_number": 958,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.830557+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\f_000013",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 959,
+                    "date_time_min": "2023-12-26 00:38:55.830557+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\System32\\fsquirt.exe",
+                    "evidence": "NTFS:\\Windows\\System32\\fsquirt.exe Type: file",
+                    "provenance": {
+                        "line_number": 959,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.830557+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\System32\\fsquirt.exe Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\System32\\fsquirt.exe",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 961,
+                    "date_time_min": "2023-12-26 00:38:55.861833+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_0",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_0 Type: file",
+                    "provenance": {
+                        "line_number": 961,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.861833+00:00",
+                            "Content Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_0 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_0",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 962,
+                    "date_time_min": "2023-12-26 00:38:55.861833+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_0",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_0 Type: file",
+                    "provenance": {
+                        "line_number": 962,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.861833+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_0 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_0",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 963,
+                    "date_time_min": "2023-12-26 00:38:55.861833+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_2",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_2 Type: file",
+                    "provenance": {
+                        "line_number": 963,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.861833+00:00",
+                            "Content Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_2 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_2",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 964,
+                    "date_time_min": "2023-12-26 00:38:55.861833+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_2",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_2 Type: file",
+                    "provenance": {
+                        "line_number": 964,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.861833+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_2 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_2",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 965,
+                    "date_time_min": "2023-12-26 00:38:55.861833+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_3",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_3 Type: file",
+                    "provenance": {
+                        "line_number": 965,
+                        "raw_entry": [
+                            "2023-12-26 00:38:55.861833+00:00",
+                            "Content Modification Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_3 Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\\LocalState\\EBWebView\\Default\\Cache\\Cache_Data\\data_3",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 960,
+            "description": "Program fsquirt.exe was opened from NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-bth-user_31bf3856ad364e35_10.0.22621.2506_none_44f3a58350cd9b7b\\fsquirt.exe",
+            "test_event": {
+                "type": "Last Access Time-FILE",
+                "evidence": "NTFS:\\\\.*\\.exe.*Type:\\s*file"
+            },
+            "provenance": {
+                "line_number": 960,
+                "raw_entry": [
+                    "2023-12-26 00:38:55.830557+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-bth-user_31bf3856ad364e35_10.0.22621.2506_none_44f3a58350cd9b7b\\fsquirt.exe Type: file",
+                    "filestat",
+                    "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-bth-user_31bf3856ad364e35_10.0.22621.2506_none_44f3a58350cd9b7b\\fsquirt.exe",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "5": {
+        "id": 1569,
+        "date_time_min": "2023-12-26 00:39:09.420798+00:00",
+        "date_time_max": "2023-12-26 00:39:09.420798+00:00",
+        "evidence_source": "NTFS:\\Windows\\System32\\BackgroundTransferHost.exe Type: file",
+        "type": "Program opened",
+        "description": "A Windows program BackgroundTransferHost.exe was opened",
+        "category": "System",
+        "plugin": "FILE-File stat-filestat",
+        "files": "NTFS:\\Windows\\System32\\BackgroundTransferHost.exe",
+        "keys": {
+            "Program name": "BackgroundTransferHost.exe"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 1564,
+                    "date_time_min": "2023-12-26 00:39:08.861331+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.Windows.ContentDeliveryManager_cw5n1h2txyewy\\AC\\BackgroundTransferApi\\112fbd52-bb22-4555-b34f-d53cdb7914f5.73a6b805-f33c-4b9a-80c5-3216f6c8b87a.down_meta",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.Windows.ContentDeliveryManager_cw5n1h2txyewy\\AC\\BackgroundTransferApi\\112fbd52-bb22-4555-b34f-d53cdb7914f5.73a6b805-f33c-4b9a-80c5-3216f6c8b87a.down_meta Type: file",
+                    "provenance": {
+                        "line_number": 1564,
+                        "raw_entry": [
+                            "2023-12-26 00:39:08.861331+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.Windows.ContentDeliveryManager_cw5n1h2txyewy\\AC\\BackgroundTransferApi\\112fbd52-bb22-4555-b34f-d53cdb7914f5.73a6b805-f33c-4b9a-80c5-3216f6c8b87a.down_meta Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Microsoft.Windows.ContentDeliveryManager_cw5n1h2txyewy\\AC\\BackgroundTransferApi\\112fbd52-bb22-4555-b34f-d53cdb7914f5.73a6b805-f33c-4b9a-80c5-3216f6c8b87a.down_meta",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1565,
+                    "date_time_min": "2023-12-26 00:39:08.924788+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "BACKGROUNDTRANSFERHOST.EXE-AEEF1544.pf File reference: 134435-4 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION",
+                    "provenance": {
+                        "line_number": 1565,
+                        "raw_entry": [
+                            "2023-12-26 00:39:08.924788+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "BACKGROUNDTRANSFERHOST.EXE-AEEF1544.pf File reference: 134435-4 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1566,
+                    "date_time_min": "2023-12-26 00:39:08.924788+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "BACKGROUNDTRANSFERHOST.EXE-AEEF1544.pf File reference: 134435-4 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1566,
+                        "raw_entry": [
+                            "2023-12-26 00:39:08.924788+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "BACKGROUNDTRANSFERHOST.EXE-AEEF1544.pf File reference: 134435-4 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1567,
+                    "date_time_min": "2023-12-26 00:39:08.924788+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "BACKGROUNDTRANSFERHOST.EXE-AEEF1544.pf File reference: 134435-4 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_TRUNCATION",
+                    "provenance": {
+                        "line_number": 1567,
+                        "raw_entry": [
+                            "2023-12-26 00:39:08.924788+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "BACKGROUNDTRANSFERHOST.EXE-AEEF1544.pf File reference: 134435-4 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_TRUNCATION",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1568,
+                    "date_time_min": "2023-12-26 00:39:09.420798+00:00",
+                    "date_time_max": null,
+                    "type": "Last Time Executed-LOG",
+                    "path": "NTFS:\\Windows\\Prefetch\\BACKGROUNDTRANSFERHOST.EXE-AEEF1544.pf",
+                    "evidence": "Prefetch [BACKGROUNDTRANSFERHOST.EXE] was executed - run count 5 path hints: \\WINDOWS\\SYSTEM32\\BACKGROUNDTRANSFERHOST.EXE hash: 0xAEEF1544 volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+                    "provenance": {
+                        "line_number": 1568,
+                        "raw_entry": [
+                            "2023-12-26 00:39:09.420798+00:00",
+                            "Last Time Executed",
+                            "LOG",
+                            "WinPrefetch",
+                            "Prefetch [BACKGROUNDTRANSFERHOST.EXE] was executed - run count 5 path hints: \\WINDOWS\\SYSTEM32\\BACKGROUNDTRANSFERHOST.EXE hash: 0xAEEF1544 volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+                            "prefetch",
+                            "NTFS:\\Windows\\Prefetch\\BACKGROUNDTRANSFERHOST.EXE-AEEF1544.pf",
+                            "-"
+                        ]
+                    },
+                    "plugin": "LOG-WinPrefetch-prefetch",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 1570,
+                    "date_time_min": "2023-12-26 00:39:09.420798+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-n..kgroundtransferhost_31bf3856ad364e35_10.0.22621.1_none_f01a669aa37e4beb\\BackgroundTransferHost.exe",
+                    "evidence": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-n..kgroundtransferhost_31bf3856ad364e35_10.0.22621.1_none_f01a669aa37e4beb\\BackgroundTransferHost.exe Type: file",
+                    "provenance": {
+                        "line_number": 1570,
+                        "raw_entry": [
+                            "2023-12-26 00:39:09.420798+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-n..kgroundtransferhost_31bf3856ad364e35_10.0.22621.1_none_f01a669aa37e4beb\\BackgroundTransferHost.exe Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-n..kgroundtransferhost_31bf3856ad364e35_10.0.22621.1_none_f01a669aa37e4beb\\BackgroundTransferHost.exe",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1571,
+                    "date_time_min": "2023-12-26 00:39:09.548516+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "710ac2d3-13bb-4f3d-b762-41bfcf45e4ad.427f4d22-1f1a-47c0-b55f-c83c3362022a.down_meta File reference: 244292-3 Parent file reference: 134425-4 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1571,
+                        "raw_entry": [
+                            "2023-12-26 00:39:09.548516+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "710ac2d3-13bb-4f3d-b762-41bfcf45e4ad.427f4d22-1f1a-47c0-b55f-c83c3362022a.down_meta File reference: 244292-3 Parent file reference: 134425-4 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1572,
+                    "date_time_min": "2023-12-26 00:39:09.548516+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "710ac2d3-13bb-4f3d-b762-41bfcf45e4ad.up_meta_body File reference: 134428-5 Parent file reference: 134425-4 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1572,
+                        "raw_entry": [
+                            "2023-12-26 00:39:09.548516+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "710ac2d3-13bb-4f3d-b762-41bfcf45e4ad.up_meta_body File reference: 134428-5 Parent file reference: 134425-4 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1573,
+                    "date_time_min": "2023-12-26 00:39:09.548516+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "710ac2d3-13bb-4f3d-b762-41bfcf45e4ad.up_meta_secure File reference: 134427-5 Parent file reference: 134425-4 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1573,
+                        "raw_entry": [
+                            "2023-12-26 00:39:09.548516+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "710ac2d3-13bb-4f3d-b762-41bfcf45e4ad.up_meta_secure File reference: 134427-5 Parent file reference: 134425-4 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1574,
+                    "date_time_min": "2023-12-26 00:39:09.579638+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\System32\\Windows.Networking.BackgroundTransfer.dll",
+                    "evidence": "NTFS:\\Windows\\System32\\Windows.Networking.BackgroundTransfer.dll Type: file",
+                    "provenance": {
+                        "line_number": 1574,
+                        "raw_entry": [
+                            "2023-12-26 00:39:09.579638+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\System32\\Windows.Networking.BackgroundTransfer.dll Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\System32\\Windows.Networking.BackgroundTransfer.dll",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 1569,
+            "description": "Program BackgroundTransferHost.exe was opened from NTFS:\\Windows\\System32\\BackgroundTransferHost.exe",
+            "test_event": {
+                "type": "Last Access Time-FILE",
+                "evidence": "NTFS:\\\\.*\\.exe.*Type:\\s*file"
+            },
+            "provenance": {
+                "line_number": 1569,
+                "raw_entry": [
+                    "2023-12-26 00:39:09.420798+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Windows\\System32\\BackgroundTransferHost.exe Type: file",
+                    "filestat",
+                    "NTFS:\\Windows\\System32\\BackgroundTransferHost.exe",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "6": {
+        "id": 1570,
+        "date_time_min": "2023-12-26 00:39:09.420798+00:00",
+        "date_time_max": "2023-12-26 00:39:09.420798+00:00",
+        "evidence_source": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-n..kgroundtransferhost_31bf3856ad364e35_10.0.22621.1_none_f01a669aa37e4beb\\BackgroundTransferHost.exe Type: file",
+        "type": "Program opened",
+        "description": "A Windows program BackgroundTransferHost.exe was opened",
+        "category": "System",
+        "plugin": "FILE-File stat-filestat",
+        "files": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-n..kgroundtransferhost_31bf3856ad364e35_10.0.22621.1_none_f01a669aa37e4beb\\BackgroundTransferHost.exe",
+        "keys": {
+            "Program name": "BackgroundTransferHost.exe"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 1565,
+                    "date_time_min": "2023-12-26 00:39:08.924788+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "BACKGROUNDTRANSFERHOST.EXE-AEEF1544.pf File reference: 134435-4 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION",
+                    "provenance": {
+                        "line_number": 1565,
+                        "raw_entry": [
+                            "2023-12-26 00:39:08.924788+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "BACKGROUNDTRANSFERHOST.EXE-AEEF1544.pf File reference: 134435-4 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1566,
+                    "date_time_min": "2023-12-26 00:39:08.924788+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "BACKGROUNDTRANSFERHOST.EXE-AEEF1544.pf File reference: 134435-4 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1566,
+                        "raw_entry": [
+                            "2023-12-26 00:39:08.924788+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "BACKGROUNDTRANSFERHOST.EXE-AEEF1544.pf File reference: 134435-4 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_DATA_TRUNCATION  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1567,
+                    "date_time_min": "2023-12-26 00:39:08.924788+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "BACKGROUNDTRANSFERHOST.EXE-AEEF1544.pf File reference: 134435-4 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_TRUNCATION",
+                    "provenance": {
+                        "line_number": 1567,
+                        "raw_entry": [
+                            "2023-12-26 00:39:08.924788+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "BACKGROUNDTRANSFERHOST.EXE-AEEF1544.pf File reference: 134435-4 Parent file reference: 76318-2 Update source:  Update reason: USN_REASON_DATA_TRUNCATION",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1568,
+                    "date_time_min": "2023-12-26 00:39:09.420798+00:00",
+                    "date_time_max": null,
+                    "type": "Last Time Executed-LOG",
+                    "path": "NTFS:\\Windows\\Prefetch\\BACKGROUNDTRANSFERHOST.EXE-AEEF1544.pf",
+                    "evidence": "Prefetch [BACKGROUNDTRANSFERHOST.EXE] was executed - run count 5 path hints: \\WINDOWS\\SYSTEM32\\BACKGROUNDTRANSFERHOST.EXE hash: 0xAEEF1544 volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+                    "provenance": {
+                        "line_number": 1568,
+                        "raw_entry": [
+                            "2023-12-26 00:39:09.420798+00:00",
+                            "Last Time Executed",
+                            "LOG",
+                            "WinPrefetch",
+                            "Prefetch [BACKGROUNDTRANSFERHOST.EXE] was executed - run count 5 path hints: \\WINDOWS\\SYSTEM32\\BACKGROUNDTRANSFERHOST.EXE hash: 0xAEEF1544 volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+                            "prefetch",
+                            "NTFS:\\Windows\\Prefetch\\BACKGROUNDTRANSFERHOST.EXE-AEEF1544.pf",
+                            "-"
+                        ]
+                    },
+                    "plugin": "LOG-WinPrefetch-prefetch",
+                    "keys": null
+                },
+                {
+                    "id": 1569,
+                    "date_time_min": "2023-12-26 00:39:09.420798+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\System32\\BackgroundTransferHost.exe",
+                    "evidence": "NTFS:\\Windows\\System32\\BackgroundTransferHost.exe Type: file",
+                    "provenance": {
+                        "line_number": 1569,
+                        "raw_entry": [
+                            "2023-12-26 00:39:09.420798+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\System32\\BackgroundTransferHost.exe Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\System32\\BackgroundTransferHost.exe",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 1571,
+                    "date_time_min": "2023-12-26 00:39:09.548516+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "710ac2d3-13bb-4f3d-b762-41bfcf45e4ad.427f4d22-1f1a-47c0-b55f-c83c3362022a.down_meta File reference: 244292-3 Parent file reference: 134425-4 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1571,
+                        "raw_entry": [
+                            "2023-12-26 00:39:09.548516+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "710ac2d3-13bb-4f3d-b762-41bfcf45e4ad.427f4d22-1f1a-47c0-b55f-c83c3362022a.down_meta File reference: 244292-3 Parent file reference: 134425-4 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1572,
+                    "date_time_min": "2023-12-26 00:39:09.548516+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "710ac2d3-13bb-4f3d-b762-41bfcf45e4ad.up_meta_body File reference: 134428-5 Parent file reference: 134425-4 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1572,
+                        "raw_entry": [
+                            "2023-12-26 00:39:09.548516+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "710ac2d3-13bb-4f3d-b762-41bfcf45e4ad.up_meta_body File reference: 134428-5 Parent file reference: 134425-4 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1573,
+                    "date_time_min": "2023-12-26 00:39:09.548516+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "710ac2d3-13bb-4f3d-b762-41bfcf45e4ad.up_meta_secure File reference: 134427-5 Parent file reference: 134425-4 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                    "provenance": {
+                        "line_number": 1573,
+                        "raw_entry": [
+                            "2023-12-26 00:39:09.548516+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "710ac2d3-13bb-4f3d-b762-41bfcf45e4ad.up_meta_secure File reference: 134427-5 Parent file reference: 134425-4 Update source:  Update reason: USN_REASON_FILE_DELETE  USN_REASON_CLOSE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1574,
+                    "date_time_min": "2023-12-26 00:39:09.579638+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\System32\\Windows.Networking.BackgroundTransfer.dll",
+                    "evidence": "NTFS:\\Windows\\System32\\Windows.Networking.BackgroundTransfer.dll Type: file",
+                    "provenance": {
+                        "line_number": 1574,
+                        "raw_entry": [
+                            "2023-12-26 00:39:09.579638+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\System32\\Windows.Networking.BackgroundTransfer.dll Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\System32\\Windows.Networking.BackgroundTransfer.dll",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1575,
+                    "date_time_min": "2023-12-26 00:39:09.579638+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-n..-backgroundtransfer_31bf3856ad364e35_10.0.22621.1_none_6d7af16fd1b5ad69\\Windows.Networking.BackgroundTransfer.dll",
+                    "evidence": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-n..-backgroundtransfer_31bf3856ad364e35_10.0.22621.1_none_6d7af16fd1b5ad69\\Windows.Networking.BackgroundTransfer.dll Type: file",
+                    "provenance": {
+                        "line_number": 1575,
+                        "raw_entry": [
+                            "2023-12-26 00:39:09.579638+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-n..-backgroundtransfer_31bf3856ad364e35_10.0.22621.1_none_6d7af16fd1b5ad69\\Windows.Networking.BackgroundTransfer.dll Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-n..-backgroundtransfer_31bf3856ad364e35_10.0.22621.1_none_6d7af16fd1b5ad69\\Windows.Networking.BackgroundTransfer.dll",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 1570,
+            "description": "Program BackgroundTransferHost.exe was opened from NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-n..kgroundtransferhost_31bf3856ad364e35_10.0.22621.1_none_f01a669aa37e4beb\\BackgroundTransferHost.exe",
+            "test_event": {
+                "type": "Last Access Time-FILE",
+                "evidence": "NTFS:\\\\.*\\.exe.*Type:\\s*file"
+            },
+            "provenance": {
+                "line_number": 1570,
+                "raw_entry": [
+                    "2023-12-26 00:39:09.420798+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-n..kgroundtransferhost_31bf3856ad364e35_10.0.22621.1_none_f01a669aa37e4beb\\BackgroundTransferHost.exe Type: file",
+                    "filestat",
+                    "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-n..kgroundtransferhost_31bf3856ad364e35_10.0.22621.1_none_f01a669aa37e4beb\\BackgroundTransferHost.exe",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "7": {
+        "id": 1786,
+        "date_time_min": "2023-12-26 00:39:18.722171+00:00",
+        "date_time_max": "2023-12-26 00:39:18.722171+00:00",
+        "evidence_source": "NTFS:\\Users\\User\\Downloads\\Firefox Installer.exe Type: file",
+        "type": "Program opened",
+        "description": "A Windows program Firefox Installer.exe was opened",
+        "category": "System",
+        "plugin": "FILE-File stat-filestat",
+        "files": "NTFS:\\Users\\User\\Downloads\\Firefox Installer.exe",
+        "keys": {
+            "Program name": "Firefox Installer.exe"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 1781,
+                    "date_time_min": "2023-12-26 00:39:18.461091+00:00",
+                    "date_time_max": null,
+                    "type": "Content Modification Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-Known Folders API Service.evtx",
+                    "evidence": "[1002 / 0x03ea] Provider identifier: {8939299f-2315-4c5c-9b91-abb86aa0627d} Source Name: Microsoft-Windows-KnownFolders Strings: ['0x80070002'  '{B4BFCC3A-DB2C-424C-B029-7FE99A87C641}'  'C:\\\\Windows\\\\system32\\\\config\\\\systemprofile\\\\Desktop'] Computer Name: WinDev2311Eval Record Number: 23 Event Level: 3",
+                    "provenance": {
+                        "line_number": 1781,
+                        "raw_entry": [
+                            "2023-12-26 00:39:18.461091+00:00",
+                            "Content Modification Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[1002 / 0x03ea] Provider identifier: {8939299f-2315-4c5c-9b91-abb86aa0627d} Source Name: Microsoft-Windows-KnownFolders Strings: ['0x80070002'  '{B4BFCC3A-DB2C-424C-B029-7FE99A87C641}'  'C:\\\\Windows\\\\system32\\\\config\\\\systemprofile\\\\Desktop'] Computer Name: WinDev2311Eval Record Number: 23 Event Level: 3",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-Known Folders API Service.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1782,
+                    "date_time_min": "2023-12-26 00:39:18.461091+00:00",
+                    "date_time_max": null,
+                    "type": "Creation Time-EVT",
+                    "path": "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-Known Folders API Service.evtx",
+                    "evidence": "[1002 / 0x03ea] Provider identifier: {8939299f-2315-4c5c-9b91-abb86aa0627d} Source Name: Microsoft-Windows-KnownFolders Strings: ['0x80070002'  '{B4BFCC3A-DB2C-424C-B029-7FE99A87C641}'  'C:\\\\Windows\\\\system32\\\\config\\\\systemprofile\\\\Desktop'] Computer Name: WinDev2311Eval Record Number: 23 Event Level: 3",
+                    "provenance": {
+                        "line_number": 1782,
+                        "raw_entry": [
+                            "2023-12-26 00:39:18.461091+00:00",
+                            "Creation Time",
+                            "EVT",
+                            "WinEVTX",
+                            "[1002 / 0x03ea] Provider identifier: {8939299f-2315-4c5c-9b91-abb86aa0627d} Source Name: Microsoft-Windows-KnownFolders Strings: ['0x80070002'  '{B4BFCC3A-DB2C-424C-B029-7FE99A87C641}'  'C:\\\\Windows\\\\system32\\\\config\\\\systemprofile\\\\Desktop'] Computer Name: WinDev2311Eval Record Number: 23 Event Level: 3",
+                            "winevtx",
+                            "NTFS:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-Known Folders API Service.evtx",
+                            "-"
+                        ]
+                    },
+                    "plugin": "EVT-WinEVTX-winevtx",
+                    "keys": null
+                },
+                {
+                    "id": 1783,
+                    "date_time_min": "2023-12-26 00:39:18.508863+00:00",
+                    "date_time_max": null,
+                    "type": "Last Time Executed-LOG",
+                    "path": "NTFS:\\Windows\\Prefetch\\CONSENT.EXE-2D674CE4.pf",
+                    "evidence": "Prefetch [CONSENT.EXE] was executed - run count 1 path hints: \\WINDOWS\\SYSTEM32\\CONSENT.EXE hash: 0x2D674CE4 volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+                    "provenance": {
+                        "line_number": 1783,
+                        "raw_entry": [
+                            "2023-12-26 00:39:18.508863+00:00",
+                            "Last Time Executed",
+                            "LOG",
+                            "WinPrefetch",
+                            "Prefetch [CONSENT.EXE] was executed - run count 1 path hints: \\WINDOWS\\SYSTEM32\\CONSENT.EXE hash: 0x2D674CE4 volume: 1 [serial number: 0x5CE1DF5A  device path: \\VOLUME{01da182ce1985a64-5ce1df5a}]",
+                            "prefetch",
+                            "NTFS:\\Windows\\Prefetch\\CONSENT.EXE-2D674CE4.pf",
+                            "-"
+                        ]
+                    },
+                    "plugin": "LOG-WinPrefetch-prefetch",
+                    "keys": null
+                },
+                {
+                    "id": 1784,
+                    "date_time_min": "2023-12-26 00:39:18.644040+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\Public\\Documents\\desktop.ini",
+                    "evidence": "NTFS:\\Users\\Public\\Documents\\desktop.ini Type: file",
+                    "provenance": {
+                        "line_number": 1784,
+                        "raw_entry": [
+                            "2023-12-26 00:39:18.644040+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\Public\\Documents\\desktop.ini Type: file",
+                            "filestat",
+                            "NTFS:\\Users\\Public\\Documents\\desktop.ini",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1785,
+                    "date_time_min": "2023-12-26 00:39:18.659564+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "Windows.db-wal File reference: 192568-3 Parent file reference: 130650-5 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 1785,
+                        "raw_entry": [
+                            "2023-12-26 00:39:18.659564+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "Windows.db-wal File reference: 192568-3 Parent file reference: 130650-5 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 1787,
+                    "date_time_min": "2023-12-26 00:39:18.738087+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\System32\\amsiproxy.dll",
+                    "evidence": "NTFS:\\Windows\\System32\\amsiproxy.dll Type: file",
+                    "provenance": {
+                        "line_number": 1787,
+                        "raw_entry": [
+                            "2023-12-26 00:39:18.738087+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\System32\\amsiproxy.dll Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\System32\\amsiproxy.dll",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1788,
+                    "date_time_min": "2023-12-26 00:39:18.738087+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-antimalware-scan-interface_31bf3856ad364e35_10.0.22621.1_none_b84a25adcad22896\\amsiproxy.dll",
+                    "evidence": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-antimalware-scan-interface_31bf3856ad364e35_10.0.22621.1_none_b84a25adcad22896\\amsiproxy.dll Type: file",
+                    "provenance": {
+                        "line_number": 1788,
+                        "raw_entry": [
+                            "2023-12-26 00:39:18.738087+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-antimalware-scan-interface_31bf3856ad364e35_10.0.22621.1_none_b84a25adcad22896\\amsiproxy.dll Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-antimalware-scan-interface_31bf3856ad364e35_10.0.22621.1_none_b84a25adcad22896\\amsiproxy.dll",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1789,
+                    "date_time_min": "2023-12-26 00:39:18.802315+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\Globalization\\ELS\\Transliteration",
+                    "evidence": "NTFS:\\Windows\\Globalization\\ELS\\Transliteration Type: directory",
+                    "provenance": {
+                        "line_number": 1789,
+                        "raw_entry": [
+                            "2023-12-26 00:39:18.802315+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\Globalization\\ELS\\Transliteration Type: directory",
+                            "filestat",
+                            "NTFS:\\Windows\\Globalization\\ELS\\Transliteration",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1790,
+                    "date_time_min": "2023-12-26 00:39:18.802315+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\System32\\elsTrans.dll",
+                    "evidence": "NTFS:\\Windows\\System32\\elsTrans.dll Type: file",
+                    "provenance": {
+                        "line_number": 1790,
+                        "raw_entry": [
+                            "2023-12-26 00:39:18.802315+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\System32\\elsTrans.dll Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\System32\\elsTrans.dll",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1791,
+                    "date_time_min": "2023-12-26 00:39:18.802315+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\System32\\elslad.dll",
+                    "evidence": "NTFS:\\Windows\\System32\\elslad.dll Type: file",
+                    "provenance": {
+                        "line_number": 1791,
+                        "raw_entry": [
+                            "2023-12-26 00:39:18.802315+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\System32\\elslad.dll Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\System32\\elslad.dll",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 1786,
+            "description": "Program Firefox Installer.exe was opened from NTFS:\\Users\\User\\Downloads\\Firefox Installer.exe",
+            "test_event": {
+                "type": "Last Access Time-FILE",
+                "evidence": "NTFS:\\\\.*\\.exe.*Type:\\s*file"
+            },
+            "provenance": {
+                "line_number": 1786,
+                "raw_entry": [
+                    "2023-12-26 00:39:18.722171+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Users\\User\\Downloads\\Firefox Installer.exe Type: file",
+                    "filestat",
+                    "NTFS:\\Users\\User\\Downloads\\Firefox Installer.exe",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "8": {
+        "id": 1809,
+        "date_time_min": "2023-12-26 00:39:19.297574+00:00",
+        "date_time_max": "2023-12-26 00:39:19.297574+00:00",
+        "evidence_source": "NTFS:\\Windows\\System32\\consent.exe Type: file",
+        "type": "Program opened",
+        "description": "A Windows program consent.exe was opened",
+        "category": "System",
+        "plugin": "FILE-File stat-filestat",
+        "files": "NTFS:\\Windows\\System32\\consent.exe",
+        "keys": {
+            "Program name": "consent.exe"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 1804,
+                    "date_time_min": "2023-12-26 00:39:18.880364+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-imageres_31bf3856ad364e35_10.0.22621.2506_none_bc9808ca73858e38\\imageres.dll.mun",
+                    "evidence": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-imageres_31bf3856ad364e35_10.0.22621.2506_none_bc9808ca73858e38\\imageres.dll.mun Type: file",
+                    "provenance": {
+                        "line_number": 1804,
+                        "raw_entry": [
+                            "2023-12-26 00:39:18.880364+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-imageres_31bf3856ad364e35_10.0.22621.2506_none_bc9808ca73858e38\\imageres.dll.mun Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-imageres_31bf3856ad364e35_10.0.22621.2506_none_bc9808ca73858e38\\imageres.dll.mun",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1805,
+                    "date_time_min": "2023-12-26 00:39:18.929859+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "SecStore.db-wal File reference: 192513-5 Parent file reference: 130998-5 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 1805,
+                        "raw_entry": [
+                            "2023-12-26 00:39:18.929859+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "SecStore.db-wal File reference: 192513-5 Parent file reference: 130998-5 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1806,
+                    "date_time_min": "2023-12-26 00:39:19.871608+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc Type: directory",
+                    "provenance": {
+                        "line_number": 1806,
+                        "raw_entry": [
+                            "2023-12-26 00:39:19.871608+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1807,
+                    "date_time_min": "2023-12-26 00:39:19.139993+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\AppData",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\AppData Type: directory",
+                    "provenance": {
+                        "line_number": 1807,
+                        "raw_entry": [
+                            "2023-12-26 00:39:19.139993+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\AppData Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\AppData",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1808,
+                    "date_time_min": "2023-12-26 00:39:19.209026+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\LocalCache",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\LocalCache Type: directory",
+                    "provenance": {
+                        "line_number": 1808,
+                        "raw_entry": [
+                            "2023-12-26 00:39:19.209026+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\LocalCache Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\LocalCache",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 1810,
+                    "date_time_min": "2023-12-26 00:39:19.297574+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-lua_31bf3856ad364e35_10.0.22621.2506_none_8624c2c9d86af379\\consent.exe",
+                    "evidence": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-lua_31bf3856ad364e35_10.0.22621.2506_none_8624c2c9d86af379\\consent.exe Type: file",
+                    "provenance": {
+                        "line_number": 1810,
+                        "raw_entry": [
+                            "2023-12-26 00:39:19.297574+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-lua_31bf3856ad364e35_10.0.22621.2506_none_8624c2c9d86af379\\consent.exe Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-lua_31bf3856ad364e35_10.0.22621.2506_none_8624c2c9d86af379\\consent.exe",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1811,
+                    "date_time_min": "2023-12-26 00:39:19.299184+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\RoamingState",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\RoamingState Type: directory",
+                    "provenance": {
+                        "line_number": 1811,
+                        "raw_entry": [
+                            "2023-12-26 00:39:19.299184+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\RoamingState Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\RoamingState",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1812,
+                    "date_time_min": "2023-12-26 00:39:19.321010+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\LocalState",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\LocalState Type: directory",
+                    "provenance": {
+                        "line_number": 1812,
+                        "raw_entry": [
+                            "2023-12-26 00:39:19.321010+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\LocalState Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\LocalState",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1813,
+                    "date_time_min": "2023-12-26 00:39:20.136050+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Clipchamp.Clipchamp_yxz26nhyzhsrt\\AppData",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Clipchamp.Clipchamp_yxz26nhyzhsrt\\AppData Type: directory",
+                    "provenance": {
+                        "line_number": 1813,
+                        "raw_entry": [
+                            "2023-12-26 00:39:20.136050+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Clipchamp.Clipchamp_yxz26nhyzhsrt\\AppData Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Clipchamp.Clipchamp_yxz26nhyzhsrt\\AppData",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1814,
+                    "date_time_min": "2023-12-26 00:39:20.395724+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Clipchamp.Clipchamp_yxz26nhyzhsrt",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Clipchamp.Clipchamp_yxz26nhyzhsrt Type: directory",
+                    "provenance": {
+                        "line_number": 1814,
+                        "raw_entry": [
+                            "2023-12-26 00:39:20.395724+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Clipchamp.Clipchamp_yxz26nhyzhsrt Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Clipchamp.Clipchamp_yxz26nhyzhsrt",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 1809,
+            "description": "Program consent.exe was opened from NTFS:\\Windows\\System32\\consent.exe",
+            "test_event": {
+                "type": "Last Access Time-FILE",
+                "evidence": "NTFS:\\\\.*\\.exe.*Type:\\s*file"
+            },
+            "provenance": {
+                "line_number": 1809,
+                "raw_entry": [
+                    "2023-12-26 00:39:19.297574+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Windows\\System32\\consent.exe Type: file",
+                    "filestat",
+                    "NTFS:\\Windows\\System32\\consent.exe",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    },
+    "9": {
+        "id": 1810,
+        "date_time_min": "2023-12-26 00:39:19.297574+00:00",
+        "date_time_max": "2023-12-26 00:39:19.297574+00:00",
+        "evidence_source": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-lua_31bf3856ad364e35_10.0.22621.2506_none_8624c2c9d86af379\\consent.exe Type: file",
+        "type": "Program opened",
+        "description": "A Windows program consent.exe was opened",
+        "category": "System",
+        "plugin": "FILE-File stat-filestat",
+        "files": "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-lua_31bf3856ad364e35_10.0.22621.2506_none_8624c2c9d86af379\\consent.exe",
+        "keys": {
+            "Program name": "consent.exe"
+        },
+        "supporting": {
+            "before": [
+                {
+                    "id": 1805,
+                    "date_time_min": "2023-12-26 00:39:18.929859+00:00",
+                    "date_time_max": null,
+                    "type": "Metadata Modification Time-FILE",
+                    "path": "NTFS:\\$Extend\\$UsnJrnl:$J",
+                    "evidence": "SecStore.db-wal File reference: 192513-5 Parent file reference: 130998-5 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                    "provenance": {
+                        "line_number": 1805,
+                        "raw_entry": [
+                            "2023-12-26 00:39:18.929859+00:00",
+                            "Metadata Modification Time",
+                            "FILE",
+                            "NTFS USN change",
+                            "SecStore.db-wal File reference: 192513-5 Parent file reference: 130998-5 Update source:  Update reason: USN_REASON_DATA_EXTEND  USN_REASON_FILE_CREATE",
+                            "usnjrnl",
+                            "NTFS:\\$Extend\\$UsnJrnl:$J",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-NTFS USN change-usnjrnl",
+                    "keys": null
+                },
+                {
+                    "id": 1806,
+                    "date_time_min": "2023-12-26 00:39:19.871608+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc Type: directory",
+                    "provenance": {
+                        "line_number": 1806,
+                        "raw_entry": [
+                            "2023-12-26 00:39:19.871608+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1807,
+                    "date_time_min": "2023-12-26 00:39:19.139993+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\AppData",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\AppData Type: directory",
+                    "provenance": {
+                        "line_number": 1807,
+                        "raw_entry": [
+                            "2023-12-26 00:39:19.139993+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\AppData Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\AppData",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1808,
+                    "date_time_min": "2023-12-26 00:39:19.209026+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\LocalCache",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\LocalCache Type: directory",
+                    "provenance": {
+                        "line_number": 1808,
+                        "raw_entry": [
+                            "2023-12-26 00:39:19.209026+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\LocalCache Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\LocalCache",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1809,
+                    "date_time_min": "2023-12-26 00:39:19.297574+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Windows\\System32\\consent.exe",
+                    "evidence": "NTFS:\\Windows\\System32\\consent.exe Type: file",
+                    "provenance": {
+                        "line_number": 1809,
+                        "raw_entry": [
+                            "2023-12-26 00:39:19.297574+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Windows\\System32\\consent.exe Type: file",
+                            "filestat",
+                            "NTFS:\\Windows\\System32\\consent.exe",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ],
+            "after": [
+                {
+                    "id": 1811,
+                    "date_time_min": "2023-12-26 00:39:19.299184+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\RoamingState",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\RoamingState Type: directory",
+                    "provenance": {
+                        "line_number": 1811,
+                        "raw_entry": [
+                            "2023-12-26 00:39:19.299184+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\RoamingState Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\RoamingState",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1812,
+                    "date_time_min": "2023-12-26 00:39:19.321010+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\LocalState",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\LocalState Type: directory",
+                    "provenance": {
+                        "line_number": 1812,
+                        "raw_entry": [
+                            "2023-12-26 00:39:19.321010+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\LocalState Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\\LocalState",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1813,
+                    "date_time_min": "2023-12-26 00:39:20.136050+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Clipchamp.Clipchamp_yxz26nhyzhsrt\\AppData",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Clipchamp.Clipchamp_yxz26nhyzhsrt\\AppData Type: directory",
+                    "provenance": {
+                        "line_number": 1813,
+                        "raw_entry": [
+                            "2023-12-26 00:39:20.136050+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Clipchamp.Clipchamp_yxz26nhyzhsrt\\AppData Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Clipchamp.Clipchamp_yxz26nhyzhsrt\\AppData",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1814,
+                    "date_time_min": "2023-12-26 00:39:20.395724+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Clipchamp.Clipchamp_yxz26nhyzhsrt",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Clipchamp.Clipchamp_yxz26nhyzhsrt Type: directory",
+                    "provenance": {
+                        "line_number": 1814,
+                        "raw_entry": [
+                            "2023-12-26 00:39:20.395724+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Clipchamp.Clipchamp_yxz26nhyzhsrt Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Clipchamp.Clipchamp_yxz26nhyzhsrt",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                },
+                {
+                    "id": 1815,
+                    "date_time_min": "2023-12-26 00:39:20.151657+00:00",
+                    "date_time_max": null,
+                    "type": "Last Access Time-FILE",
+                    "path": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Clipchamp.Clipchamp_yxz26nhyzhsrt\\LocalCache",
+                    "evidence": "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Clipchamp.Clipchamp_yxz26nhyzhsrt\\LocalCache Type: directory",
+                    "provenance": {
+                        "line_number": 1815,
+                        "raw_entry": [
+                            "2023-12-26 00:39:20.151657+00:00",
+                            "Last Access Time",
+                            "FILE",
+                            "File stat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Clipchamp.Clipchamp_yxz26nhyzhsrt\\LocalCache Type: directory",
+                            "filestat",
+                            "NTFS:\\Users\\User\\AppData\\Local\\Packages\\Clipchamp.Clipchamp_yxz26nhyzhsrt\\LocalCache",
+                            "-"
+                        ]
+                    },
+                    "plugin": "FILE-File stat-filestat",
+                    "keys": null
+                }
+            ]
+        },
+        "trigger": {
+            "id": 1810,
+            "description": "Program consent.exe was opened from NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-lua_31bf3856ad364e35_10.0.22621.2506_none_8624c2c9d86af379\\consent.exe",
+            "test_event": {
+                "type": "Last Access Time-FILE",
+                "evidence": "NTFS:\\\\.*\\.exe.*Type:\\s*file"
+            },
+            "provenance": {
+                "line_number": 1810,
+                "raw_entry": [
+                    "2023-12-26 00:39:19.297574+00:00",
+                    "Last Access Time",
+                    "FILE",
+                    "File stat",
+                    "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-lua_31bf3856ad364e35_10.0.22621.2506_none_8624c2c9d86af379\\consent.exe Type: file",
+                    "filestat",
+                    "NTFS:\\Windows\\WinSxS\\amd64_microsoft-windows-lua_31bf3856ad364e35_10.0.22621.2506_none_8624c2c9d86af379\\consent.exe",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": null
+        }
+    }
+}

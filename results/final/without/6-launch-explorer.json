@@ -1,0 +1,45 @@
+{
+    "event_995": {
+        "id": "",
+        "date_time_min": "2023-12-26 00:37:46.642000+00:00",
+        "date_time_max": "2023-12-26 00:37:46.642000+00:00",
+        "evidence_source": "log2timeline",
+        "type": "File Explorer Launch",
+        "description": "[HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\UserAssist\\{F4E57C4B-2036-45F0-A9AB-443BCFE33D9F}\\Count] UserAssist entry: 3 Value name: %APPDATA%\\Microsoft\\Internet Explorer\\Quick Launch\\User Pinned\\TaskBar\\File Explorer.lnk Count: 2 Application focus count: 0 Application focus duration: 2",
+        "category": "User Activity",
+        "plugin": "",
+        "files": "",
+        "keys": {
+            "Windows Event ID": "",
+            "Windows Event ID (hex)": "",
+            "Executable name": "explorer.exe"
+        },
+        "supporting": {
+            "before": [],
+            "after": []
+        },
+        "trigger": {
+            "id": "",
+            "description": "",
+            "test_event": {
+                "type": "",
+                "evidence": ""
+            },
+            "provenance": {
+                "line_number": "995",
+                "raw_entry": [
+                    "2023-12-26 00:37:46.642000+00:00",
+                    "Last Time Executed",
+                    "REG",
+                    "UserAssist Registry Key",
+                    "[HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\UserAssist\\{F4E57C4B-2036-45F0-A9AB-443BCFE33D9F}\\Count] UserAssist entry: 3 Value name: %APPDATA%\\Microsoft\\Internet Explorer\\Quick Launch\\User Pinned\\TaskBar\\File Explorer.lnk Count: 2 Application focus count: 0 Application focus duration: 2",
+                    "winreg/userassist",
+                    "NTFS:\\Users\\User\\NTUSER.DAT",
+                    "-"
+                ]
+            },
+            "keys": {},
+            "references": ""
+        }
+    }
+}
